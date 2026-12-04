@@ -1,0 +1,48 @@
+contrato_id,numero,data,tipo,descricao,impacto_faturamento_pct,impacto_faturamento
+C003,TA-0001,2025-08-19,Ampliação de postos,Ampliação de postos no contrato C003 (Indústria Pioneiro),9.33,39379.76
+C004,TA-0002,2025-10-12,Reequilíbrio econômico,Reequilíbrio econômico no contrato C004 (Colégio Horizonte),3.74,11752.94
+C006,TA-0003,2025-10-12,Prorrogação de vigência,Prorrogação de vigência no contrato C006 (Condomínio Portal),0.0,0.0
+C007,TA-0004,2025-03-28,Redução de postos,Redução de postos no contrato C007 (Edifício Corporativo Itaúna Park),-8.93,-19310.37
+C013,TA-0005,2025-04-08,Inclusão de serviço,Inclusão de serviço no contrato C013 (Colégio Vida),7.75,26265.05
+C018,TA-0006,2025-05-28,Inclusão de serviço,Inclusão de serviço no contrato C018 (Colégio Aurora),7.13,15391.5
+C021,TA-0007,2026-04-19,Ampliação de postos,Ampliação de postos no contrato C021 (CD Primavera),11.0,22185.64
+C025,TA-0008,2026-02-16,Reequilíbrio econômico,Reequilíbrio econômico no contrato C025 (CD Mirante),3.31,12018.64
+C029,TA-0009,2025-03-16,Prorrogação de vigência,Prorrogação de vigência no contrato C029 (Indústria Serra Azul),0.0,0.0
+C030,TA-0011,2025-04-27,Redução de postos,Redução de postos no contrato C030 (Indústria Ventura),-6.34,-25249.84
+C030,TA-0010,2025-09-18,Reequilíbrio econômico,Reequilíbrio econômico no contrato C030 (Indústria Ventura),4.54,18068.27
+C032,TA-0012,2026-07-01,Ampliação de postos,Ampliação de postos no contrato C032 (Centro Administrativo Acácia),5.81,7578.31
+C035,TA-0013,2025-07-17,Ampliação de postos,Ampliação de postos no contrato C035 (Centro Administrativo Alvorada),4.56,6390.73
+C038,TA-0014,2025-05-18,Reequilíbrio econômico,Reequilíbrio econômico no contrato C038 (Shopping Pioneiro),1.41,2900.61
+C040,TA-0015,2025-07-26,Prorrogação de vigência,Prorrogação de vigência no contrato C040 (Indústria Integração),0.0,0.0
+C040,TA-0016,2025-08-14,Redução de postos,Redução de postos no contrato C040 (Indústria Integração),-7.23,-44217.94
+C041,TA-0017,2026-08-23,Inclusão de serviço,Inclusão de serviço no contrato C041 (Shopping Horizonte),4.88,16387.25
+C042,TA-0018,2026-06-28,Ampliação de postos,Ampliação de postos no contrato C042 (Edifício Corporativo Itaúna Park Norte),8.26,22953.87
+C043,TA-0019,2025-10-19,Ampliação de postos,Ampliação de postos no contrato C043 (Shopping Jequitibá),10.6,25710.39
+C045,TA-0020,2025-03-30,Prorrogação de vigência,Prorrogação de vigência no contrato C045 (Edifício Corporativo Mirante),0.0,0.0
+C045,TA-0021,2026-05-03,Ampliação de postos,Ampliação de postos no contrato C045 (Edifício Corporativo Mirante),11.3,16796.41
+C048,TA-0022,2026-03-15,Redução de postos,Redução de postos no contrato C048 (Centro Administrativo Ventura),-6.21,-16710.8
+C050,TA-0023,2025-05-04,Ampliação de postos,Ampliação de postos no contrato C050 (Shopping Cedro),3.95,14661.55
+C051,TA-0024,2026-09-13,Inclusão de serviço,Inclusão de serviço no contrato C051 (Centro Administrativo Cedro Oeste),4.77,14183.24
+C052,TA-0025,2025-07-23,Redução de postos,Redução de postos no contrato C052 (Condomínio Equilíbrio),-8.99,-11657.02
+C053,TA-0026,2025-01-06,Reequilíbrio econômico,Reequilíbrio econômico no contrato C053 (Shopping Oásis Centro),2.17,8141.86
+C053,TA-0027,2025-04-17,Redução de postos,Redução de postos no contrato C053 (Shopping Oásis Centro),-3.27,-12253.25
+C055,TA-0029,2026-05-24,Prorrogação de vigência,Prorrogação de vigência no contrato C055 (CD Pedra Branca),0.0,0.0
+C055,TA-0028,2026-08-26,Redução de postos,Redução de postos no contrato C055 (CD Pedra Branca),-6.66,-20214.11
+C056,TA-0030,2026-02-10,Inclusão de serviço,Inclusão de serviço no contrato C056 (CD Nova Era),3.98,7789.98
+C062,TA-0031,2025-04-18,Ampliação de postos,Ampliação de postos no contrato C062 (Centro Administrativo Equilíbrio),5.15,21009.29
+C065,TA-0032,2026-05-01,Ampliação de postos,Ampliação de postos no contrato C065 (Shopping Monte Alto Leste),6.1,9986.53
+C069,TA-0033,2025-04-08,Ampliação de postos,Ampliação de postos no contrato C069 (Hospital Topázio),10.99,21452.36
+C070,TA-0034,2026-02-28,Ampliação de postos,Ampliação de postos no contrato C070 (Edifício Corporativo Mirante Leste),11.53,59512.5
+C073,TA-0035,2026-09-12,Reequilíbrio econômico,Reequilíbrio econômico no contrato C073 (Condomínio Vale Verde),3.15,7827.46
+C074,TA-0036,2025-10-21,Ampliação de postos,Ampliação de postos no contrato C074 (Edifício Corporativo Serra Azul),6.88,8707.22
+C075,TA-0037,2025-12-20,Redução de postos,Redução de postos no contrato C075 (Centro Administrativo Topázio),-3.07,-8607.27
+C076,TA-0038,2026-06-11,Inclusão de serviço,Inclusão de serviço no contrato C076 (Colégio Jequitibá Leste),6.29,30821.88
+C078,TA-0039,2025-05-16,Ampliação de postos,Ampliação de postos no contrato C078 (CD Monte Alto),7.85,39082.4
+C084,TA-0041,2026-04-07,Ampliação de postos,Ampliação de postos no contrato C084 (Colégio Ipê Dourado),5.26,11024.77
+C084,TA-0040,2026-08-24,Ampliação de postos,Ampliação de postos no contrato C084 (Colégio Ipê Dourado),7.52,15758.12
+C087,TA-0043,2026-02-21,Prorrogação de vigência,Prorrogação de vigência no contrato C087 (Colégio Brisa),0.0,0.0
+C087,TA-0042,2026-06-29,Inclusão de serviço,Inclusão de serviço no contrato C087 (Colégio Brisa),5.22,31967.0
+C088,TA-0044,2025-05-20,Inclusão de serviço,Inclusão de serviço no contrato C088 (CD Cedro),3.43,7670.45
+C095,TA-0045,2025-08-04,Inclusão de serviço,Inclusão de serviço no contrato C095 (Colégio Laranjeiras),4.42,8996.4
+C099,TA-0046,2025-06-08,Ampliação de postos,Ampliação de postos no contrato C099 (Edifício Corporativo Nova Era),10.17,48154.3
+C099,TA-0047,2026-08-05,Ampliação de postos,Ampliação de postos no contrato C099 (Edifício Corporativo Nova Era),4.6,21775.7

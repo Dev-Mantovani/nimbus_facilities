@@ -1,0 +1,1199 @@
+contrato_id,cargo,posto,escala,turno,horario,quantidade
+C001,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,23
+C001,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,23
+C001,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,22
+C001,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,8
+C001,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,8
+C001,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,7
+C001,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,10
+C001,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,5
+C001,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C001,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C001,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,3
+C001,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,13
+C002,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,33
+C002,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,33
+C002,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,33
+C002,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C002,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C002,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C002,Copeira,Copa,5x2,Diurno,08h00 às 17h00,10
+C002,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,8
+C002,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C002,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,8
+C002,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,8
+C002,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,3
+C002,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,11
+C003,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C003,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,11
+C003,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,10
+C003,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C003,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C003,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C003,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C003,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C003,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,4
+C003,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C003,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C003,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C003,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,11
+C004,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C004,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C004,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C004,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C004,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C004,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C004,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C004,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C004,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C004,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C004,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C004,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C005,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,12
+C005,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,12
+C005,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,12
+C005,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C005,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C005,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C005,Copeira,Copa,5x2,Diurno,08h00 às 17h00,5
+C005,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C005,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C005,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,7
+C005,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,7
+C005,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C005,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C006,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C006,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C006,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C006,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,6
+C006,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C006,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,5
+C006,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C006,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,4
+C006,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C006,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C006,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C006,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C007,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C007,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C007,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C007,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C007,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C007,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C007,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C007,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C007,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C007,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C007,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C007,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C008,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,12
+C008,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,12
+C008,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,11
+C008,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C008,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C008,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C008,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C008,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C008,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C008,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C008,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C008,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,7
+C009,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C009,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C009,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C009,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C009,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C009,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C009,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C009,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C009,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C009,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C009,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C009,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C010,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C010,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C010,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C010,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C010,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C010,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C010,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C010,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C010,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C010,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C010,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C010,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C011,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C011,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C011,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C011,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C011,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C011,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C011,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C011,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C011,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C011,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C011,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C012,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C012,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C012,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C012,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C012,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C012,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C012,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C012,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C012,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C012,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C012,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C012,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C012,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C013,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C013,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C013,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C013,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C013,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C013,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C013,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C013,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C013,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C013,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C013,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C013,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C014,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C014,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,10
+C014,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,10
+C014,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C014,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C014,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C014,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C014,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C014,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,4
+C014,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C014,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C014,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C014,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,10
+C015,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,13
+C015,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,13
+C015,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,13
+C015,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C015,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C015,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C015,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,6
+C015,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C015,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C015,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C015,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C015,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,7
+C016,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,4
+C016,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,4
+C016,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C016,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C016,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C016,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C016,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C016,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C016,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C016,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C017,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C017,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C017,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C017,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C017,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C017,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C017,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C017,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C017,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C017,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C017,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C017,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C018,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C018,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C018,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C018,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C018,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C018,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C018,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C018,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C018,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C018,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C018,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C018,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C019,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,20
+C019,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,19
+C019,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,19
+C019,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C019,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C019,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C019,Copeira,Copa,5x2,Diurno,08h00 às 17h00,5
+C019,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C019,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C019,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,5
+C019,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C019,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,2
+C019,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C020,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,3
+C020,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C020,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,2
+C020,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C020,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C020,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C020,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C020,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C021,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,5
+C021,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C021,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C021,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C021,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C021,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C021,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C021,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C021,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C021,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C021,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C022,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C022,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C022,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C022,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C022,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C022,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C022,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C022,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C022,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C022,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C022,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C022,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C023,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,2
+C023,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,2
+C023,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,2
+C023,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C023,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C023,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C023,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C023,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C023,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C024,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,3
+C024,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C024,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C024,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C024,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C024,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C024,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C024,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C024,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C024,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C024,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C025,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C025,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C025,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C025,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C025,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C025,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C025,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C025,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C025,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C025,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C025,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C025,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C025,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C026,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C026,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C026,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C026,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C026,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C026,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C026,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C026,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C026,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C026,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C026,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C026,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C027,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C027,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C027,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C027,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C027,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C027,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C027,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C027,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C027,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C027,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C027,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C027,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C027,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C028,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C028,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C028,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C028,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C028,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C028,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C028,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C028,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C028,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C028,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C028,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C028,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C029,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C029,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C029,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C029,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C029,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C029,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C029,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C029,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C029,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C029,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C029,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C029,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,7
+C030,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C030,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C030,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C030,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C030,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C030,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C030,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C030,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C030,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C030,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C030,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C030,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,8
+C031,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C031,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C031,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C031,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C031,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C031,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,5
+C031,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C031,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,4
+C031,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C031,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C031,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C032,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,4
+C032,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,4
+C032,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,4
+C032,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C032,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C032,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C032,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C032,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C032,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C032,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C032,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C032,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C033,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C033,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C033,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C033,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C033,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C033,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C033,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C033,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C033,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C033,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C033,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C033,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C033,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C034,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C034,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C034,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C034,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C034,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C034,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C034,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C034,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C034,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C034,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C034,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C034,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C034,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C035,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,5
+C035,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,4
+C035,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,4
+C035,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C035,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C035,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C035,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C035,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C035,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C035,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C035,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C035,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C036,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,16
+C036,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,15
+C036,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,15
+C036,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C036,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C036,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,5
+C036,Copeira,Copa,5x2,Diurno,08h00 às 17h00,6
+C036,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C036,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C036,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,9
+C036,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,9
+C036,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C036,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,8
+C037,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,2
+C037,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,2
+C037,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,1
+C037,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C037,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C037,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C037,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C037,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C037,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C038,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,5
+C038,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C038,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C038,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C038,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C038,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C038,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C038,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C038,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C038,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C038,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C039,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,2
+C039,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,1
+C039,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,1
+C039,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C039,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C039,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C039,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C039,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C039,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C040,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,14
+C040,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,13
+C040,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,13
+C040,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,6
+C040,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,6
+C040,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,6
+C040,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C040,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C040,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,5
+C040,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C040,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C040,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C040,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,13
+C041,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C041,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C041,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C041,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C041,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C041,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C041,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C041,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C041,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C041,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C041,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C041,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C042,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C042,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C042,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C042,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C042,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C042,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C042,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C042,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C042,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C042,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,5
+C042,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C042,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C043,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C043,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C043,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C043,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C043,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C043,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C043,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C043,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C043,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C043,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C043,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C043,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C044,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C044,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C044,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C044,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C044,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C044,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C044,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C044,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C044,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C044,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C044,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C044,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C045,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,4
+C045,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C045,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C045,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C045,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C045,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C045,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C045,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C045,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C045,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C045,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C045,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C046,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C046,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,11
+C046,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,11
+C046,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C046,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C046,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C046,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C046,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C046,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,4
+C046,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C046,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C046,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C046,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C047,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,12
+C047,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,12
+C047,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,11
+C047,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,11
+C047,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,10
+C047,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,10
+C047,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C047,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,7
+C047,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C047,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C047,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C047,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C048,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C048,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C048,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C048,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C048,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C048,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C048,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C048,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C048,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C048,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C048,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C048,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C049,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C049,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C049,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C049,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C049,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C049,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C049,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C049,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C049,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C049,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C049,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C049,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C050,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C050,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,10
+C050,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,10
+C050,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C050,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C050,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C050,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C050,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C050,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C050,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C050,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C050,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C051,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C051,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C051,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C051,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C051,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C051,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C051,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C051,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C051,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C051,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C051,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C051,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C051,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C052,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,3
+C052,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C052,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C052,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C052,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C052,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C052,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C052,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C052,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C052,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C053,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C053,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,10
+C053,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C053,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C053,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C053,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C053,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C053,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C053,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C053,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C053,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C053,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C054,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,2
+C054,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,2
+C054,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,1
+C054,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C054,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C054,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C054,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C054,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C054,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C055,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C055,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C055,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C055,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C055,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C055,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C055,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C055,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C055,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C055,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C055,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C055,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C056,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,5
+C056,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C056,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,4
+C056,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C056,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C056,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C056,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C056,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C056,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C056,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C056,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C057,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,3
+C057,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C057,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C057,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C057,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C057,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C057,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C057,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C057,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C057,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C057,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C058,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C058,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C058,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C058,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C058,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C058,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C058,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C058,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C058,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C058,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C058,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C058,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C058,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,8
+C059,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C059,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C059,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C059,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C059,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C059,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C059,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C059,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C059,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C059,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C059,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C059,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C060,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,3
+C060,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,2
+C060,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,2
+C060,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C060,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C060,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C060,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C060,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C060,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C060,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C060,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C061,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C061,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C061,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C061,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C061,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C061,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C061,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C061,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C061,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C061,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C061,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C061,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C062,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C062,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,11
+C062,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,10
+C062,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C062,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C062,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C062,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C062,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C062,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C062,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,5
+C062,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C062,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C062,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C063,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C063,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,10
+C063,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C063,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C063,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C063,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C063,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C063,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C063,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C063,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C063,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C063,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C063,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C064,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C064,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C064,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C064,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C064,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C064,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C064,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C064,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C064,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C064,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C064,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C064,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C065,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,4
+C065,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,4
+C065,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,4
+C065,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C065,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C065,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C065,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C065,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C065,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C065,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C065,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C066,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C066,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C066,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C066,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C066,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C066,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C066,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C066,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C066,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C066,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C066,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C066,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C067,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C067,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C067,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C067,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C067,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C067,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C067,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C067,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C067,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C067,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C067,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C067,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C068,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,14
+C068,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,13
+C068,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,13
+C068,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C068,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C068,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C068,Copeira,Copa,5x2,Diurno,08h00 às 17h00,4
+C068,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C068,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C068,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C068,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C068,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C068,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C069,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C069,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C069,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C069,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C069,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C069,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C069,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C069,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C069,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C069,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C070,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,13
+C070,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,12
+C070,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,12
+C070,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C070,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C070,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C070,Copeira,Copa,5x2,Diurno,08h00 às 17h00,5
+C070,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C070,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C070,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,8
+C070,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,7
+C070,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C070,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,7
+C071,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C071,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C071,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C071,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C071,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C071,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C071,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C071,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C071,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C071,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C071,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C071,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C071,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C072,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C072,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C072,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C072,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C072,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C072,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C072,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C072,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C072,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C072,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C072,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C072,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C072,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C073,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C073,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C073,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C073,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C073,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C073,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C073,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C073,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C073,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C073,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C073,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C074,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,4
+C074,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C074,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C074,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C074,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C074,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C074,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C074,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C074,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C074,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C074,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C075,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C075,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C075,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C075,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C075,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C075,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C075,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C075,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C075,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C075,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C075,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C075,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C076,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,15
+C076,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,15
+C076,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,15
+C076,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C076,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C076,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C076,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C076,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C076,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,5
+C076,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C076,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C076,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C076,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C077,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,20
+C077,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,20
+C077,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,20
+C077,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,7
+C077,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,7
+C077,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,7
+C077,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C077,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,6
+C077,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,5
+C077,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,9
+C077,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,8
+C077,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C077,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,7
+C078,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C078,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,11
+C078,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,11
+C078,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C078,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C078,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,5
+C078,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C078,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,6
+C078,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C078,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C078,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C078,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C078,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,8
+C079,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C079,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C079,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C079,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C079,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C079,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C079,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C079,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C079,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C079,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C079,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C079,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C080,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,2
+C080,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,2
+C080,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,2
+C080,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C080,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C080,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C080,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C080,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C080,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C080,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C081,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,17
+C081,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,17
+C081,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,17
+C081,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C081,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C081,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C081,Copeira,Copa,5x2,Diurno,08h00 às 17h00,5
+C081,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C081,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C081,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C081,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C081,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,2
+C081,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C082,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C082,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C082,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C082,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C082,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C082,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C082,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C082,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C082,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C082,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,5
+C082,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,5
+C082,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C082,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C083,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,5
+C083,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,4
+C083,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,4
+C083,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C083,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C083,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C083,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C083,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C083,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C083,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C083,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C083,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,1
+C084,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C084,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C084,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C084,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C084,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C084,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C084,Copeira,Copa,5x2,Diurno,08h00 às 17h00,2
+C084,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C084,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C084,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C084,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C084,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C085,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C085,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,11
+C085,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,11
+C085,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,1
+C085,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C085,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C085,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C085,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C085,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C085,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C085,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C085,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C085,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C086,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,15
+C086,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,15
+C086,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,15
+C086,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C086,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C086,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C086,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C086,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C086,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,5
+C086,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C086,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C086,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C086,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C087,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,17
+C087,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,16
+C087,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,16
+C087,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C087,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C087,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C087,Copeira,Copa,5x2,Diurno,08h00 às 17h00,4
+C087,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C087,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,5
+C087,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C087,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C087,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C087,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C088,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C088,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C088,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C088,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C088,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C088,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C088,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C088,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C088,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C088,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C088,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C088,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C089,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,3
+C089,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,3
+C089,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,3
+C089,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C089,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,1
+C089,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C089,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,1
+C089,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C089,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C089,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,3
+C090,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C090,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,10
+C090,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C090,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C090,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C090,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C090,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C090,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C090,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C090,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,4
+C090,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C090,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C090,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C091,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,11
+C091,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,11
+C091,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,10
+C091,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,5
+C091,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,5
+C091,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C091,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C091,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,5
+C091,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C091,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C091,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C091,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C091,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,8
+C092,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,16
+C092,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,16
+C092,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,16
+C092,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,6
+C092,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,6
+C092,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,5
+C092,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,7
+C092,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,4
+C092,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C092,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C092,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,2
+C092,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,9
+C093,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C093,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C093,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C093,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C093,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C093,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C093,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C093,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C093,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C093,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C093,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C093,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C093,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C094,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,5
+C094,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,5
+C094,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C094,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C094,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C094,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C094,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C094,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C094,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C094,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C094,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,2
+C094,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C095,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,6
+C095,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,6
+C095,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,5
+C095,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,2
+C095,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C095,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,1
+C095,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C095,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C095,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C095,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C095,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C095,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C096,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C096,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C096,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C096,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C096,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C096,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C096,Copeira,Copa,5x2,Diurno,08h00 às 17h00,3
+C096,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C096,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C096,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,5
+C096,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,4
+C096,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C096,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,4
+C097,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,7
+C097,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,7
+C097,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,6
+C097,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,3
+C097,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,2
+C097,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,2
+C097,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C097,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,2
+C097,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,2
+C097,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,3
+C097,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,3
+C097,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,2
+C098,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,8
+C098,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,8
+C098,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,7
+C098,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C098,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C098,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C098,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C098,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,4
+C098,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C098,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,1
+C098,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C098,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,6
+C099,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,10
+C099,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,10
+C099,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,9
+C099,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C099,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,3
+C099,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,3
+C099,Copeira,Copa,5x2,Diurno,08h00 às 17h00,4
+C099,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C099,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,1
+C099,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,6
+C099,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,6
+C099,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C099,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,5
+C100,Auxiliar de Limpeza,Limpeza áreas comuns,5x2,Diurno,08h00 às 17h00,9
+C100,Auxiliar de Limpeza,Limpeza sanitários,5x2,Diurno,08h00 às 17h00,9
+C100,Auxiliar de Limpeza,Limpeza áreas técnicas,5x2,Diurno,08h00 às 17h00,8
+C100,Controlador de Acesso,Portaria principal,12x36,Diurno,07h00 às 19h00,4
+C100,Controlador de Acesso,Portaria de serviço,12x36,Noturno,19h00 às 07h00,4
+C100,Controlador de Acesso,Monitoramento,12x36,Diurno,07h00 às 19h00,4
+C100,Copeira,Copa,5x2,Diurno,08h00 às 17h00,1
+C100,Encarregado,Supervisão de turno,5x2,Diurno,08h00 às 17h00,3
+C100,Jardineiro,Jardinagem,5x2,Diurno,08h00 às 17h00,3
+C100,Recepcionista,Recepção principal,5x2,Diurno,08h00 às 17h00,2
+C100,Recepcionista,Recepção executiva,5x2,Diurno,08h00 às 17h00,1
+C100,Supervisor,Supervisão do contrato,5x2,Diurno,08h00 às 17h00,1
+C100,Técnico de Manutenção,Manutenção predial,5x2,Diurno,08h00 às 17h00,9

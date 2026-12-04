@@ -1,0 +1,41 @@
+produto_id,descricao,subcategoria,categoria,unidade,fornecedor_homologado
+P001,Detergente neutro 5L,Químicos,Materiais de limpeza,GL,F01
+P002,Desinfetante 5L,Químicos,Materiais de limpeza,GL,F01
+P003,Álcool 70% 1L,Químicos,Materiais de limpeza,UN,F01
+P004,Limpa-vidros 5L,Químicos,Materiais de limpeza,GL,F09
+P005,Cera acrílica 5L,Químicos,Materiais de limpeza,GL,F09
+P006,Removedor de crostas 5L,Químicos,Materiais de limpeza,GL,F09
+P007,Sabonete líquido 5L,Químicos,Materiais de limpeza,GL,F01
+P008,Papel toalha interfolha (fardo),Descartáveis,Materiais de limpeza,FD,F02
+P009,Papel higiênico rolão (fardo),Descartáveis,Materiais de limpeza,FD,F02
+P010,Saco de lixo 100L (pct 100),Descartáveis,Materiais de limpeza,PC,F08
+P011,Saco de lixo 60L (pct 100),Descartáveis,Materiais de limpeza,PC,F08
+P012,Copo descartável 200ml (cx 2500),Descartáveis,Materiais de limpeza,CX,F02
+P013,Luva de procedimento (cx 100),Descartáveis,Materiais de limpeza,CX,F10
+P014,Pano multiuso (rolo),Utensílios,Materiais de limpeza,RL,F08
+P015,Esponja dupla face (pct 10),Utensílios,Materiais de limpeza,PC,F08
+P016,Fibra limpadora (pct 10),Utensílios,Materiais de limpeza,PC,F08
+P017,Mop úmido refil,Utensílios,Materiais de limpeza,UN,F10
+P018,Rodo 60cm,Utensílios,Materiais de limpeza,UN,F10
+P019,Vassoura de nylon,Utensílios,Materiais de limpeza,UN,F10
+P020,Balde espremedor 30L,Utensílios,Materiais de limpeza,UN,F10
+P021,Café em pó 500g,Copa,Copa,PC,F07
+P022,Açúcar 5kg,Copa,Copa,PC,F07
+P023,Filtro de café (cx 30),Copa,Copa,CX,F07
+P024,Camisa polo uniforme,Uniformes,Uniformes,UN,F03
+P025,Calça de brim,Uniformes,Uniformes,UN,F03
+P026,Blazer recepção,Uniformes,Uniformes,UN,F12
+P027,Avental de copa,Uniformes,Uniformes,UN,F12
+P028,Bota de segurança,EPIs,EPIs,PR,F04
+P029,Luva nitrílica (par),EPIs,EPIs,PR,F04
+P030,Óculos de proteção,EPIs,EPIs,UN,F04
+P031,Protetor auricular,EPIs,EPIs,UN,F11
+P032,Máscara PFF2,EPIs,EPIs,UN,F11
+P033,Lâmpada LED tubular,Manutenção,Manutenção,UN,F13
+P034,Fita isolante,Manutenção,Manutenção,UN,F13
+P035,Disjuntor 20A,Manutenção,Manutenção,UN,F13
+P036,Reparo de válvula de descarga,Manutenção,Manutenção,UN,F14
+P037,Torneira de pressão,Manutenção,Manutenção,UN,F14
+P038,Adubo NPK 25kg,Jardinagem,Jardinagem,SC,F06
+P039,Fio de nylon roçadeira,Jardinagem,Jardinagem,UN,F06
+P040,Desinfetante hospitalar de alto nível 5L,Químicos,Materiais de limpeza,GL,F15

@@ -1,0 +1,273 @@
+{
+  "aviso": "Dados fictícios. Os valores abaixo são calculados a partir dos CSVs gerados.",
+  "periodo": {
+    "inicio": "2025-12",
+    "fim": "2026-11",
+    "corte": "2026-11-20",
+    "mes_incompleto": "2026-11"
+  },
+  "historias": [
+    {
+      "id": "H1",
+      "contrato_id": "C001",
+      "cliente": "Shopping Aurora",
+      "fato": "Ala nova em set/2026: +14 auxiliares de limpeza e ~5% a mais de químicos e descartáveis por pessoa.",
+      "evidencias": [
+        "pessoas: ativos sobem em set/2026",
+        "explicar_variacao: efeito quantidade",
+        "contrato: ampliação de postos exige termo aditivo (cláusula 3)"
+      ]
+    },
+    {
+      "id": "H2",
+      "contrato_id": "C002",
+      "cliente": "Hospital Vida",
+      "fato": "Desde ago/2026 compra P040 (desinfetante hospitalar de alto nível), fora do Anexo I, do fornecedor F15.",
+      "evidencias": [
+        "explicar_variacao: item novo P040",
+        "contrato C002: P040 não está no Anexo I",
+        "política de compras: item 4"
+      ]
+    },
+    {
+      "id": "H3",
+      "fornecedor_id": "F02",
+      "produto_id": "P008",
+      "fato": "Brilho Sul reajustou o papel toalha em 15% em ago/2026, acima do limite de 8% da política.",
+      "evidencias": [
+        "explicar_variacao: efeito preço em P008",
+        "política de compras: item 5"
+      ]
+    },
+    {
+      "id": "H4",
+      "contrato_id": "C004",
+      "cliente": "Colégio Horizonte",
+      "fato": "Desde set/2026 cerca de 45% das notas não têm solicitação de compra.",
+      "evidencias": [
+        "notas_fiscais.solicitacao_id vazio",
+        "política de compras: item 1"
+      ]
+    },
+    {
+      "id": "H5",
+      "contrato_id": "C005",
+      "cliente": "Edifício Corporativo Atlântico",
+      "fato": "Devolveu dois andares: 24 desligamentos em 01/08/2026 e queda de custo a partir de ago/2026."
+    },
+    {
+      "id": "H6",
+      "contrato_id": "C003",
+      "cliente": "Indústria Pioneiro",
+      "fato": "Absenteísmo triplica a partir de jul/2026 e o percentual de chamados no prazo cai abaixo da meta.",
+      "evidencias": [
+        "ocorrencias por mês",
+        "indicadores.pct_no_prazo",
+        "manual: absenteísmo"
+      ]
+    }
+  ],
+  "historias_financeiras": [
+    {
+      "id": "M1",
+      "contrato_id": "C001",
+      "cliente": "Shopping Aurora",
+      "fato": "Contrato com meta de lucro baixa (3%). Os 14 auxiliares da ala nova entraram sem termo aditivo: o faturamento ficou igual e o lucro real caiu de cerca de 5% para cerca de -3,7% (prejuízo) em out/2026. Não bate a meta desde set/2026.",
+      "evidencias": [
+        "resultado_contrato: custo de mão de obra sobe em set/2026, faturamento estável",
+        "contrato C001: cláusula 3 e Anexo II",
+        "regras de resultado: mudança de escopo"
+      ]
+    },
+    {
+      "id": "M2",
+      "contrato_id": "C003",
+      "cliente": "Indústria Pioneiro",
+      "fato": "O absenteísmo triplicou: a cobertura de faltas (adicional de 100% no Anexo II) sobe e a glosa escalonada do modelo B bate no teto de 5% a partir de jul/2026; o lucro real cai de cerca de 11,5% para cerca de 5,3% e o contrato deixa de bater a meta de 7% desde jul/2026.",
+      "evidencias": [
+        "resultado_contrato: cobertura de faltas e glosa",
+        "contrato C003: cláusula 6 (modelo B) e Anexo II"
+      ]
+    },
+    {
+      "id": "M3",
+      "contrato_id": "C005",
+      "cliente": "Edifício Corporativo Atlântico",
+      "fato": "Depois da devolução dos andares o faturamento não foi revisto: o lucro real salta de cerca de 11% (meta 8%) para cerca de 34%, com risco de o cliente pedir revisão do valor.",
+      "evidencias": [
+        "resultado_contrato: custo de mão de obra cai em ago/2026, faturamento igual",
+        "regras de resultado: mudança de escopo"
+      ]
+    }
+  ],
+  "historias_estoque_rh": [
+    {
+      "id": "H7",
+      "contrato_id": "C005",
+      "cliente": "Edifício Corporativo Atlântico",
+      "fato": "Os equipamentos dos andares devolvidos voltaram para o almoxarifado em 01/08/2026 e ficaram parados (2 lavadoras de piso, 3 enceradeiras, 2 aspiradores e 3 carrinhos): passa de 60 dias, a política manda remanejar. O nível de materiais também não foi ajustado ao quadro menor e passa de 1,5 mês de consumo.",
+      "valor_parado_out_2026": 55650.0,
+      "evidencias": [
+        "estoque_contrato C005: equipamentos parados desde 01/08/2026",
+        "manual operacional: estoque no contrato"
+      ]
+    }
+  ],
+  "estoque_out_2026": {
+    "valor_total": 1367692.11,
+    "contratos_com_almoxarifado": 61
+  },
+  "beneficios": {
+    "contratos_com_fretado": [
+      "C003",
+      "C014",
+      "C021",
+      "C025",
+      "C026",
+      "C029",
+      "C030",
+      "C040",
+      "C056",
+      "C058",
+      "C059",
+      "C064",
+      "C078",
+      "C091"
+    ]
+  },
+  "lucro_pct_out_2026": {
+    "C001": -8.9,
+    "C002": 5.5,
+    "C003": -2.3,
+    "C004": 7.6,
+    "C005": 28.9,
+    "C006": 5.2,
+    "C007": 6.6,
+    "C008": 3.0,
+    "C009": 5.3,
+    "C010": 7.3,
+    "C011": 4.6,
+    "C012": 5.9,
+    "C013": 8.4,
+    "C014": 5.0,
+    "C015": 7.9,
+    "C016": 10.1,
+    "C017": 5.6,
+    "C018": 6.9,
+    "C019": 5.5,
+    "C020": 3.8,
+    "C021": 4.3,
+    "C022": 10.0,
+    "C023": 7.2,
+    "C024": 5.0,
+    "C025": 8.2,
+    "C026": 3.5,
+    "C027": 4.5,
+    "C028": 6.6,
+    "C029": 9.2,
+    "C030": 6.8,
+    "C031": 3.1,
+    "C032": 6.8,
+    "C033": 6.6,
+    "C034": 7.7,
+    "C035": 4.3,
+    "C036": 7.8,
+    "C037": 6.7,
+    "C038": 8.6,
+    "C039": 3.0,
+    "C040": 6.0,
+    "C041": 7.9,
+    "C042": 4.2,
+    "C043": 7.2,
+    "C044": 8.9,
+    "C045": 3.7,
+    "C046": 4.0,
+    "C047": 6.8,
+    "C048": 7.5,
+    "C049": 5.0,
+    "C050": 6.0,
+    "C051": 7.4,
+    "C052": 12.2,
+    "C053": 6.8,
+    "C054": 2.5,
+    "C055": 8.4,
+    "C056": 5.4,
+    "C057": -1.9,
+    "C058": 3.4,
+    "C059": 7.3,
+    "C060": 0.2,
+    "C061": 4.4,
+    "C062": 5.2,
+    "C063": 7.8,
+    "C064": 9.3,
+    "C065": 4.8,
+    "C066": 7.1,
+    "C067": 4.4,
+    "C068": 9.5,
+    "C069": 2.9,
+    "C070": 9.6,
+    "C071": 10.2,
+    "C072": 6.7,
+    "C073": 6.1,
+    "C074": 8.5,
+    "C075": 4.8,
+    "C076": 7.8,
+    "C077": 3.0,
+    "C078": 2.2,
+    "C079": 9.7,
+    "C080": 4.6,
+    "C081": 7.5,
+    "C082": 7.5,
+    "C083": 3.1,
+    "C084": 4.1,
+    "C085": 5.8,
+    "C086": 2.6,
+    "C087": 5.1,
+    "C088": 9.2,
+    "C089": 4.1,
+    "C090": 4.1,
+    "C091": 3.0,
+    "C092": 5.9,
+    "C093": 5.0,
+    "C094": 9.3,
+    "C095": 6.1,
+    "C096": 10.4,
+    "C097": 5.6,
+    "C098": 8.7,
+    "C099": 1.4,
+    "C100": 0.1
+  },
+  "top3_aumento_materiais_ago_out_vs_mai_jul": [
+    {
+      "contrato_id": "C002",
+      "cliente": "Hospital Vida",
+      "variacao_mensal": 5935.76,
+      "variacao_pct": 17.6
+    },
+    {
+      "contrato_id": "C001",
+      "cliente": "Shopping Aurora",
+      "variacao_mensal": 4468.2,
+      "variacao_pct": 21.9
+    },
+    {
+      "contrato_id": "C077",
+      "cliente": "Centro Administrativo Estrela Guia II",
+      "variacao_mensal": 1824.45,
+      "variacao_pct": 10.9
+    }
+  ],
+  "numeros": {
+    "contratos": 100,
+    "funcionarios_cadastrados": 6367,
+    "ativos_fim_out_2026": 4842,
+    "ativos_C001_fim_ago_2026": 129,
+    "ativos_C001_fim_out_2026": 143,
+    "valor_nf_total": 11711507.79,
+    "valor_nf_out_2026": 1028012.1,
+    "maior_fornecedor_C001": "F02",
+    "pct_no_prazo_C003_jun_2026": 94.6,
+    "pct_no_prazo_C003_out_2026": 82.4,
+    "nf_sem_solicitacao_C004_set_out_2026": 31
+  }
+}

@@ -1,0 +1,101 @@
+contrato_id,cliente,indice_reajuste,mes_reajuste,primeiro_mes,percentual,valor_antes,valor_depois,situacao
+C001,Shopping Aurora,IGP-M,11,2026-11,3.2,860400.0,887932.8,Aplicado
+C002,Hospital Vida,IPCA,2,2026-02,4.6,1073200.0,1122567.2,Aplicado
+C003,Indústria Pioneiro,IPCA,1,2026-01,4.6,422200.0,441621.2,Aplicado
+C004,Colégio Horizonte,IPCA,2,2026-02,4.6,314100.0,328548.6,Aplicado
+C005,Edifício Corporativo Atlântico,IPCA,4,2026-04,4.6,520400.0,544338.4,Aplicado
+C006,Condomínio Portal,IGP-M,8,2026-08,3.2,312200.0,322190.4,Aplicado
+C007,Edifício Corporativo Itaúna Park,IPCA,4,2026-04,4.6,216200.0,226145.2,Aplicado
+C008,Shopping Ipê Dourado,IGP-M,9,2026-09,3.2,458000.0,472656.0,Aplicado
+C009,Edifício Corporativo Brisa,IPCA,1,2026-01,4.6,206200.0,215685.2,Aplicado
+C010,Centro Administrativo Rio Claro,INPC,8,2026-08,4.4,261600.0,273110.4,Aplicado
+C011,CD Âncora,IPCA,10,2026-10,4.6,228400.0,238906.4,Aplicado
+C012,Hospital Estrela Guia,IPCA,3,2026-03,4.6,276500.0,289219.0,Aplicado
+C013,Colégio Vida,IPCA,4,2026-04,4.6,339000.0,354594.0,Aplicado
+C014,Indústria Estrela Guia,IPCA,9,2026-09,4.6,446000.0,466516.0,Aplicado
+C015,Shopping Monte Alto,IGP-M,3,2026-03,3.2,517100.0,533647.2,Aplicado
+C016,Shopping Oásis,INPC,8,2026-08,4.4,122000.0,127368.0,Aplicado
+C017,Colégio Vale Verde,INPC,5,2026-05,4.4,200000.0,208800.0,Aplicado
+C018,Colégio Aurora,IPCA,1,2026-01,4.6,216000.0,225936.0,Aplicado
+C019,Hospital Portal,IPCA,2,2026-02,4.6,665300.0,695903.8,Aplicado
+C020,Hospital Aurora,IGP-M,9,2026-09,3.2,95900.0,98968.8,Aplicado
+C021,CD Primavera,IPCA,9,2026-09,4.6,201600.0,210873.6,Aplicado
+C022,Shopping Farol,IPCA,1,2026-01,4.6,309100.0,323318.6,Aplicado
+C023,Centro Administrativo Atlântico,IGP-M,4,2026-04,3.2,82500.0,85140.0,Aplicado
+C024,Indústria Lago Sereno,IGP-M,6,2026-06,3.2,133300.0,137565.6,Aplicado
+C025,CD Mirante,IPCA,9,2026-09,4.6,363100.0,379802.6,Aplicado
+C026,Indústria Portal,IPCA,10,2026-10,4.6,290800.0,304176.8,Aplicado
+C027,Colégio Jequitibá,INPC,4,2026-04,4.4,255900.0,267159.6,Aplicado
+C028,Centro Administrativo Cedro,IGP-M,10,2026-10,3.2,234600.0,242107.2,Aplicado
+C029,Indústria Serra Azul,INPC,7,2026-07,4.4,377700.0,394318.8,Aplicado
+C030,Indústria Ventura,IGP-M,5,2026-05,3.2,398100.0,410839.2,Aplicado
+C031,Condomínio Integração,IGP-M,7,2026-07,3.2,240900.0,248608.8,Aplicado
+C032,Centro Administrativo Acácia,IPCA,3,2026-03,4.6,130500.0,136503.0,Aplicado
+C033,Centro Administrativo Estrela Guia,IPCA,3,2026-03,4.6,317600.0,332209.6,Aplicado
+C034,Edifício Corporativo Girassol,INPC,1,2026-01,4.4,308700.0,322282.8,Aplicado
+C035,Centro Administrativo Alvorada,IPCA,4,2026-04,4.6,140200.0,146649.2,Aplicado
+C036,Edifício Corporativo Atlântico II,IPCA,9,2026-09,4.6,682600.0,713999.6,Aplicado
+C037,Centro Administrativo Lago Sereno,IGP-M,2,2026-02,3.2,74600.0,76987.2,Aplicado
+C038,Shopping Pioneiro,IPCA,5,2026-05,4.6,205500.0,214953.0,Aplicado
+C039,Condomínio Paineira,IPCA,8,2026-08,4.6,66500.0,69559.0,Aplicado
+C040,Indústria Integração,INPC,7,2026-07,4.4,611400.0,638301.6,Aplicado
+C041,Shopping Horizonte,IPCA,7,2026-07,4.6,335600.0,351037.6,Aplicado
+C042,Edifício Corporativo Itaúna Park Norte,IPCA,5,2026-05,4.6,277900.0,290683.4,Aplicado
+C043,Shopping Jequitibá,IPCA,9,2026-09,4.6,242500.0,253655.0,Aplicado
+C044,Colégio Equilíbrio,IGP-M,3,2026-03,3.2,227700.0,234986.4,Aplicado
+C045,Edifício Corporativo Mirante,IPCA,7,2026-07,4.6,148600.0,155435.6,Aplicado
+C046,Colégio Monte Alto,IGP-M,2,2026-02,3.2,336200.0,346958.4,Aplicado
+C047,Condomínio Aurora,IPCA,5,2026-05,4.6,546000.0,571116.0,Aplicado
+C048,Centro Administrativo Ventura,INPC,10,2026-10,4.4,269200.0,281044.8,Aplicado
+C049,CD Brisa,IPCA,2,2026-02,4.6,272400.0,284930.4,Aplicado
+C050,Shopping Cedro,IGP-M,6,2026-06,3.2,371300.0,383181.6,Aplicado
+C051,Centro Administrativo Cedro Oeste,IPCA,10,2026-10,4.6,297200.0,310871.2,Aplicado
+C052,Condomínio Equilíbrio,IPCA,3,2026-03,4.6,129700.0,135666.2,Aplicado
+C053,Shopping Oásis Centro,IGP-M,10,2026-10,3.2,375200.0,387206.4,Aplicado
+C054,Centro Administrativo Pedra Branca,IPCA,9,2026-09,4.6,67200.0,70291.2,Aplicado
+C055,CD Pedra Branca,INPC,10,2026-10,4.4,303400.0,316749.6,Aplicado
+C056,CD Nova Era,IPCA,8,2026-08,4.6,195900.0,204911.4,Aplicado
+C057,Edifício Corporativo Vida,INPC,11,2026-11,4.4,116600.0,121730.4,Aplicado
+C058,Indústria Serra Azul Oeste,IPCA,12,2025-12,4.6,354200.0,370493.2,Aplicado
+C059,Indústria Atlântico,IPCA,2,2026-02,4.6,266800.0,279072.8,Aplicado
+C060,Edifício Corporativo Jequitibá,IPCA,12,2025-12,4.6,96500.0,100939.0,Aplicado
+C061,Edifício Corporativo Topázio,IPCA,3,2026-03,4.6,231000.0,241626.0,Aplicado
+C062,Centro Administrativo Equilíbrio,IPCA,8,2026-08,4.6,407700.0,426454.2,Aplicado
+C063,Centro Administrativo Cedro Sul,IPCA,6,2026-06,4.6,331500.0,346749.0,Aplicado
+C064,CD Itaúna Park,IPCA,5,2026-05,4.6,269300.0,281687.8,Aplicado
+C065,Shopping Monte Alto Leste,IPCA,11,2026-11,4.6,163800.0,171334.8,Aplicado
+C066,Shopping Atlântico,IPCA,3,2026-03,4.6,247300.0,258675.8,Aplicado
+C067,Centro Administrativo Ipê Dourado,IPCA,8,2026-08,4.6,275500.0,288173.0,Aplicado
+C068,Hospital Equilíbrio,INPC,4,2026-04,4.4,518300.0,541105.2,Aplicado
+C069,Hospital Topázio,IGP-M,9,2026-09,3.2,195200.0,201446.4,Aplicado
+C070,Edifício Corporativo Mirante Leste,IGP-M,7,2026-07,3.2,516300.0,532821.6,Aplicado
+C071,Colégio Farol,IPCA,6,2026-06,4.6,344000.0,359824.0,Aplicado
+C072,CD Aroeira,IPCA,5,2026-05,4.6,280100.0,292984.6,Aplicado
+C073,Condomínio Vale Verde,IGP-M,6,2026-06,3.2,248400.0,256348.8,Aplicado
+C074,Edifício Corporativo Serra Azul,IPCA,5,2026-05,4.6,126600.0,132423.6,Aplicado
+C075,Centro Administrativo Topázio,IGP-M,5,2026-05,3.2,280200.0,289166.4,Aplicado
+C076,Colégio Jequitibá Leste,IPCA,10,2026-10,4.6,490200.0,512749.2,Aplicado
+C077,Centro Administrativo Estrela Guia II,IPCA,12,2025-12,4.6,633300.0,662431.8,Aplicado
+C078,CD Monte Alto,INPC,11,2026-11,4.4,498100.0,520016.4,Aplicado
+C079,Centro Administrativo Nova Era,IPCA,9,2026-09,4.6,284700.0,297796.2,Aplicado
+C080,Edifício Corporativo Pedra Branca,INPC,7,2026-07,4.4,88600.0,92498.4,Aplicado
+C081,Hospital Paineira,IPCA,5,2026-05,4.6,584900.0,611805.4,Aplicado
+C082,Edifício Corporativo Monte Alto,IPCA,2,2026-02,4.6,378400.0,395806.4,Aplicado
+C083,Colégio Topázio,IPCA,6,2026-06,4.6,145900.0,152611.4,Aplicado
+C084,Colégio Ipê Dourado,IPCA,2,2026-02,4.6,209500.0,219137.0,Aplicado
+C085,Hospital Alvorada,IPCA,3,2026-03,4.6,406600.0,425303.6,Aplicado
+C086,Colégio Equilíbrio Leste,IPCA,12,2025-12,4.6,432200.0,452081.2,Aplicado
+C087,Colégio Brisa,IPCA,2,2026-02,4.6,612400.0,640570.4,Aplicado
+C088,CD Cedro,IPCA,2,2026-02,4.6,223500.0,233781.0,Aplicado
+C089,Indústria Mirante,IPCA,3,2026-03,4.6,126000.0,131796.0,Aplicado
+C090,Centro Administrativo Alvorada Sul,IPCA,11,2026-11,4.6,415300.0,434403.8,Aplicado
+C091,CD Farol,IGP-M,8,2026-08,3.2,393900.0,406504.8,Aplicado
+C092,Shopping Topázio,IPCA,5,2026-05,4.6,597800.0,625298.8,Aplicado
+C093,CD Vale Verde,INPC,5,2026-05,4.4,318900.0,332931.6,Aplicado
+C094,Centro Administrativo Lago Sereno II,IPCA,2,2026-02,4.6,203300.0,212651.8,Aplicado
+C095,Colégio Laranjeiras,IPCA,5,2026-05,4.6,203600.0,212965.6,Aplicado
+C096,Edifício Corporativo Estrela Guia,IPCA,8,2026-08,4.6,381000.0,398526.0,Aplicado
+C097,Centro Administrativo Primavera,IPCA,9,2026-09,4.6,226400.0,236814.4,Aplicado
+C098,CD Oásis,IPCA,5,2026-05,4.6,278700.0,291520.2,Aplicado
+C099,Edifício Corporativo Nova Era,INPC,12,2025-12,4.4,473600.0,494438.4,Aplicado
+C100,Indústria Mirante Sul,IGP-M,11,2026-11,3.2,396600.0,409291.2,Aplicado

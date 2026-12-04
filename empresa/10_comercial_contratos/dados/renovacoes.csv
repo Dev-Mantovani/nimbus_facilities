@@ -1,0 +1,101 @@
+contrato_id,cliente,inicio_vigencia,fim_vigencia,dias_para_vencer,situacao,faturamento_contratado,gestor
+C001,Shopping Aurora,2024-11-27,2027-11-27,372,Vigente,860400.0,Fábio Lacerda
+C002,Hospital Vida,2024-02-10,2027-02-10,82,Em negociação,1073200.0,Diego Prado
+C003,Indústria Pioneiro,2025-01-14,2028-01-14,420,Vigente,422200.0,Fábio Lacerda
+C004,Colégio Horizonte,2023-02-09,2026-02-09,-284,Renovado,314100.0,Heitor Campos
+C005,Edifício Corporativo Atlântico,2023-04-27,2026-04-27,-207,Renovado,520400.0,Fábio Lacerda
+C006,Condomínio Portal,2023-08-04,2026-08-04,-108,Renovado,312200.0,Fábio Lacerda
+C007,Edifício Corporativo Itaúna Park,2023-04-14,2026-04-14,-220,Renovado,216200.0,Elisa Fontes
+C008,Shopping Ipê Dourado,2023-09-06,2026-09-06,-75,Renovado,458000.0,Diego Prado
+C009,Edifício Corporativo Brisa,2025-01-02,2028-01-02,408,Vigente,206200.0,Fábio Lacerda
+C010,Centro Administrativo Rio Claro,2023-08-03,2026-08-03,-109,Renovado,261600.0,Carla Menezes
+C011,CD Âncora,2024-10-07,2027-10-07,321,Vigente,228400.0,Fábio Lacerda
+C012,Hospital Estrela Guia,2024-03-19,2027-03-19,119,Renovado,276500.0,Fábio Lacerda
+C013,Colégio Vida,2023-04-04,2026-04-04,-230,Renovado,339000.0,Elisa Fontes
+C014,Indústria Estrela Guia,2023-09-06,2026-09-06,-75,Renovado,446000.0,Diego Prado
+C015,Shopping Monte Alto,2025-03-17,2028-03-17,483,Vigente,517100.0,Bruno Tavares
+C016,Shopping Oásis,2023-08-01,2026-08-01,-111,Renovado,122000.0,Ana Ribeiro
+C017,Colégio Vale Verde,2023-05-29,2026-05-28,-176,Renovado,200000.0,Gabriela Nunes
+C018,Colégio Aurora,2024-01-05,2027-01-05,46,Renovado,216000.0,Carla Menezes
+C019,Hospital Portal,2025-02-26,2028-02-26,463,Vigente,665300.0,Diego Prado
+C020,Hospital Aurora,2023-09-24,2026-09-24,-57,Renovado,95900.0,Elisa Fontes
+C021,CD Primavera,2023-09-28,2026-09-28,-53,Renovado,201600.0,Diego Prado
+C022,Shopping Farol,2023-01-06,2026-01-06,-318,Renovado,309100.0,Heitor Campos
+C023,Centro Administrativo Atlântico,2024-04-22,2027-04-22,153,Vigente,82500.0,Heitor Campos
+C024,Indústria Lago Sereno,2025-06-14,2028-06-14,572,Vigente,133300.0,Fábio Lacerda
+C025,CD Mirante,2023-09-14,2026-09-14,-67,Renovado,363100.0,Gabriela Nunes
+C026,Indústria Portal,2024-10-24,2027-10-24,338,Vigente,290800.0,Heitor Campos
+C027,Colégio Jequitibá,2023-04-02,2026-04-02,-232,Renovado,255900.0,Gabriela Nunes
+C028,Centro Administrativo Cedro,2024-10-27,2027-10-27,341,Vigente,234600.0,Bruno Tavares
+C029,Indústria Serra Azul,2023-07-29,2026-07-28,-115,Renovado,377700.0,Bruno Tavares
+C030,Indústria Ventura,2025-05-14,2028-05-14,541,Vigente,398100.0,Gabriela Nunes
+C031,Condomínio Integração,2024-07-06,2027-07-06,228,Vigente,240900.0,Heitor Campos
+C032,Centro Administrativo Acácia,2023-03-23,2026-03-23,-242,Não renovado,130500.0,Carla Menezes
+C033,Centro Administrativo Estrela Guia,2024-03-18,2027-03-18,118,Em risco,317600.0,Diego Prado
+C034,Edifício Corporativo Girassol,2025-01-05,2028-01-05,411,Vigente,308700.0,Gabriela Nunes
+C035,Centro Administrativo Alvorada,2025-04-22,2028-04-22,519,Vigente,140200.0,Gabriela Nunes
+C036,Edifício Corporativo Atlântico II,2024-09-09,2027-09-09,293,Vigente,682600.0,Carla Menezes
+C037,Centro Administrativo Lago Sereno,2023-02-09,2026-02-09,-284,Renovado,74600.0,Heitor Campos
+C038,Shopping Pioneiro,2023-05-09,2026-05-09,-195,Renovado,205500.0,Ana Ribeiro
+C039,Condomínio Paineira,2023-08-09,2026-08-09,-103,Renovado,66500.0,Ana Ribeiro
+C040,Indústria Integração,2024-07-21,2027-07-21,243,Vigente,611400.0,Ana Ribeiro
+C041,Shopping Horizonte,2023-07-17,2026-07-17,-126,Renovado,335600.0,Heitor Campos
+C042,Edifício Corporativo Itaúna Park Norte,2024-05-02,2027-05-02,163,Vigente,277900.0,Carla Menezes
+C043,Shopping Jequitibá,2023-09-08,2026-09-08,-73,Renovado,242500.0,Bruno Tavares
+C044,Colégio Equilíbrio,2024-03-05,2027-03-05,105,Renovado,227700.0,Diego Prado
+C045,Edifício Corporativo Mirante,2024-07-17,2027-07-17,239,Vigente,148600.0,Gabriela Nunes
+C046,Colégio Monte Alto,2025-02-20,2028-02-20,457,Vigente,336200.0,Gabriela Nunes
+C047,Condomínio Aurora,2023-05-19,2026-05-19,-185,Renovado,546000.0,Diego Prado
+C048,Centro Administrativo Ventura,2023-10-28,2026-10-28,-23,Renovado,269200.0,Ana Ribeiro
+C049,CD Brisa,2024-02-08,2027-02-08,80,Em negociação,272400.0,Heitor Campos
+C050,Shopping Cedro,2023-06-24,2026-06-24,-149,Renovado,371300.0,Diego Prado
+C051,Centro Administrativo Cedro Oeste,2024-10-31,2027-10-28,342,Vigente,297200.0,Elisa Fontes
+C052,Condomínio Equilíbrio,2024-03-24,2027-03-24,124,Vigente,129700.0,Diego Prado
+C053,Shopping Oásis Centro,2023-10-04,2026-10-04,-47,Renovado,375200.0,Fábio Lacerda
+C054,Centro Administrativo Pedra Branca,2023-09-14,2026-09-14,-67,Renovado,67200.0,Heitor Campos
+C055,CD Pedra Branca,2024-10-22,2027-10-22,336,Vigente,303400.0,Heitor Campos
+C056,CD Nova Era,2024-08-07,2027-08-07,260,Vigente,195900.0,Ana Ribeiro
+C057,Edifício Corporativo Vida,2024-11-27,2027-11-27,372,Vigente,116600.0,Ana Ribeiro
+C058,Indústria Serra Azul Oeste,2023-12-28,2026-12-28,38,Em negociação,354200.0,Gabriela Nunes
+C059,Indústria Atlântico,2025-02-18,2028-02-18,455,Vigente,266800.0,Bruno Tavares
+C060,Edifício Corporativo Jequitibá,2023-12-20,2026-12-20,30,Em risco,96500.0,Carla Menezes
+C061,Edifício Corporativo Topázio,2025-03-09,2028-03-09,475,Vigente,231000.0,Heitor Campos
+C062,Centro Administrativo Equilíbrio,2024-08-11,2027-08-11,264,Vigente,407700.0,Ana Ribeiro
+C063,Centro Administrativo Cedro Sul,2025-06-14,2028-06-14,572,Vigente,331500.0,Bruno Tavares
+C064,CD Itaúna Park,2023-05-06,2026-05-06,-198,Renovado,269300.0,Ana Ribeiro
+C065,Shopping Monte Alto Leste,2024-11-30,2027-11-28,373,Vigente,163800.0,Ana Ribeiro
+C066,Shopping Atlântico,2024-03-16,2027-03-16,116,Em negociação,247300.0,Bruno Tavares
+C067,Centro Administrativo Ipê Dourado,2023-08-11,2026-08-11,-101,Renovado,275500.0,Heitor Campos
+C068,Hospital Equilíbrio,2023-04-10,2026-04-10,-224,Não renovado,518300.0,Diego Prado
+C069,Hospital Topázio,2023-09-20,2026-09-20,-61,Renovado,195200.0,Carla Menezes
+C070,Edifício Corporativo Mirante Leste,2024-07-26,2027-07-26,248,Vigente,516300.0,Carla Menezes
+C071,Colégio Farol,2024-06-18,2027-06-18,210,Vigente,344000.0,Ana Ribeiro
+C072,CD Aroeira,2024-05-30,2027-05-28,189,Vigente,280100.0,Heitor Campos
+C073,Condomínio Vale Verde,2024-06-20,2027-06-20,212,Vigente,248400.0,Elisa Fontes
+C074,Edifício Corporativo Serra Azul,2023-05-15,2026-05-15,-189,Renovado,126600.0,Diego Prado
+C075,Centro Administrativo Topázio,2025-05-15,2028-05-15,542,Vigente,280200.0,Carla Menezes
+C076,Colégio Jequitibá Leste,2024-10-20,2027-10-20,334,Vigente,490200.0,Gabriela Nunes
+C077,Centro Administrativo Estrela Guia II,2023-12-06,2026-12-06,16,Em negociação,633300.0,Elisa Fontes
+C078,CD Monte Alto,2023-11-01,2026-11-01,-19,Renovado,498100.0,Diego Prado
+C079,Centro Administrativo Nova Era,2023-09-08,2026-09-08,-73,Renovado,284700.0,Bruno Tavares
+C080,Edifício Corporativo Pedra Branca,2023-07-30,2026-07-28,-115,Não renovado,88600.0,Carla Menezes
+C081,Hospital Paineira,2024-05-12,2027-05-12,173,Vigente,584900.0,Ana Ribeiro
+C082,Edifício Corporativo Monte Alto,2025-02-02,2028-02-02,439,Vigente,378400.0,Carla Menezes
+C083,Colégio Topázio,2023-06-11,2026-06-11,-162,Renovado,145900.0,Elisa Fontes
+C084,Colégio Ipê Dourado,2023-02-02,2026-02-02,-291,Renovado,209500.0,Heitor Campos
+C085,Hospital Alvorada,2024-03-09,2027-03-09,109,Renovado,406600.0,Gabriela Nunes
+C086,Colégio Equilíbrio Leste,2023-12-27,2026-12-27,37,Em risco,432200.0,Carla Menezes
+C087,Colégio Brisa,2023-02-21,2026-02-21,-272,Renovado,612400.0,Gabriela Nunes
+C088,CD Cedro,2023-02-25,2026-02-25,-268,Renovado,223500.0,Bruno Tavares
+C089,Indústria Mirante,2023-03-07,2026-03-07,-258,Renovado,126000.0,Diego Prado
+C090,Centro Administrativo Alvorada Sul,2024-11-06,2027-11-06,351,Vigente,415300.0,Fábio Lacerda
+C091,CD Farol,2024-08-05,2027-08-05,258,Vigente,393900.0,Carla Menezes
+C092,Shopping Topázio,2023-05-27,2026-05-27,-177,Renovado,597800.0,Gabriela Nunes
+C093,CD Vale Verde,2024-05-02,2027-05-02,163,Vigente,318900.0,Ana Ribeiro
+C094,Centro Administrativo Lago Sereno II,2025-02-26,2028-02-26,463,Vigente,203300.0,Gabriela Nunes
+C095,Colégio Laranjeiras,2025-05-09,2028-05-09,536,Vigente,203600.0,Heitor Campos
+C096,Edifício Corporativo Estrela Guia,2023-08-21,2026-08-21,-91,Renovado,381000.0,Elisa Fontes
+C097,Centro Administrativo Primavera,2024-09-21,2027-09-21,305,Vigente,226400.0,Gabriela Nunes
+C098,CD Oásis,2023-05-05,2026-05-05,-199,Renovado,278700.0,Fábio Lacerda
+C099,Edifício Corporativo Nova Era,2024-12-17,2027-12-17,392,Vigente,473600.0,Fábio Lacerda
+C100,Indústria Mirante Sul,2024-11-17,2027-11-17,362,Vigente,396600.0,Carla Menezes

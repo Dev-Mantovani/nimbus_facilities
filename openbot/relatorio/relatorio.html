@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relatório do Gerente de Operações</title>
+<style>
+:root{--ink:#1a1a1a;--mut:#6b6b6b;--line:#e4e4e4;--bg:#f6f6f4;--red:#c4002a;--green:#0b6e4f;--gold:#f5c518}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 20px 48px}
+header h1{margin:0;font-size:22px}header p{margin:2px 0 0;color:var(--mut);font-size:13px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:16px}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi small{display:block;color:var(--mut);font-size:12px}.kpi b{display:block;font-size:26px;margin-top:2px}
+.meta{display:inline-block;margin-top:6px;background:var(--gold);color:#222;font-weight:600;font-size:13px;padding:2px 8px;border-radius:6px}
+.sim{color:var(--green)}.nao{color:var(--red)}
+.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:5px 0;border-bottom:1px solid var(--line)}
+td.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sub td{color:var(--mut);font-size:13px;border-bottom:none;padding:2px 0}tr.sub td:first-child{padding-left:18px}
+tr.tot td{font-weight:700;border-top:1px solid #bbb}
+tr.dest td{font-weight:700;background:#fff8d6}
+ul{margin:0;padding-left:20px}li{margin:4px 0}p.res{margin:0;font-size:16px}
+svg text{font:11px system-ui,sans-serif;fill:#555}
+.leg{font-size:12px;color:var(--mut);margin-top:6px}.leg i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:middle}
+.erro{padding:20px;background:#fff3f3;border:1px solid #f0b4b4;border-radius:10px}
+.bt{margin-top:16px;text-align:right}.bt button{padding:6px 12px;border:1px solid #bbb;border-radius:8px;background:#fff;cursor:pointer}
+@media(max-width:760px){.kpis,.cols{grid-template-columns:1fr}}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4;margin:10mm}
+@media print{body{background:#fff;font-size:12px}.wrap{max-width:none;padding:0}.bt{display:none}.card,.kpi{break-inside:avoid;margin-top:10px;padding:10px 12px}.kpis{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.cols{grid-template-columns:1fr 1fr;gap:10px}.kpi b{font-size:20px}td{padding:3px 0}tr.sub td{font-size:11px}}
+</style></head><body><div class="wrap" id="app"></div>
+<script src="dados.js"></script>
+<script>
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const R=v=>(v<0?"−":"")+"R$ "+Math.abs(v).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const K=v=>Math.abs(v)>=1000?(v/1000).toLocaleString("pt-BR",{maximumFractionDigits:0})+" mil":String(Math.round(v));
+const app=document.getElementById("app");
+function lista(tit,itens){if(!itens||!itens.length)return;const c=$("section","card");c.append($("h2","",tit));const u=$("ul");itens.forEach(i=>u.append($("li","",i)));c.append(u);app.append(c)}
+function grafico(serie){
+  const W=480,H=230,L=44,B=28,T=10,n=serie.length,vals=serie.flatMap(s=>[s.lucro_real,s.meta]);
+  const max=Math.max(...vals,1),min=Math.min(0,...vals),y=v=>T+(H-T-B)*(1-(v-min)/(max-min||1));
+  const bw=(W-L-8)/n,ns="http://www.w3.org/2000/svg",s=document.createElementNS(ns,"svg");
+  s.setAttribute("viewBox",`0 0 ${W} ${H}`);s.setAttribute("width","100%");
+  const add=(t,a,x)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;s.append(e);return e};
+  add("line",{x1:L,x2:W,y1:y(0),y2:y(0),stroke:"#999"});
+  [max,max/2].forEach(v=>{add("line",{x1:L,x2:W,y1:y(v),y2:y(v),stroke:"#eee"});add("text",{x:L-4,y:y(v)+4,"text-anchor":"end"},K(v))});
+  serie.forEach((p,i)=>{const x=L+i*bw+bw*.18,w=bw*.64,top=y(Math.max(p.lucro_real,0)),h=Math.abs(y(p.lucro_real)-y(0));
+    const bat=p.lucro_real>=p.meta;
+    const r=add("rect",{x,y:p.lucro_real>=0?top:y(0),width:w,height:Math.max(h,1),fill:bat?"#0b6e4f":"#c4002a",rx:3});
+    r.append(Object.assign(document.createElementNS(ns,"title"),{textContent:`${p.mes}: lucro real ${R(p.lucro_real)} · meta ${R(p.meta)}`}));
+    add("text",{x:x+w/2,y:H-10,"text-anchor":"middle"},p.mes.slice(2)) });
+  const pts=serie.map((p,i)=>`${L+i*bw+bw/2},${y(p.meta)}`).join(" ");
+  add("polyline",{points:pts,fill:"none",stroke:"#222","stroke-width":2,"stroke-dasharray":"5 4"});
+  return s}
+try{
+  const D=window.DADOS;if(!D)throw new Error("dados.js não encontrado na mesma pasta.");
+  const h=$("header");h.append($("h1","",`${D.contrato.id} · ${D.contrato.cliente}`),$("p","",`Resultado de ${D.mes} · Relatório do Gerente de Operações · dados fictícios (Nimbus Facilities)`));app.append(h);
+  if(D.resumo){const c=$("section","card");c.append($("h2","","Resumo"),$("p","res",D.resumo));app.append(c)}
+  const k=D.kpis,g=$("div","kpis");
+  const k1=$("div","kpi");k1.append($("small","","Lucro real"),$("b","",R(k.lucro_real)));k1.append($("span","meta","Meta "+R(k.meta)));
+  const k2=$("div","kpi");k2.append($("small","","Bateu a meta?"),$("b",k.bateu?"sim":"nao",k.bateu?"Sim":"Não"),$("small","",(k.diferenca>=0?"Sobrou ":"Faltou ")+R(Math.abs(k.diferenca))));
+  const k3=$("div","kpi");k3.append($("small","","Postos ativos"),$("b","",String(k.postos)));
+  g.append(k1,k2,k3);app.append(g);
+  const cols=$("div","cols");app.append(cols);
+  const c1=$("section","card");c1.append($("h2","","Conta do contrato em "+D.mes));const t=$("table");
+  (D.conta||[]).forEach(r=>{const tr=$("tr",r.t||"");tr.append($("td","",r.r),$("td","v",R(r.v)));t.append(tr)});c1.append(t);cols.append(c1);
+  const c2=$("section","card");c2.append($("h2","","Lucro real x meta, mês a mês"));
+  if(D.serie&&D.serie.length){c2.append(grafico(D.serie));const l=$("div","leg");l.innerHTML='<i style="background:#0b6e4f"></i>bateu a meta <i style="background:#c4002a;margin-left:10px"></i>abaixo da meta <i style="background:#222;margin-left:10px"></i>meta (tracejado)';c2.append(l)}
+  cols.append(c2);
+  lista("Fatos",D.fatos);lista("Hipóteses",D.hipoteses);lista("Próximos passos",D.proximos);lista("O que falta para confirmar",D.falta);
+  const b=$("div","bt");const bt=$("button","","Salvar como PDF");bt.onclick=()=>print();b.append(bt);app.append(b);
+}catch(e){app.append($("div","erro","Não foi possível montar o relatório: "+e.message))}
+</script></body></html>

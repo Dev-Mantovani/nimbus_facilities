@@ -1,0 +1,1489 @@
+funcionario_id,nome,contrato_id,cargo,admissao,data_desligamento,tempo_casa_meses,tipo,motivo,aviso_previo
+E00004,Fernanda Oliveira Cardoso,C001,Auxiliar de Limpeza,2024-04-08,2026-07-18,27.3,Pedido de demissão,Distância do posto,Indenizado
+E00005,Patrícia Silva Souza,C001,Auxiliar de Limpeza,2022-08-07,2026-01-10,41.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E00017,Vera Lima Moura,C001,Auxiliar de Limpeza,2025-01-10,2026-07-18,18.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00021,Leandro Mendes Costa,C001,Auxiliar de Limpeza,2022-11-22,2026-11-09,47.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E00023,Márcio Fonseca Ramos,C001,Auxiliar de Limpeza,2025-06-16,2026-07-03,12.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00025,Hugo Mendes Ramos,C001,Auxiliar de Limpeza,2023-03-08,2026-10-29,43.7,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00026,Rafael Monteiro Silva,C001,Auxiliar de Limpeza,2023-06-03,2026-04-07,34.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00027,Daniela Teixeira Gomes,C001,Auxiliar de Limpeza,2024-05-20,2026-09-13,27.8,Pedido de demissão,Distância do posto,Trabalhado
+E00044,Rosângela Souza Martins,C001,Auxiliar de Limpeza,2023-02-27,2026-02-14,35.6,Pedido de demissão,Distância do posto,Trabalhado
+E00053,Gisele Freitas Martins,C001,Auxiliar de Limpeza,2022-10-25,2026-07-08,44.4,Sem justa causa,Reestruturação do posto,Trabalhado
+E00057,Marcos Martins Oliveira,C001,Auxiliar de Limpeza,2022-07-27,2026-08-17,48.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00059,Gilberto Dias Pinto,C001,Auxiliar de Limpeza,2024-06-02,2026-04-02,22.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00061,Kléber Melo Carvalho,C001,Auxiliar de Limpeza,2024-02-24,2026-05-14,26.6,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00070,Cristiane Araújo Nascimento,C001,Controlador de Acesso,2023-10-11,2026-01-06,26.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00074,João Gomes Teixeira,C001,Controlador de Acesso,2023-08-14,2026-11-04,38.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00075,Rodrigo Pereira Cardoso,C001,Controlador de Acesso,2022-09-29,2026-04-28,42.9,Pedido de demissão,Mudança de cidade,Indenizado
+E00077,Fábio Moreira Moura,C001,Controlador de Acesso,2023-02-28,2026-06-27,39.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00082,Francisca Pinto Pinto,C001,Controlador de Acesso,2023-10-12,2026-07-25,33.4,Pedido de demissão,Motivo pessoal,Indenizado
+E00093,Rafael Ramos Oliveira,C001,Recepcionista,2024-04-12,2026-07-17,27.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00094,Fábio Castro Castro,C001,Recepcionista,2025-10-06,2026-11-07,13.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00095,Sandra Correia Ramos,C001,Recepcionista,2023-01-25,2026-03-19,37.7,Sem justa causa,Reestruturação do posto,Indenizado
+E00099,Wagner Correia Nunes,C001,Recepcionista,2025-10-30,2025-12-11,1.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00113,Patrícia Dias Martins,C001,Jardineiro,2023-10-28,2026-06-03,31.2,Pedido de demissão,Motivo pessoal,Trabalhado
+E00115,Leandro Campos Campos,C001,Jardineiro,2024-09-05,2026-08-30,23.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00120,Larissa Carvalho Cardoso,C001,Encarregado,2024-11-13,2025-12-18,13.1,Justa causa,Abandono de emprego,Não se aplica
+E00123,Fernanda Oliveira Silva,C001,Encarregado,2022-10-28,2025-12-08,37.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00124,Sandra Pereira Vieira,C001,Encarregado,2025-04-26,2026-04-07,11.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00126,Vanessa Martins Cavalcanti,C001,Encarregado,2024-05-21,2026-10-16,28.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00129,Jéssica Carvalho Rodrigues,C001,Supervisor,2023-01-27,2026-10-10,44.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00131,Carlos Vieira Teixeira,C002,Auxiliar de Limpeza,2025-06-06,2025-12-21,6.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00133,Adriana Pinto Freitas,C002,Auxiliar de Limpeza,2025-05-05,2026-08-04,15.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00136,Marcos Ramos Rocha,C002,Auxiliar de Limpeza,2025-07-16,2026-04-11,8.8,Pedido de demissão,Mudança de cidade,Indenizado
+E00149,Paulo Moreira Gomes,C002,Auxiliar de Limpeza,2023-02-03,2026-01-25,35.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E00150,Aline Teixeira Mendes,C002,Auxiliar de Limpeza,2025-08-02,2026-07-27,11.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00151,Fábio Rodrigues Cardoso,C002,Auxiliar de Limpeza,2024-08-04,2026-04-06,20.0,Pedido de demissão,Distância do posto,Trabalhado
+E00152,Edson Freitas Mendes,C002,Auxiliar de Limpeza,2025-03-13,2026-07-14,16.0,Pedido de demissão,Distância do posto,Indenizado
+E00153,Priscila Ramos Lima,C002,Auxiliar de Limpeza,2025-06-02,2026-03-09,9.2,Justa causa,Faltas reiteradas,Não se aplica
+E00157,Carlos Teixeira Rocha,C002,Auxiliar de Limpeza,2025-02-03,2026-01-11,11.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00159,Lucas Batista Pereira,C002,Auxiliar de Limpeza,2024-09-07,2025-12-27,15.6,Justa causa,Faltas reiteradas,Não se aplica
+E00162,Cristiane Costa Dias,C002,Auxiliar de Limpeza,2025-09-02,2026-11-13,14.4,Sem justa causa,Reestruturação do posto,Indenizado
+E00164,Maria Cardoso Pinto,C002,Auxiliar de Limpeza,2024-03-21,2026-09-04,29.5,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00169,Otávio Santos Correia,C002,Auxiliar de Limpeza,2024-08-18,2026-03-26,19.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00170,Ana Barbosa Melo,C002,Auxiliar de Limpeza,2025-10-29,2026-05-27,6.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00177,Sandra Ramos Vieira,C002,Auxiliar de Limpeza,2024-10-01,2026-06-24,20.7,Pedido de demissão,Mudança de cidade,Indenizado
+E00182,Bruna Rodrigues Gomes,C002,Auxiliar de Limpeza,2022-11-14,2025-12-30,37.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00188,Wagner Moura Costa,C002,Auxiliar de Limpeza,2025-06-26,2026-01-17,6.7,Sem justa causa,Reestruturação do posto,Indenizado
+E00190,Fábio Melo Cavalcanti,C002,Auxiliar de Limpeza,2023-08-29,2026-07-04,34.2,Pedido de demissão,Mudança de cidade,Indenizado
+E00196,Marcos Barbosa Rocha,C002,Auxiliar de Limpeza,2025-04-01,2026-01-21,9.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E00199,Luiz Martins Vieira,C002,Auxiliar de Limpeza,2024-01-15,2026-06-05,28.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00207,Hugo Freitas Rocha,C002,Auxiliar de Limpeza,2025-11-20,2026-01-18,1.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00208,Roberto Nunes Cardoso,C002,Auxiliar de Limpeza,2025-07-05,2026-01-19,6.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00213,Renata Castro Fonseca,C002,Auxiliar de Limpeza,2024-05-02,2026-02-18,21.6,Pedido de demissão,Mudança de cidade,Trabalhado
+E00214,Vanessa Almeida Rodrigues,C002,Auxiliar de Limpeza,2022-10-16,2026-11-01,48.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00217,Lucas Araújo Lima,C002,Auxiliar de Limpeza,2025-07-05,2026-09-14,14.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00218,Daniela Nascimento Dias,C002,Auxiliar de Limpeza,2023-10-24,2026-02-09,27.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00219,Priscila Pinto Rocha,C002,Auxiliar de Limpeza,2024-07-10,2026-04-24,21.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00222,Daniela Oliveira Freitas,C002,Auxiliar de Limpeza,2023-02-03,2026-11-08,45.1,Pedido de demissão,Mudança de cidade,Indenizado
+E00232,Cristiane Moura Correia,C002,Controlador de Acesso,2023-04-18,2026-02-08,33.7,Justa causa,Descumprimento de norma interna,Não se aplica
+E00236,Rosângela Santos Rodrigues,C002,Controlador de Acesso,2025-11-14,2026-10-13,10.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00238,Cristiane Souza Pereira,C002,Controlador de Acesso,2025-03-25,2026-07-07,15.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00240,Patrícia Costa Costa,C002,Recepcionista,2023-09-15,2026-03-09,29.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00241,Márcia Martins Rocha,C002,Recepcionista,2023-02-04,2026-01-16,35.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00246,Leandro Monteiro Souza,C002,Recepcionista,2023-04-09,2026-06-17,38.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00251,Kléber Cavalcanti Freitas,C002,Recepcionista,2025-07-27,2026-07-14,11.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E00255,Diego Castro Freitas,C002,Recepcionista,2023-03-13,2026-09-14,42.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00256,Rafael Santos Souza,C002,Técnico de Manutenção,2023-10-20,2026-01-14,26.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00259,Otávio Castro Almeida,C002,Técnico de Manutenção,2025-08-09,2026-01-20,5.4,Pedido de demissão,Mudança de cidade,Indenizado
+E00261,Luciana Campos Teixeira,C002,Técnico de Manutenção,2022-08-04,2025-12-24,40.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E00265,Vera Rocha Oliveira,C002,Técnico de Manutenção,2024-12-12,2026-03-07,14.8,Sem justa causa,Reestruturação do posto,Indenizado
+E00270,Sérgio Cardoso Cardoso,C002,Copeira,2024-02-29,2026-10-04,31.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E00273,Cristiane Monteiro Carvalho,C002,Copeira,2023-04-10,2026-08-22,40.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00274,Rafael Cardoso Cavalcanti,C002,Copeira,2024-10-09,2026-05-05,18.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00277,Paulo Fonseca Martins,C002,Copeira,2025-08-09,2026-06-15,10.2,Justa causa,Faltas reiteradas,Não se aplica
+E00278,Luiz Freitas Mendes,C002,Copeira,2023-08-22,2026-10-22,38.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E00280,Natália Martins Freitas,C002,Encarregado,2022-09-28,2026-08-14,46.5,Pedido de demissão,Motivo pessoal,Trabalhado
+E00281,Antônio Carvalho Cardoso,C002,Encarregado,2025-06-16,2026-03-21,9.1,Sem justa causa,Reestruturação do posto,Indenizado
+E00288,Camila Moreira Correia,C002,Supervisor,2024-11-21,2026-10-02,22.3,Sem justa causa,Reestruturação do posto,Indenizado
+E00289,Hugo Santos Barbosa,C002,Supervisor,2024-02-20,2026-06-23,28.1,Justa causa,Abandono de emprego,Não se aplica
+E00293,Kléber Nascimento Cardoso,C003,Auxiliar de Limpeza,2025-01-08,2026-06-23,17.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E00296,Diego Cavalcanti Cavalcanti,C003,Auxiliar de Limpeza,2024-04-05,2026-04-05,24.0,Justa causa,Abandono de emprego,Não se aplica
+E00297,Fábio Almeida Martins,C003,Auxiliar de Limpeza,2023-04-09,2025-12-23,32.5,Pedido de demissão,Distância do posto,Trabalhado
+E00300,Sandra Teixeira Souza,C003,Auxiliar de Limpeza,2024-12-31,2025-12-07,11.2,Justa causa,Descumprimento de norma interna,Não se aplica
+E00312,Antônio Moura Santos,C003,Auxiliar de Limpeza,2024-06-06,2026-10-02,27.9,Pedido de demissão,Motivo pessoal,Trabalhado
+E00320,Márcio Batista Mendes,C003,Auxiliar de Limpeza,2023-07-25,2026-11-03,39.3,Justa causa,Faltas reiteradas,Não se aplica
+E00323,Gisele Batista Mendes,C003,Controlador de Acesso,2023-03-03,2026-04-16,37.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00325,Rafael Carvalho Ribeiro,C003,Controlador de Acesso,2024-05-23,2025-12-29,19.2,Sem justa causa,Reestruturação do posto,Indenizado
+E00328,Camila Batista Freitas,C003,Controlador de Acesso,2022-11-19,2025-12-14,36.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00333,Cristiane Almeida Castro,C003,Controlador de Acesso,2024-12-30,2026-01-09,12.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00334,Hugo Teixeira Santos,C003,Controlador de Acesso,2025-04-19,2026-08-31,16.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00336,Antônio Freitas Vieira,C003,Controlador de Acesso,2024-02-24,2026-01-05,22.4,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00340,Sérgio Melo Cardoso,C003,Técnico de Manutenção,2024-03-16,2026-02-18,23.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00341,Camila Melo Moreira,C003,Técnico de Manutenção,2025-08-14,2026-01-01,4.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E00343,Natália Costa Rocha,C003,Técnico de Manutenção,2023-12-25,2026-05-22,28.9,Justa causa,Descumprimento de norma interna,Não se aplica
+E00344,Paulo Souza Correia,C003,Técnico de Manutenção,2023-03-03,2026-11-12,44.3,Pedido de demissão,Mudança de cidade,Indenizado
+E00346,Kléber Monteiro Vieira,C003,Técnico de Manutenção,2025-02-01,2026-03-14,13.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00357,Daniela Fonseca Silva,C003,Encarregado,2024-06-09,2026-02-09,20.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00358,Francisca Cardoso Ribeiro,C003,Encarregado,2025-11-09,2026-11-05,11.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00359,Wagner Castro Martins,C003,Encarregado,2024-08-20,2026-02-17,17.9,Pedido de demissão,Mudança de cidade,Indenizado
+E00365,Maria Araújo Freitas,C004,Auxiliar de Limpeza,2023-05-08,2025-12-18,31.4,Sem justa causa,Reestruturação do posto,Trabalhado
+E00367,Márcia Freitas Martins,C004,Auxiliar de Limpeza,2024-03-03,2026-01-10,22.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00370,Eduardo Costa Teixeira,C004,Auxiliar de Limpeza,2022-11-09,2026-02-02,38.8,Pedido de demissão,Motivo pessoal,Indenizado
+E00373,Lucas Silva Fonseca,C004,Auxiliar de Limpeza,2024-05-04,2026-05-24,24.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00375,Rosângela Nascimento Batista,C004,Auxiliar de Limpeza,2024-09-10,2026-06-08,20.9,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00377,Simone Silva Silva,C004,Auxiliar de Limpeza,2024-06-08,2026-02-12,20.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00380,Bruna Oliveira Barbosa,C004,Auxiliar de Limpeza,2023-12-15,2026-05-02,28.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00382,Larissa Costa Correia,C004,Auxiliar de Limpeza,2022-06-14,2026-08-31,50.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00390,Isabela Vieira Ribeiro,C004,Controlador de Acesso,2023-08-22,2026-09-22,37.0,Pedido de demissão,Mudança de cidade,Indenizado
+E00392,Rafael Correia Freitas,C004,Controlador de Acesso,2024-08-26,2026-06-11,21.5,Sem justa causa,Reestruturação do posto,Indenizado
+E00401,Rodrigo Pinto Cardoso,C004,Jardineiro,2022-06-23,2026-02-13,43.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00403,Vanessa Ramos Rodrigues,C004,Copeira,2025-01-25,2026-10-12,20.5,Pedido de demissão,Motivo pessoal,Trabalhado
+E00407,Isabela Rocha Freitas,C005,Auxiliar de Limpeza,2024-07-20,2025-12-28,17.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00409,Vanessa Oliveira Vieira,C005,Auxiliar de Limpeza,2024-12-26,2026-08-01,19.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00416,Antônio Rodrigues Ramos,C005,Auxiliar de Limpeza,2024-12-19,2026-05-11,16.7,Pedido de demissão,Distância do posto,Trabalhado
+E00419,Hugo Pinto Lima,C005,Auxiliar de Limpeza,2024-07-25,2026-03-22,19.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00421,Larissa Pereira Barbosa,C005,Auxiliar de Limpeza,2025-11-05,2026-05-24,6.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00422,Sérgio Batista Castro,C005,Auxiliar de Limpeza,2022-09-21,2026-01-23,40.1,Pedido de demissão,Distância do posto,Trabalhado
+E00423,Rodrigo Oliveira Martins,C005,Auxiliar de Limpeza,2023-08-06,2026-08-01,35.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00424,Daniela Moura Pereira,C005,Auxiliar de Limpeza,2024-01-25,2026-02-22,24.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E00425,Jéssica Ribeiro Silva,C005,Auxiliar de Limpeza,2023-05-29,2026-08-01,38.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00426,Wagner Cardoso Araújo,C005,Auxiliar de Limpeza,2025-05-10,2026-06-30,13.7,Sem justa causa,Reestruturação do posto,Indenizado
+E00428,Rafael Mendes Costa,C005,Auxiliar de Limpeza,2025-09-23,2026-05-26,8.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00429,Luiz Campos Batista,C005,Auxiliar de Limpeza,2022-10-26,2026-08-01,45.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00431,Juliana Batista Lima,C005,Auxiliar de Limpeza,2022-12-11,2026-08-01,43.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00432,Larissa Carvalho Barbosa,C005,Auxiliar de Limpeza,2022-07-31,2026-08-01,48.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00434,Larissa Cardoso Nascimento,C005,Auxiliar de Limpeza,2023-11-09,2026-08-01,32.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00435,Eduardo Santos Batista,C005,Auxiliar de Limpeza,2023-05-22,2026-01-06,31.5,Pedido de demissão,Motivo pessoal,Trabalhado
+E00436,Rodrigo Gomes Araújo,C005,Auxiliar de Limpeza,2024-07-20,2026-08-01,24.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00437,Daniela Souza Martins,C005,Auxiliar de Limpeza,2024-09-05,2026-08-01,22.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00438,Gisele Almeida Ribeiro,C005,Auxiliar de Limpeza,2022-06-18,2026-05-02,46.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00441,Marcos Correia Pereira,C005,Auxiliar de Limpeza,2024-04-04,2026-05-11,25.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00443,Luciana Rocha Monteiro,C005,Controlador de Acesso,2023-08-12,2026-08-27,36.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00445,Camila Silva Fonseca,C005,Controlador de Acesso,2025-09-09,2026-08-01,10.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00446,Rafael Moura Nunes,C005,Controlador de Acesso,2024-07-03,2026-09-21,26.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E00447,Cristiane Cavalcanti Cardoso,C005,Controlador de Acesso,2023-05-28,2026-02-15,32.7,Pedido de demissão,Mudança de cidade,Indenizado
+E00450,Márcio Teixeira Teixeira,C005,Controlador de Acesso,2023-12-18,2026-08-01,31.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00456,Marcos Santos Monteiro,C005,Recepcionista,2022-11-14,2026-08-01,44.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00457,Leandro Nascimento Cavalcanti,C005,Recepcionista,2025-09-13,2026-08-01,10.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00460,Leandro Ramos Fonseca,C005,Recepcionista,2024-02-29,2026-08-01,29.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00461,Rosângela Cardoso Monteiro,C005,Recepcionista,2023-04-25,2026-02-21,33.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00462,Lucas Barbosa Lima,C005,Recepcionista,2025-05-27,2026-08-01,14.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00464,Camila Teixeira Nunes,C005,Recepcionista,2023-10-09,2026-08-01,33.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00468,Hugo Costa Cardoso,C005,Técnico de Manutenção,2024-10-11,2026-01-24,15.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E00469,Adriana Nascimento Cardoso,C005,Técnico de Manutenção,2024-10-05,2026-05-21,19.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E00471,Hugo Barbosa Mendes,C005,Técnico de Manutenção,2024-11-27,2026-03-28,16.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00473,Aline Rodrigues Santos,C005,Técnico de Manutenção,2024-05-27,2026-03-07,21.3,Pedido de demissão,Motivo pessoal,Indenizado
+E00474,Eduardo Ribeiro Monteiro,C005,Jardineiro,2025-07-18,2026-03-12,7.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00475,Márcia Melo Teixeira,C005,Jardineiro,2022-07-20,2026-08-01,48.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00478,Gilberto Pinto Almeida,C005,Copeira,2025-03-21,2026-11-13,19.8,Pedido de demissão,Mudança de cidade,Trabalhado
+E00485,Rafael Santos Ramos,C005,Supervisor,2023-05-03,2026-05-19,36.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00486,Daniela Almeida Ribeiro,C006,Auxiliar de Limpeza,2022-10-16,2026-10-14,47.9,Pedido de demissão,Distância do posto,Trabalhado
+E00489,Diego Gomes Fonseca,C006,Auxiliar de Limpeza,2023-09-24,2026-05-13,31.6,Sem justa causa,Reestruturação do posto,Indenizado
+E00490,Luiz Araújo Araújo,C006,Auxiliar de Limpeza,2023-08-05,2026-03-19,31.4,Justa causa,Descumprimento de norma interna,Não se aplica
+E00491,Otávio Silva Almeida,C006,Auxiliar de Limpeza,2022-09-22,2025-12-24,39.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E00492,Fernanda Moura Correia,C006,Auxiliar de Limpeza,2023-02-12,2026-05-15,39.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00500,Sandra Fonseca Barbosa,C006,Auxiliar de Limpeza,2022-09-28,2026-06-04,44.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00502,Carlos Santos Batista,C006,Auxiliar de Limpeza,2024-09-11,2025-12-20,15.3,Pedido de demissão,Distância do posto,Indenizado
+E00505,Daniela Nascimento Fonseca,C006,Controlador de Acesso,2022-10-03,2026-10-26,48.8,Justa causa,Faltas reiteradas,Não se aplica
+E00508,Luciana Rocha Santos,C006,Controlador de Acesso,2023-10-12,2026-03-14,29.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00509,Juliana Nascimento Castro,C006,Controlador de Acesso,2025-06-21,2026-07-12,12.7,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00511,Daniela Cardoso Santos,C006,Controlador de Acesso,2023-07-22,2026-02-11,30.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00512,Hugo Nascimento Gomes,C006,Controlador de Acesso,2023-11-13,2026-03-11,27.9,Pedido de demissão,Motivo pessoal,Indenizado
+E00514,Otávio Moreira Teixeira,C006,Controlador de Acesso,2023-08-21,2026-10-05,37.5,Pedido de demissão,Mudança de cidade,Indenizado
+E00536,Luiz Araújo Araújo,C007,Auxiliar de Limpeza,2025-09-16,2025-12-11,2.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00537,Tatiane Barbosa Monteiro,C007,Auxiliar de Limpeza,2023-08-26,2026-05-26,33.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00538,Rodrigo Costa Teixeira,C007,Auxiliar de Limpeza,2023-11-11,2026-08-07,32.9,Sem justa causa,Reestruturação do posto,Trabalhado
+E00540,Otávio Oliveira Correia,C007,Auxiliar de Limpeza,2024-11-12,2026-03-21,16.2,Sem justa causa,Reestruturação do posto,Indenizado
+E00543,Fábio Ramos Campos,C007,Auxiliar de Limpeza,2022-09-28,2026-02-06,40.3,Sem justa causa,Reestruturação do posto,Indenizado
+E00544,Diego Campos Melo,C007,Auxiliar de Limpeza,2025-01-06,2026-10-15,21.3,Pedido de demissão,Distância do posto,Trabalhado
+E00550,Rodrigo Freitas Araújo,C007,Controlador de Acesso,2023-04-29,2026-02-10,33.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00555,Gilberto Cavalcanti Ribeiro,C007,Recepcionista,2025-07-30,2026-09-18,13.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E00556,Vanessa Rocha Fonseca,C007,Recepcionista,2022-08-14,2026-11-16,51.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00565,Vanessa Rodrigues Pereira,C007,Copeira,2024-05-07,2026-04-13,23.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00574,Tatiane Santos Oliveira,C008,Auxiliar de Limpeza,2023-06-15,2025-12-28,30.5,Justa causa,Abandono de emprego,Não se aplica
+E00578,Rafael Melo Campos,C008,Auxiliar de Limpeza,2024-01-20,2025-12-22,23.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00582,Roberto Oliveira Martins,C008,Auxiliar de Limpeza,2025-11-15,2026-07-22,8.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00587,Márcio Oliveira Silva,C008,Auxiliar de Limpeza,2022-07-12,2026-06-22,47.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00595,Roberto Gomes Moreira,C008,Auxiliar de Limpeza,2025-06-07,2026-10-12,16.2,Justa causa,Faltas reiteradas,Não se aplica
+E00596,Renata Oliveira Araújo,C008,Auxiliar de Limpeza,2024-05-22,2026-09-20,28.0,Sem justa causa,Reestruturação do posto,Indenizado
+E00597,Tatiane Oliveira Cardoso,C008,Auxiliar de Limpeza,2023-01-03,2026-11-12,46.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E00603,Hugo Teixeira Moura,C008,Auxiliar de Limpeza,2023-03-26,2026-02-22,35.0,Justa causa,Abandono de emprego,Não se aplica
+E00611,Luiz Cardoso Nascimento,C008,Controlador de Acesso,2023-09-09,2025-12-30,27.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00618,Márcia Silva Lima,C008,Recepcionista,2022-12-09,2026-03-01,38.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00620,Aline Santos Ribeiro,C008,Técnico de Manutenção,2025-11-05,2026-02-16,3.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E00621,Francisca Oliveira Castro,C008,Técnico de Manutenção,2025-01-06,2026-04-28,15.7,Pedido de demissão,Distância do posto,Trabalhado
+E00625,Bruna Costa Cardoso,C008,Técnico de Manutenção,2023-04-24,2026-04-01,35.2,Pedido de demissão,Mudança de cidade,Indenizado
+E00631,Kléber Pinto Teixeira,C008,Encarregado,2023-07-24,2026-01-03,29.4,Sem justa causa,Reestruturação do posto,Trabalhado
+E00637,Antônio Rodrigues Moura,C009,Auxiliar de Limpeza,2022-11-05,2026-01-28,38.8,Pedido de demissão,Mudança de cidade,Indenizado
+E00639,Sandra Monteiro Souza,C009,Auxiliar de Limpeza,2025-07-18,2026-11-15,15.9,Pedido de demissão,Motivo pessoal,Trabalhado
+E00642,Rosângela Vieira Campos,C009,Auxiliar de Limpeza,2025-04-17,2026-08-15,15.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00649,Roberto Moreira Oliveira,C009,Auxiliar de Limpeza,2024-02-02,2026-03-11,25.2,Justa causa,Descumprimento de norma interna,Não se aplica
+E00654,Márcio Teixeira Silva,C009,Controlador de Acesso,2024-08-02,2026-03-18,19.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00656,Luciana Cardoso Fonseca,C009,Controlador de Acesso,2023-05-13,2026-08-05,38.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00661,Fernanda Ribeiro Monteiro,C009,Recepcionista,2024-06-21,2026-10-11,27.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00662,Roberto Campos Santos,C009,Recepcionista,2023-12-19,2026-11-10,34.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00663,Adriana Cardoso Nascimento,C009,Técnico de Manutenção,2024-12-05,2026-03-19,15.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00669,Luciana Gomes Castro,C009,Encarregado,2025-04-01,2026-03-06,11.1,Pedido de demissão,Mudança de cidade,Trabalhado
+E00670,Simone Cavalcanti Moreira,C009,Encarregado,2025-02-06,2025-12-20,10.4,Sem justa causa,Reestruturação do posto,Indenizado
+E00672,Juliana Martins Costa,C010,Auxiliar de Limpeza,2025-10-01,2026-02-04,4.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00675,Renata Rodrigues Monteiro,C010,Auxiliar de Limpeza,2024-05-02,2026-09-10,28.3,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00678,Isabela Dias Vieira,C010,Auxiliar de Limpeza,2025-09-20,2026-08-13,10.7,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00681,Fábio Mendes Campos,C010,Auxiliar de Limpeza,2024-04-07,2026-02-12,22.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00684,Rodrigo Castro Ribeiro,C010,Auxiliar de Limpeza,2023-03-23,2026-04-05,36.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00688,Cristiane Freitas Carvalho,C010,Auxiliar de Limpeza,2023-09-11,2026-08-04,34.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00690,José Nunes Ramos,C010,Auxiliar de Limpeza,2025-08-04,2026-08-21,12.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00692,Otávio Mendes Cardoso,C010,Controlador de Acesso,2024-07-27,2026-07-20,23.8,Justa causa,Abandono de emprego,Não se aplica
+E00693,Kléber Silva Santos,C010,Controlador de Acesso,2024-10-24,2026-01-08,14.5,Sem justa causa,Reestruturação do posto,Indenizado
+E00695,Paulo Gomes Araújo,C010,Controlador de Acesso,2025-02-17,2026-04-20,14.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00699,Rosângela Gomes Santos,C010,Recepcionista,2024-03-31,2026-03-01,23.0,Pedido de demissão,Distância do posto,Trabalhado
+E00716,Carlos Pinto Gomes,C011,Auxiliar de Limpeza,2022-11-03,2026-05-18,42.4,Sem justa causa,Reestruturação do posto,Trabalhado
+E00717,Fernanda Castro Ribeiro,C011,Auxiliar de Limpeza,2022-07-04,2026-05-17,46.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00726,Márcia Ramos Rocha,C011,Controlador de Acesso,2025-09-09,2026-02-13,5.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00728,Vanessa Moura Melo,C011,Controlador de Acesso,2024-01-02,2026-07-04,30.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00730,Simone Almeida Cavalcanti,C011,Controlador de Acesso,2024-07-20,2026-10-15,26.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00739,Paulo Rocha Vieira,C011,Jardineiro,2024-05-26,2026-06-10,24.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E00742,Natália Melo Dias,C011,Encarregado,2022-09-13,2026-03-08,41.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00748,Fernanda Campos Nascimento,C012,Auxiliar de Limpeza,2024-05-31,2026-10-10,28.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00749,Roberto Campos Ribeiro,C012,Auxiliar de Limpeza,2023-06-05,2026-07-17,37.4,Justa causa,Faltas reiteradas,Não se aplica
+E00755,Diego Moreira Teixeira,C012,Auxiliar de Limpeza,2023-10-14,2026-10-27,36.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00762,Márcia Barbosa Carvalho,C012,Auxiliar de Limpeza,2024-07-20,2026-06-12,22.7,Sem justa causa,Reestruturação do posto,Indenizado
+E00763,Isabela Barbosa Araújo,C012,Auxiliar de Limpeza,2023-10-20,2026-07-01,32.4,Pedido de demissão,Motivo pessoal,Indenizado
+E00764,Patrícia Cardoso Lima,C012,Auxiliar de Limpeza,2024-06-09,2026-03-28,21.6,Pedido de demissão,Mudança de cidade,Indenizado
+E00772,Bruna Gomes Oliveira,C012,Controlador de Acesso,2025-09-17,2026-02-12,4.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E00773,Patrícia Fonseca Melo,C012,Controlador de Acesso,2025-06-17,2026-07-29,13.4,Pedido de demissão,Distância do posto,Indenizado
+E00777,Sérgio Teixeira Silva,C012,Recepcionista,2024-10-22,2026-02-04,15.4,Sem justa causa,Reestruturação do posto,Indenizado
+E00779,Maria Barbosa Cardoso,C012,Técnico de Manutenção,2024-11-18,2026-05-27,18.2,Justa causa,Abandono de emprego,Não se aplica
+E00780,Rodrigo Almeida Ribeiro,C012,Técnico de Manutenção,2025-07-08,2026-10-29,15.7,Pedido de demissão,Distância do posto,Trabalhado
+E00782,João Almeida Carvalho,C012,Copeira,2025-10-17,2026-02-23,4.2,Justa causa,Descumprimento de norma interna,Não se aplica
+E00785,Kléber Fonseca Martins,C012,Encarregado,2024-03-01,2026-10-03,31.1,Pedido de demissão,Mudança de cidade,Trabalhado
+E00786,Eduardo Moreira Cardoso,C012,Supervisor,2022-06-16,2026-08-04,49.6,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00789,Rafael Monteiro Castro,C013,Auxiliar de Limpeza,2022-12-31,2026-03-19,38.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E00792,Vanessa Carvalho Rodrigues,C013,Auxiliar de Limpeza,2022-06-04,2026-03-11,45.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00795,José Teixeira Nascimento,C013,Auxiliar de Limpeza,2023-01-17,2026-01-13,35.9,Sem justa causa,Reestruturação do posto,Trabalhado
+E00796,Antônio Moreira Fonseca,C013,Auxiliar de Limpeza,2024-11-14,2026-02-09,14.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00797,Rodrigo Castro Teixeira,C013,Auxiliar de Limpeza,2022-09-27,2026-05-23,43.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00804,Diego Cavalcanti Nunes,C013,Auxiliar de Limpeza,2025-06-25,2026-03-20,8.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00807,Daniela Pinto Freitas,C013,Auxiliar de Limpeza,2024-09-07,2026-02-10,17.1,Sem justa causa,Reestruturação do posto,Trabalhado
+E00812,Fernanda Cavalcanti Rodrigues,C013,Auxiliar de Limpeza,2022-12-23,2026-03-28,39.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E00818,Patrícia Ribeiro Araújo,C013,Controlador de Acesso,2024-08-18,2026-08-21,24.1,Sem justa causa,Reestruturação do posto,Indenizado
+E00821,Gisele Gomes Teixeira,C013,Controlador de Acesso,2025-08-31,2026-10-02,13.0,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00823,Patrícia Fonseca Dias,C013,Recepcionista,2024-12-26,2026-07-13,18.5,Sem justa causa,Reestruturação do posto,Indenizado
+E00826,Daniela Moura Ribeiro,C013,Recepcionista,2024-10-10,2026-11-08,24.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00829,Aline Almeida Mendes,C013,Técnico de Manutenção,2022-10-30,2026-03-29,40.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00832,Marcos Campos Rodrigues,C013,Jardineiro,2022-07-28,2026-04-05,44.3,Justa causa,Faltas reiteradas,Não se aplica
+E00838,Edson Ramos Fonseca,C014,Auxiliar de Limpeza,2022-08-08,2026-06-06,45.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E00840,Rafael Rodrigues Dias,C014,Auxiliar de Limpeza,2024-01-12,2026-11-08,33.9,Justa causa,Abandono de emprego,Não se aplica
+E00846,Otávio Santos Costa,C014,Auxiliar de Limpeza,2023-09-16,2026-05-31,32.5,Pedido de demissão,Distância do posto,Indenizado
+E00848,Daniela Almeida Moura,C014,Auxiliar de Limpeza,2023-12-09,2026-09-21,33.4,Sem justa causa,Reestruturação do posto,Indenizado
+E00853,Diego Araújo Teixeira,C014,Auxiliar de Limpeza,2025-04-01,2026-08-17,16.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00857,Tatiane Cardoso Rodrigues,C014,Auxiliar de Limpeza,2023-11-09,2026-04-16,29.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00862,Rosângela Barbosa Silva,C014,Auxiliar de Limpeza,2024-07-29,2026-03-17,19.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E00864,Rosângela Rodrigues Lima,C014,Auxiliar de Limpeza,2022-10-29,2026-06-04,43.2,Pedido de demissão,Mudança de cidade,Indenizado
+E00867,Juliana Souza Araújo,C014,Auxiliar de Limpeza,2022-12-23,2026-01-11,36.6,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00868,Rodrigo Araújo Barbosa,C014,Controlador de Acesso,2024-04-29,2025-12-23,19.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00878,Eduardo Fonseca Melo,C014,Controlador de Acesso,2022-12-07,2026-05-27,41.6,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00880,Natália Oliveira Martins,C014,Controlador de Acesso,2025-10-12,2026-08-03,9.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00882,Edson Pereira Cardoso,C014,Recepcionista,2024-11-11,2026-02-15,15.1,Sem justa causa,Reestruturação do posto,Indenizado
+E00883,Paulo Batista Lima,C014,Recepcionista,2024-04-08,2026-08-06,27.9,Sem justa causa,Reestruturação do posto,Indenizado
+E00884,Camila Pereira Dias,C014,Técnico de Manutenção,2024-01-01,2026-01-13,24.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E00889,Lucas Correia Nascimento,C014,Técnico de Manutenção,2022-08-16,2026-04-18,44.1,Pedido de demissão,Distância do posto,Indenizado
+E00899,Daniela Rocha Lima,C014,Encarregado,2023-05-27,2026-07-06,37.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E00901,Renata Campos Pinto,C014,Encarregado,2025-09-29,2026-07-03,9.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00903,Hugo Nunes Cavalcanti,C014,Supervisor,2022-12-05,2025-12-12,36.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00904,Juliana Ribeiro Batista,C015,Auxiliar de Limpeza,2024-03-19,2026-01-22,22.1,Pedido de demissão,Proposta em outra empresa,Indenizado
+E00905,Kléber Silva Araújo,C015,Auxiliar de Limpeza,2022-12-17,2026-09-12,44.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E00910,Roberto Carvalho Pereira,C015,Auxiliar de Limpeza,2023-07-12,2026-06-15,35.1,Pedido de demissão,Distância do posto,Trabalhado
+E00918,Vanessa Correia Costa,C015,Auxiliar de Limpeza,2022-10-05,2026-05-10,43.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E00919,Daniela Almeida Melo,C015,Auxiliar de Limpeza,2022-08-24,2026-10-29,50.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E00920,Vera Teixeira Pinto,C015,Auxiliar de Limpeza,2022-08-17,2026-01-18,41.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00921,Marcos Correia Correia,C015,Auxiliar de Limpeza,2022-12-21,2026-08-05,43.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E00924,José Melo Dias,C015,Auxiliar de Limpeza,2024-05-16,2026-01-30,20.5,Sem justa causa,Reestruturação do posto,Indenizado
+E00935,Rafael Souza Moreira,C015,Auxiliar de Limpeza,2025-09-17,2026-02-12,4.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00938,Francisca Moreira Costa,C015,Auxiliar de Limpeza,2024-01-24,2026-02-11,24.6,Sem justa causa,Reestruturação do posto,Indenizado
+E00944,Carlos Vieira Vieira,C015,Controlador de Acesso,2025-11-03,2026-07-13,8.3,Pedido de demissão,Motivo pessoal,Trabalhado
+E00946,Márcia Freitas Nunes,C015,Controlador de Acesso,2023-01-21,2026-01-09,35.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00947,Patrícia Pinto Batista,C015,Controlador de Acesso,2023-09-26,2026-10-18,36.7,Pedido de demissão,Distância do posto,Trabalhado
+E00955,Juliana Pereira Castro,C015,Controlador de Acesso,2024-07-24,2026-06-14,22.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E00956,Jéssica Nascimento Almeida,C015,Controlador de Acesso,2023-03-01,2026-02-12,35.4,Justa causa,Descumprimento de norma interna,Não se aplica
+E00958,Lucas Campos Araújo,C015,Recepcionista,2023-04-07,2026-08-30,40.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00959,João Barbosa Nunes,C015,Recepcionista,2023-09-18,2026-02-16,29.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E00962,Kléber Ramos Oliveira,C015,Técnico de Manutenção,2022-06-21,2026-08-22,50.0,Sem justa causa,Reestruturação do posto,Indenizado
+E00966,Cristiane Nascimento Almeida,C015,Técnico de Manutenção,2024-07-13,2026-06-14,23.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E00968,Rodrigo Cavalcanti Dias,C015,Técnico de Manutenção,2024-09-15,2026-08-30,23.5,Sem justa causa,Reestruturação do posto,Indenizado
+E00970,Hugo Barbosa Monteiro,C015,Jardineiro,2023-02-16,2026-11-18,45.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E00972,Lucas Nunes Costa,C015,Encarregado,2025-06-16,2026-02-18,8.1,Sem justa causa,Reestruturação do posto,Indenizado
+E00987,Gilberto Araújo Cavalcanti,C016,Auxiliar de Limpeza,2022-12-23,2026-06-04,41.4,Pedido de demissão,Mudança de cidade,Indenizado
+E00989,Tatiane Costa Nascimento,C016,Auxiliar de Limpeza,2023-01-28,2026-07-20,41.7,Pedido de demissão,Mudança de cidade,Indenizado
+E00998,João Oliveira Nascimento,C016,Encarregado,2025-11-16,2026-06-16,7.0,Sem justa causa,Reestruturação do posto,Indenizado
+E01007,Carlos Ramos Pinto,C017,Auxiliar de Limpeza,2025-10-30,2026-10-02,11.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01009,João Batista Almeida,C017,Auxiliar de Limpeza,2024-07-03,2026-02-16,19.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E01015,Wagner Gomes Vieira,C017,Auxiliar de Limpeza,2025-06-06,2025-12-13,6.2,Justa causa,Descumprimento de norma interna,Não se aplica
+E01018,Roberto Costa Silva,C017,Controlador de Acesso,2024-02-15,2026-02-12,23.9,Sem justa causa,Reestruturação do posto,Trabalhado
+E01023,Isabela Vieira Rodrigues,C017,Técnico de Manutenção,2024-05-03,2026-05-06,24.1,Justa causa,Abandono de emprego,Não se aplica
+E01026,Márcia Pinto Teixeira,C017,Copeira,2022-12-13,2026-01-26,37.5,Justa causa,Abandono de emprego,Não se aplica
+E01029,Luciana Rocha Souza,C018,Auxiliar de Limpeza,2025-08-22,2026-05-25,9.1,Pedido de demissão,Mudança de cidade,Indenizado
+E01030,Patrícia Oliveira Rodrigues,C018,Auxiliar de Limpeza,2022-06-05,2026-03-20,45.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01031,Leandro Souza Freitas,C018,Auxiliar de Limpeza,2022-10-18,2026-06-10,43.7,Pedido de demissão,Motivo pessoal,Trabalhado
+E01033,Vera Correia Batista,C018,Auxiliar de Limpeza,2025-03-01,2026-04-02,13.0,Sem justa causa,Reestruturação do posto,Trabalhado
+E01034,Luciana Monteiro Nascimento,C018,Auxiliar de Limpeza,2022-12-03,2026-05-11,41.2,Pedido de demissão,Mudança de cidade,Indenizado
+E01043,Adriana Souza Cardoso,C018,Auxiliar de Limpeza,2024-03-20,2026-05-13,25.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01046,Vanessa Araújo Mendes,C018,Auxiliar de Limpeza,2023-08-26,2026-02-15,29.7,Sem justa causa,Reestruturação do posto,Indenizado
+E01048,Fábio Carvalho Lima,C018,Controlador de Acesso,2025-08-11,2026-05-24,9.4,Pedido de demissão,Distância do posto,Indenizado
+E01056,Juliana Santos Silva,C018,Técnico de Manutenção,2024-05-18,2026-11-17,30.0,Justa causa,Faltas reiteradas,Não se aplica
+E01058,Ana Melo Castro,C018,Jardineiro,2022-08-31,2026-06-08,45.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01063,Tatiane Vieira Moreira,C019,Auxiliar de Limpeza,2024-08-23,2025-12-25,16.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01065,Diego Teixeira Pereira,C019,Auxiliar de Limpeza,2024-02-05,2026-05-01,26.8,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01077,Hugo Araújo Barbosa,C019,Auxiliar de Limpeza,2025-09-09,2026-10-12,13.1,Pedido de demissão,Distância do posto,Indenizado
+E01079,Camila Santos Pinto,C019,Auxiliar de Limpeza,2024-11-29,2026-04-16,16.5,Pedido de demissão,Distância do posto,Indenizado
+E01082,Simone Pinto Teixeira,C019,Auxiliar de Limpeza,2025-08-29,2026-05-16,8.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01091,Márcia Almeida Oliveira,C019,Auxiliar de Limpeza,2024-03-05,2026-11-16,32.4,Pedido de demissão,Mudança de cidade,Indenizado
+E01093,João Almeida Barbosa,C019,Auxiliar de Limpeza,2022-07-04,2026-02-14,43.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01097,Daniela Dias Gomes,C019,Auxiliar de Limpeza,2023-08-06,2026-01-01,28.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01100,Carlos Correia Campos,C019,Auxiliar de Limpeza,2025-03-07,2026-05-13,14.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01102,Kléber Lima Nunes,C019,Auxiliar de Limpeza,2022-07-12,2026-10-19,51.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01106,Lucas Batista Campos,C019,Auxiliar de Limpeza,2024-10-08,2026-01-05,14.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01109,Tatiane Araújo Correia,C019,Auxiliar de Limpeza,2023-07-05,2026-10-13,39.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E01114,Wagner Rocha Freitas,C019,Auxiliar de Limpeza,2024-03-06,2025-12-03,20.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01115,Renata Nunes Cardoso,C019,Auxiliar de Limpeza,2022-06-13,2026-07-21,49.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01119,Márcia Batista Ramos,C019,Auxiliar de Limpeza,2023-02-13,2026-07-27,41.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E01130,Adriana Nascimento Campos,C019,Recepcionista,2024-03-17,2026-01-29,22.4,Sem justa causa,Reestruturação do posto,Indenizado
+E01131,Wagner Souza Cavalcanti,C019,Recepcionista,2024-03-04,2026-02-20,23.6,Pedido de demissão,Distância do posto,Indenizado
+E01133,Kléber Santos Melo,C019,Recepcionista,2024-03-11,2026-02-21,23.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01137,Isabela Ribeiro Nascimento,C019,Técnico de Manutenção,2025-05-29,2026-10-25,16.9,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01143,Gisele Almeida Monteiro,C019,Copeira,2025-11-02,2026-04-08,5.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01152,Simone Moreira Mendes,C019,Encarregado,2024-10-26,2026-09-13,22.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E01154,Priscila Cavalcanti Carvalho,C019,Supervisor,2025-11-10,2026-01-14,2.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01160,Bruna Carvalho Melo,C020,Auxiliar de Limpeza,2024-07-27,2026-08-13,24.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01167,Luiz Vieira Oliveira,C020,Encarregado,2023-12-14,2026-01-15,25.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01170,Rodrigo Monteiro Cavalcanti,C021,Auxiliar de Limpeza,2024-10-07,2026-03-24,17.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01173,Kléber Correia Gomes,C021,Auxiliar de Limpeza,2025-05-23,2025-12-17,6.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01174,Márcia Dias Almeida,C021,Auxiliar de Limpeza,2022-11-12,2026-05-24,42.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01180,Eduardo Dias Freitas,C021,Auxiliar de Limpeza,2024-02-21,2026-02-04,23.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01181,Hugo Carvalho Cardoso,C021,Auxiliar de Limpeza,2024-10-13,2026-10-23,24.3,Sem justa causa,Reestruturação do posto,Indenizado
+E01186,Simone Moura Teixeira,C021,Controlador de Acesso,2024-04-21,2026-10-17,29.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01189,Leandro Rocha Batista,C021,Controlador de Acesso,2024-03-04,2026-11-06,32.1,Sem justa causa,Reestruturação do posto,Trabalhado
+E01191,Vera Melo Melo,C021,Técnico de Manutenção,2025-04-29,2026-09-04,16.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01196,Patrícia Carvalho Ribeiro,C021,Copeira,2022-12-14,2025-12-08,35.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01198,Gisele Almeida Lima,C021,Encarregado,2025-06-30,2026-02-12,7.5,Pedido de demissão,Motivo pessoal,Indenizado
+E01207,Otávio Cardoso Oliveira,C022,Auxiliar de Limpeza,2024-11-20,2026-06-26,19.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01208,Rosângela Costa Carvalho,C022,Auxiliar de Limpeza,2025-07-23,2026-08-08,12.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01214,Natália Gomes Pereira,C022,Auxiliar de Limpeza,2023-07-15,2025-12-11,28.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01219,Rosângela Cavalcanti Fonseca,C022,Auxiliar de Limpeza,2025-08-06,2026-06-16,10.3,Pedido de demissão,Distância do posto,Indenizado
+E01222,João Araújo Almeida,C022,Auxiliar de Limpeza,2025-03-17,2026-06-22,15.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01224,Hugo Fonseca Moreira,C022,Controlador de Acesso,2022-07-27,2026-03-02,43.2,Pedido de demissão,Motivo pessoal,Indenizado
+E01225,Daniela Campos Araújo,C022,Controlador de Acesso,2025-06-09,2026-02-14,8.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01228,Leandro Rodrigues Rocha,C022,Controlador de Acesso,2024-02-27,2026-10-28,32.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01232,Bruna Araújo Cardoso,C022,Recepcionista,2024-09-11,2026-10-26,25.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01235,Luiz Pereira Castro,C022,Técnico de Manutenção,2023-09-08,2026-09-01,35.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01238,Paulo Castro Martins,C022,Técnico de Manutenção,2023-12-25,2026-01-26,25.1,Pedido de demissão,Mudança de cidade,Indenizado
+E01243,Cristiane Martins Melo,C022,Encarregado,2024-06-30,2026-01-11,18.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01247,Vanessa Santos Lima,C023,Auxiliar de Limpeza,2023-05-18,2026-08-25,39.3,Pedido de demissão,Motivo pessoal,Indenizado
+E01252,Márcio Rodrigues Nunes,C023,Auxiliar de Limpeza,2023-06-13,2026-02-16,32.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01262,Luciana Correia Monteiro,C024,Auxiliar de Limpeza,2023-09-01,2026-04-16,31.5,Pedido de demissão,Distância do posto,Indenizado
+E01264,Fábio Campos Gomes,C024,Auxiliar de Limpeza,2025-03-01,2026-11-01,20.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01266,Edson Santos Oliveira,C024,Auxiliar de Limpeza,2023-05-20,2026-02-27,33.3,Justa causa,Abandono de emprego,Não se aplica
+E01275,Natália Santos Melo,C024,Técnico de Manutenção,2023-06-16,2026-01-11,30.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01278,Leandro Batista Teixeira,C024,Encarregado,2024-05-30,2026-01-11,19.4,Pedido de demissão,Motivo pessoal,Indenizado
+E01281,Rosângela Monteiro Vieira,C025,Auxiliar de Limpeza,2023-12-10,2026-02-27,26.6,Pedido de demissão,Distância do posto,Indenizado
+E01293,Sérgio Moreira Nunes,C025,Auxiliar de Limpeza,2024-05-29,2026-11-17,29.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01295,Hugo Monteiro Ramos,C025,Auxiliar de Limpeza,2023-04-20,2026-09-07,40.6,Pedido de demissão,Mudança de cidade,Indenizado
+E01300,Edson Campos Moura,C025,Auxiliar de Limpeza,2023-04-14,2026-06-01,37.6,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01303,Paulo Moura Freitas,C025,Auxiliar de Limpeza,2023-12-25,2026-11-16,34.7,Justa causa,Descumprimento de norma interna,Não se aplica
+E01308,Rodrigo Almeida Cavalcanti,C025,Controlador de Acesso,2022-09-21,2026-10-30,49.3,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01309,Eduardo Cavalcanti Castro,C025,Controlador de Acesso,2022-08-14,2026-04-20,44.2,Pedido de demissão,Distância do posto,Trabalhado
+E01310,Patrícia Ribeiro Almeida,C025,Controlador de Acesso,2024-03-12,2026-07-09,27.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01315,Otávio Oliveira Dias,C025,Controlador de Acesso,2024-11-11,2026-04-20,17.2,Pedido de demissão,Motivo pessoal,Trabalhado
+E01318,Diego Almeida Ribeiro,C025,Técnico de Manutenção,2025-08-28,2026-08-17,11.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01324,Francisca Mendes Teixeira,C025,Jardineiro,2024-05-15,2026-11-08,29.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01325,Isabela Cavalcanti Mendes,C025,Jardineiro,2024-09-02,2026-07-15,22.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01332,Luciana Lima Campos,C026,Auxiliar de Limpeza,2024-05-22,2025-12-22,19.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01337,Diego Freitas Souza,C026,Auxiliar de Limpeza,2025-02-01,2026-09-12,19.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E01348,João Correia Santos,C026,Auxiliar de Limpeza,2024-09-06,2026-06-27,21.6,Sem justa causa,Reestruturação do posto,Indenizado
+E01350,Priscila Vieira Cardoso,C026,Auxiliar de Limpeza,2024-12-17,2026-03-30,15.4,Sem justa causa,Reestruturação do posto,Trabalhado
+E01352,Jéssica Nascimento Pinto,C026,Controlador de Acesso,2023-11-21,2025-12-12,24.7,Sem justa causa,Reestruturação do posto,Indenizado
+E01354,Aline Rodrigues Gomes,C026,Controlador de Acesso,2024-07-06,2026-08-31,25.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01356,Eduardo Oliveira Silva,C026,Controlador de Acesso,2024-11-13,2026-07-17,20.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01359,Larissa Araújo Carvalho,C026,Controlador de Acesso,2025-09-18,2026-09-18,12.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E01361,Sérgio Barbosa Pereira,C026,Recepcionista,2024-07-27,2026-04-09,20.4,Pedido de demissão,Mudança de cidade,Indenizado
+E01364,Renata Martins Rodrigues,C026,Técnico de Manutenção,2025-11-20,2026-07-26,8.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01368,Edson Barbosa Carvalho,C026,Jardineiro,2024-11-22,2026-09-30,22.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01370,Antônio Castro Dias,C026,Jardineiro,2025-11-05,2026-08-08,9.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01371,Eduardo Nascimento Cardoso,C026,Copeira,2025-08-23,2026-06-26,10.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01373,Vanessa Cardoso Castro,C026,Encarregado,2024-03-17,2026-01-17,22.0,Pedido de demissão,Motivo pessoal,Indenizado
+E01374,Márcio Freitas Monteiro,C026,Encarregado,2025-08-18,2026-07-20,11.0,Sem justa causa,Reestruturação do posto,Trabalhado
+E01378,Patrícia Teixeira Souza,C027,Auxiliar de Limpeza,2024-11-12,2026-02-09,14.9,Sem justa causa,Reestruturação do posto,Indenizado
+E01383,Fernanda Gomes Teixeira,C027,Auxiliar de Limpeza,2025-06-04,2026-10-19,16.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01385,Sandra Teixeira Gomes,C027,Auxiliar de Limpeza,2024-03-20,2026-11-17,31.9,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01389,Rodrigo Moreira Almeida,C027,Auxiliar de Limpeza,2023-02-19,2026-01-26,35.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01393,Vanessa Santos Correia,C027,Auxiliar de Limpeza,2024-03-09,2026-01-22,22.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01394,João Nascimento Barbosa,C027,Auxiliar de Limpeza,2024-02-22,2026-05-11,26.6,Pedido de demissão,Distância do posto,Indenizado
+E01400,Daniela Souza Campos,C027,Auxiliar de Limpeza,2023-02-22,2026-09-04,42.4,Pedido de demissão,Distância do posto,Trabalhado
+E01416,Vera Mendes Gomes,C027,Jardineiro,2024-02-17,2026-02-23,24.2,Pedido de demissão,Motivo pessoal,Indenizado
+E01423,Luciana Araújo Silva,C028,Auxiliar de Limpeza,2022-09-11,2026-08-24,47.4,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01426,Carlos Costa Mendes,C028,Auxiliar de Limpeza,2023-08-06,2026-06-15,34.3,Sem justa causa,Reestruturação do posto,Indenizado
+E01428,Diego Almeida Carvalho,C028,Auxiliar de Limpeza,2025-05-17,2026-04-14,10.9,Justa causa,Abandono de emprego,Não se aplica
+E01429,Márcia Costa Oliveira,C028,Auxiliar de Limpeza,2024-04-14,2026-11-18,31.1,Justa causa,Faltas reiteradas,Não se aplica
+E01431,Rafael Freitas Carvalho,C028,Auxiliar de Limpeza,2022-12-23,2026-03-11,38.6,Justa causa,Abandono de emprego,Não se aplica
+E01446,José Dias Nunes,C028,Controlador de Acesso,2023-09-25,2026-09-04,35.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01452,Juliana Batista Costa,C028,Técnico de Manutenção,2025-09-18,2026-02-18,5.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01453,Isabela Barbosa Mendes,C028,Técnico de Manutenção,2024-04-25,2026-10-12,29.6,Pedido de demissão,Motivo pessoal,Indenizado
+E01454,Rodrigo Castro Costa,C028,Jardineiro,2025-04-17,2026-02-18,10.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E01457,Daniela Vieira Moura,C028,Encarregado,2025-10-10,2025-12-01,1.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01458,Gisele Correia Rodrigues,C029,Auxiliar de Limpeza,2022-12-23,2026-04-12,39.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01459,Carlos Cavalcanti Mendes,C029,Auxiliar de Limpeza,2022-10-29,2026-11-03,48.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01460,Wagner Vieira Dias,C029,Auxiliar de Limpeza,2023-05-24,2026-09-26,40.1,Sem justa causa,Reestruturação do posto,Trabalhado
+E01462,Diego Mendes Correia,C029,Auxiliar de Limpeza,2023-10-12,2026-04-11,30.0,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01468,Francisca Araújo Barbosa,C029,Auxiliar de Limpeza,2024-12-13,2026-01-31,13.6,Pedido de demissão,Distância do posto,Indenizado
+E01470,Maria Freitas Pereira,C029,Auxiliar de Limpeza,2024-04-15,2026-02-15,22.0,Justa causa,Descumprimento de norma interna,Não se aplica
+E01471,Sérgio Costa Melo,C029,Auxiliar de Limpeza,2022-09-02,2026-09-19,48.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E01473,Eduardo Costa Pereira,C029,Auxiliar de Limpeza,2025-04-27,2026-06-17,13.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01480,José Monteiro Correia,C029,Auxiliar de Limpeza,2024-11-21,2026-01-09,13.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E01481,Isabela Cardoso Araújo,C029,Controlador de Acesso,2025-08-06,2026-06-06,10.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01487,Larissa Cavalcanti Correia,C029,Controlador de Acesso,2025-09-20,2026-04-29,7.3,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01491,Jéssica Nunes Freitas,C029,Recepcionista,2025-03-11,2026-06-29,15.6,Pedido de demissão,Distância do posto,Indenizado
+E01497,Ana Teixeira Cavalcanti,C029,Técnico de Manutenção,2023-10-09,2026-02-28,28.7,Pedido de demissão,Motivo pessoal,Indenizado
+E01498,José Gomes Cardoso,C029,Técnico de Manutenção,2022-07-13,2026-01-09,41.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01503,Hugo Melo Vieira,C029,Jardineiro,2023-12-09,2026-01-08,25.0,Pedido de demissão,Mudança de cidade,Indenizado
+E01504,José Silva Martins,C029,Copeira,2024-06-07,2026-10-23,28.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01507,Priscila Carvalho Cardoso,C029,Encarregado,2024-03-27,2025-12-03,20.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01510,Leandro Martins Martins,C030,Auxiliar de Limpeza,2022-06-25,2026-07-14,48.6,Pedido de demissão,Distância do posto,Trabalhado
+E01511,Priscila Barbosa Campos,C030,Auxiliar de Limpeza,2024-04-12,2025-12-07,19.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01521,Márcio Melo Almeida,C030,Auxiliar de Limpeza,2022-08-28,2026-04-16,43.6,Pedido de demissão,Distância do posto,Trabalhado
+E01522,Diego Monteiro Fonseca,C030,Auxiliar de Limpeza,2022-09-11,2026-02-18,41.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01523,Otávio Castro Nunes,C030,Auxiliar de Limpeza,2024-05-02,2026-08-18,27.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E01530,Tatiane Oliveira Teixeira,C030,Auxiliar de Limpeza,2023-01-28,2026-02-01,36.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01537,Rodrigo Silva Monteiro,C030,Controlador de Acesso,2023-01-17,2026-10-17,45.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01540,Rosângela Costa Ramos,C030,Controlador de Acesso,2024-07-06,2026-02-14,19.3,Justa causa,Descumprimento de norma interna,Não se aplica
+E01542,Tatiane Santos Barbosa,C030,Controlador de Acesso,2025-10-22,2026-02-18,3.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01549,Eduardo Nascimento Barbosa,C030,Técnico de Manutenção,2024-11-28,2026-09-09,21.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01558,Jéssica Dias Pinto,C030,Encarregado,2023-05-26,2026-03-22,33.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01564,Edson Santos Cardoso,C031,Auxiliar de Limpeza,2023-02-24,2026-01-02,34.3,Pedido de demissão,Motivo pessoal,Trabalhado
+E01566,Natália Vieira Ramos,C031,Auxiliar de Limpeza,2023-06-03,2025-12-19,30.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E01568,Fábio Lima Santos,C031,Auxiliar de Limpeza,2024-07-21,2026-02-27,19.3,Pedido de demissão,Distância do posto,Indenizado
+E01570,Leandro Rodrigues Moreira,C031,Auxiliar de Limpeza,2025-07-30,2026-11-14,15.5,Justa causa,Abandono de emprego,Não se aplica
+E01574,Diego Martins Rodrigues,C031,Auxiliar de Limpeza,2025-03-25,2026-09-26,18.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01575,Lucas Correia Fonseca,C031,Auxiliar de Limpeza,2023-12-17,2026-09-01,32.5,Sem justa causa,Reestruturação do posto,Indenizado
+E01576,Fernanda Batista Dias,C031,Auxiliar de Limpeza,2024-04-07,2026-07-21,27.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01577,Rafael Vieira Costa,C031,Auxiliar de Limpeza,2024-01-21,2025-12-19,22.9,Pedido de demissão,Distância do posto,Trabalhado
+E01580,Lucas Ribeiro Moura,C031,Controlador de Acesso,2024-05-03,2026-03-27,22.8,Justa causa,Abandono de emprego,Não se aplica
+E01586,Daniela Martins Correia,C031,Controlador de Acesso,2025-05-20,2025-12-19,7.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E01589,Rosângela Teixeira Araújo,C031,Controlador de Acesso,2023-02-11,2026-10-09,43.9,Sem justa causa,Reestruturação do posto,Indenizado
+E01590,Ana Monteiro Gomes,C031,Controlador de Acesso,2022-08-14,2026-04-12,43.9,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01591,Patrícia Pinto Pinto,C031,Controlador de Acesso,2025-05-02,2025-12-24,7.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01593,Edson Melo Silva,C031,Recepcionista,2022-08-25,2026-04-01,43.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01596,Natália Dias Nunes,C031,Técnico de Manutenção,2024-03-11,2026-11-04,31.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01600,Gisele Campos Monteiro,C031,Jardineiro,2025-01-28,2026-08-31,19.1,Pedido de demissão,Mudança de cidade,Indenizado
+E01603,Natália Santos Melo,C031,Encarregado,2024-09-11,2026-07-11,21.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01604,Patrícia Batista Castro,C032,Auxiliar de Limpeza,2025-07-08,2026-01-26,6.6,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01605,Jéssica Araújo Vieira,C032,Auxiliar de Limpeza,2025-09-22,2026-11-11,13.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01606,Priscila Monteiro Vieira,C032,Auxiliar de Limpeza,2024-02-08,2026-10-07,31.9,Sem justa causa,Reestruturação do posto,Trabalhado
+E01610,Fábio Correia Rocha,C032,Auxiliar de Limpeza,2024-01-25,2026-10-27,33.0,Pedido de demissão,Distância do posto,Trabalhado
+E01615,Wagner Rodrigues Monteiro,C032,Auxiliar de Limpeza,2024-12-05,2026-10-04,21.9,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01616,Patrícia Silva Ramos,C032,Controlador de Acesso,2025-07-13,2025-12-17,5.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01619,Jéssica Nunes Cardoso,C032,Controlador de Acesso,2025-05-05,2026-04-05,11.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01622,Carlos Moura Nascimento,C032,Recepcionista,2023-02-11,2026-01-06,34.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01625,Gisele Moura Ribeiro,C032,Jardineiro,2023-01-16,2026-02-05,36.7,Sem justa causa,Reestruturação do posto,Indenizado
+E01628,Natália Nascimento Moura,C033,Auxiliar de Limpeza,2022-06-25,2026-09-01,50.2,Pedido de demissão,Distância do posto,Indenizado
+E01640,Márcia Lima Pereira,C033,Auxiliar de Limpeza,2023-01-24,2026-11-07,45.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01645,Bruna Almeida Araújo,C033,Auxiliar de Limpeza,2025-04-18,2025-12-10,7.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01650,Isabela Melo Carvalho,C033,Auxiliar de Limpeza,2023-09-28,2026-06-04,32.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E01653,Rosângela Mendes Araújo,C033,Auxiliar de Limpeza,2024-09-07,2026-03-04,17.8,Pedido de demissão,Motivo pessoal,Indenizado
+E01664,Francisca Mendes Gomes,C033,Recepcionista,2024-02-20,2026-07-10,28.6,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01667,Rosângela Freitas Campos,C033,Recepcionista,2024-01-05,2026-04-19,27.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01668,Vanessa Almeida Martins,C033,Recepcionista,2025-02-28,2026-06-24,15.8,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01670,Lucas Lima Moura,C033,Técnico de Manutenção,2025-02-10,2026-09-03,18.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01673,Daniela Souza Silva,C033,Jardineiro,2025-11-17,2026-02-05,2.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01674,Ana Ribeiro Fonseca,C033,Jardineiro,2023-05-11,2025-12-24,31.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E01675,Maria Melo Rodrigues,C033,Copeira,2024-01-30,2025-12-27,22.9,Sem justa causa,Reestruturação do posto,Indenizado
+E01682,Cristiane Cardoso Castro,C034,Auxiliar de Limpeza,2024-06-18,2025-12-15,17.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01683,Vera Lima Correia,C034,Auxiliar de Limpeza,2025-06-19,2026-11-07,16.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01693,Luciana Melo Cardoso,C034,Auxiliar de Limpeza,2024-09-08,2026-07-26,22.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01708,Edson Dias Souza,C034,Recepcionista,2023-05-15,2026-09-24,40.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01712,Antônio Campos Dias,C034,Recepcionista,2023-06-21,2026-04-23,34.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01717,Sérgio Cavalcanti Ramos,C034,Técnico de Manutenção,2024-10-08,2026-01-18,15.3,Sem justa causa,Reestruturação do posto,Indenizado
+E01720,Eduardo Nunes Oliveira,C034,Jardineiro,2024-03-04,2026-05-13,26.3,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01721,Juliana Campos Castro,C034,Copeira,2024-08-26,2026-09-13,24.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01723,Maria Rodrigues Martins,C034,Copeira,2024-12-13,2026-10-31,22.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01730,Rosângela Rodrigues Vieira,C035,Auxiliar de Limpeza,2025-05-24,2026-09-14,15.7,Justa causa,Abandono de emprego,Não se aplica
+E01731,Francisca Fonseca Pereira,C035,Auxiliar de Limpeza,2022-10-14,2025-12-27,38.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01735,Hugo Teixeira Moreira,C035,Auxiliar de Limpeza,2022-11-20,2026-03-11,39.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E01736,Renata Cardoso Carvalho,C035,Auxiliar de Limpeza,2023-12-20,2026-08-12,31.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E01740,Edson Araújo Melo,C035,Controlador de Acesso,2025-05-14,2026-07-20,14.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01745,João Batista Costa,C035,Recepcionista,2023-08-07,2026-01-05,29.0,Pedido de demissão,Mudança de cidade,Indenizado
+E01746,Vera Rodrigues Teixeira,C035,Recepcionista,2023-01-10,2025-12-21,35.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01749,Márcia Fonseca Batista,C035,Técnico de Manutenção,2023-05-13,2026-01-01,31.7,Pedido de demissão,Motivo pessoal,Indenizado
+E01750,Juliana Rodrigues Moura,C035,Técnico de Manutenção,2025-08-10,2025-12-02,3.7,Justa causa,Descumprimento de norma interna,Não se aplica
+E01767,Sandra Santos Ribeiro,C036,Auxiliar de Limpeza,2025-09-12,2026-10-02,12.6,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01769,Camila Ribeiro Silva,C036,Auxiliar de Limpeza,2025-11-18,2026-05-07,5.6,Pedido de demissão,Distância do posto,Trabalhado
+E01770,Fernanda Barbosa Rocha,C036,Auxiliar de Limpeza,2023-05-29,2025-12-18,30.7,Pedido de demissão,Proposta em outra empresa,Indenizado
+E01771,Cristiane Monteiro Silva,C036,Auxiliar de Limpeza,2025-05-23,2026-02-04,8.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01773,Fábio Castro Rocha,C036,Auxiliar de Limpeza,2024-12-10,2026-03-07,14.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E01787,Juliana Teixeira Monteiro,C036,Auxiliar de Limpeza,2023-12-20,2025-12-28,24.3,Pedido de demissão,Motivo pessoal,Indenizado
+E01788,Vera Freitas Moura,C036,Auxiliar de Limpeza,2023-05-06,2026-11-02,41.9,Pedido de demissão,Motivo pessoal,Trabalhado
+E01791,Cristiane Martins Pereira,C036,Auxiliar de Limpeza,2024-07-08,2026-09-06,26.0,Pedido de demissão,Distância do posto,Indenizado
+E01793,Priscila Almeida Campos,C036,Auxiliar de Limpeza,2023-08-10,2026-07-06,34.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01804,Marcos Teixeira Melo,C036,Controlador de Acesso,2025-08-17,2026-03-28,7.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01805,Priscila Fonseca Martins,C036,Controlador de Acesso,2023-11-10,2026-06-27,31.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E01808,Roberto Cardoso Pereira,C036,Controlador de Acesso,2025-08-14,2026-03-30,7.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01816,Cristiane Mendes Teixeira,C036,Recepcionista,2023-05-17,2026-05-15,35.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01817,Renata Fonseca Pinto,C036,Recepcionista,2023-06-27,2026-10-26,40.0,Sem justa causa,Reestruturação do posto,Trabalhado
+E01820,Vanessa Monteiro Ribeiro,C036,Recepcionista,2023-07-11,2026-01-27,30.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E01822,Simone Silva Moura,C036,Recepcionista,2024-02-14,2026-04-08,25.8,Sem justa causa,Reestruturação do posto,Indenizado
+E01823,Sandra Ramos Cardoso,C036,Recepcionista,2023-05-15,2026-03-20,34.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01825,Gisele Melo Batista,C036,Recepcionista,2023-01-25,2026-07-14,41.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01836,Gilberto Teixeira Ribeiro,C036,Técnico de Manutenção,2024-04-17,2026-11-15,30.9,Pedido de demissão,Distância do posto,Trabalhado
+E01837,Gisele Nascimento Melo,C036,Técnico de Manutenção,2024-11-24,2026-05-09,17.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01838,Adriana Vieira Fonseca,C036,Técnico de Manutenção,2024-09-22,2026-10-28,25.2,Pedido de demissão,Motivo pessoal,Trabalhado
+E01842,Antônio Carvalho Santos,C036,Jardineiro,2024-06-23,2026-10-29,28.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01846,Roberto Pereira Silva,C036,Copeira,2022-11-04,2026-10-16,47.4,Pedido de demissão,Motivo pessoal,Indenizado
+E01848,Tatiane Rocha Nascimento,C036,Copeira,2023-05-16,2026-07-17,38.0,Pedido de demissão,Mudança de cidade,Indenizado
+E01851,Daniela Moura Santos,C036,Encarregado,2022-11-21,2026-04-25,41.1,Sem justa causa,Reestruturação do posto,Trabalhado
+E01855,Tatiane Freitas Freitas,C037,Auxiliar de Limpeza,2024-01-10,2026-02-01,24.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01856,Larissa Carvalho Dias,C037,Auxiliar de Limpeza,2022-06-30,2026-03-20,44.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E01857,Carlos Campos Carvalho,C037,Auxiliar de Limpeza,2024-03-03,2026-06-27,27.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01860,Bruna Almeida Rodrigues,C037,Controlador de Acesso,2023-06-08,2026-09-07,39.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01861,Gilberto Freitas Ribeiro,C037,Controlador de Acesso,2023-12-15,2026-04-22,28.2,Sem justa causa,Reestruturação do posto,Indenizado
+E01863,Rafael Correia Vieira,C037,Recepcionista,2024-10-31,2026-10-23,23.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01864,Fernanda Teixeira Cavalcanti,C037,Técnico de Manutenção,2024-03-21,2026-04-22,25.0,Sem justa causa,Reestruturação do posto,Indenizado
+E01870,Francisca Vieira Castro,C038,Auxiliar de Limpeza,2022-10-17,2026-11-06,48.7,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01875,Leandro Cardoso Freitas,C038,Auxiliar de Limpeza,2023-03-08,2026-07-25,40.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E01882,Marcos Barbosa Santos,C038,Controlador de Acesso,2022-11-01,2026-08-12,45.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01887,Renata Pereira Monteiro,C038,Recepcionista,2023-10-08,2026-04-07,30.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01892,Edson Freitas Mendes,C038,Encarregado,2025-01-18,2026-01-24,12.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01897,Bruna Santos Almeida,C039,Auxiliar de Limpeza,2025-05-26,2026-08-30,15.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01898,Priscila Fonseca Pinto,C039,Controlador de Acesso,2024-06-25,2026-02-03,19.3,Sem justa causa,Reestruturação do posto,Indenizado
+E01899,Larissa Cavalcanti Santos,C039,Controlador de Acesso,2024-04-06,2026-10-19,30.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01904,Sandra Almeida Rocha,C039,Jardineiro,2023-03-17,2026-09-20,42.1,Pedido de demissão,Distância do posto,Indenizado
+E01905,Kléber Almeida Oliveira,C040,Auxiliar de Limpeza,2025-05-26,2026-06-09,12.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E01907,Vanessa Pereira Oliveira,C040,Auxiliar de Limpeza,2022-12-19,2026-06-29,42.3,Justa causa,Descumprimento de norma interna,Não se aplica
+E01908,Márcia Almeida Rodrigues,C040,Auxiliar de Limpeza,2024-02-08,2026-09-23,31.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01910,Ana Araújo Moreira,C040,Auxiliar de Limpeza,2023-09-14,2026-04-06,30.7,Justa causa,Descumprimento de norma interna,Não se aplica
+E01914,Diego Martins Oliveira,C040,Auxiliar de Limpeza,2024-06-09,2026-06-04,23.8,Justa causa,Faltas reiteradas,Não se aplica
+E01915,Jéssica Rodrigues Moura,C040,Auxiliar de Limpeza,2024-01-12,2026-03-24,26.3,Sem justa causa,Reestruturação do posto,Indenizado
+E01923,Isabela Ribeiro Mendes,C040,Auxiliar de Limpeza,2024-11-10,2026-04-06,16.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E01924,Rodrigo Almeida Pinto,C040,Auxiliar de Limpeza,2024-06-26,2026-04-06,21.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E01926,Márcia Freitas Ribeiro,C040,Auxiliar de Limpeza,2023-08-23,2026-07-22,35.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01930,Tatiane Mendes Castro,C040,Auxiliar de Limpeza,2025-02-08,2025-12-16,10.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E01935,Fábio Melo Melo,C040,Auxiliar de Limpeza,2024-03-05,2026-11-15,32.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E01940,Eduardo Araújo Monteiro,C040,Auxiliar de Limpeza,2023-12-05,2026-05-18,29.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E01944,Patrícia Rodrigues Gomes,C040,Auxiliar de Limpeza,2024-07-21,2026-04-25,21.1,Pedido de demissão,Mudança de cidade,Trabalhado
+E01958,Eduardo Pereira Rodrigues,C040,Controlador de Acesso,2023-06-19,2026-09-24,39.2,Pedido de demissão,Motivo pessoal,Trabalhado
+E01965,Hugo Pereira Souza,C040,Recepcionista,2024-02-10,2026-10-30,32.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01966,Gilberto Vieira Castro,C040,Recepcionista,2023-08-19,2026-08-20,36.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01971,Roberto Carvalho Dias,C040,Técnico de Manutenção,2025-09-03,2026-01-16,4.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01974,Maria Moreira Silva,C040,Técnico de Manutenção,2025-11-15,2026-01-23,2.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01976,Vera Campos Almeida,C040,Técnico de Manutenção,2025-04-17,2026-05-21,13.1,Sem justa causa,Reestruturação do posto,Indenizado
+E01977,Simone Carvalho Batista,C040,Técnico de Manutenção,2024-05-16,2026-07-02,25.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01983,Camila Pinto Oliveira,C040,Jardineiro,2025-01-12,2026-09-16,20.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E01985,Simone Moura Ramos,C040,Copeira,2024-07-03,2026-05-20,22.5,Justa causa,Descumprimento de norma interna,Não se aplica
+E01988,Rafael Teixeira Cavalcanti,C040,Encarregado,2023-12-01,2025-12-30,25.0,Pedido de demissão,Mudança de cidade,Indenizado
+E01989,Natália Santos Mendes,C040,Encarregado,2024-05-02,2026-04-01,23.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01992,Sandra Costa Mendes,C040,Supervisor,2023-06-16,2026-03-07,32.7,Justa causa,Faltas reiteradas,Não se aplica
+E01993,Camila Melo Ribeiro,C041,Auxiliar de Limpeza,2023-03-06,2026-06-23,39.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E01999,Camila Castro Oliveira,C041,Auxiliar de Limpeza,2023-07-26,2026-06-14,34.6,Pedido de demissão,Motivo pessoal,Indenizado
+E02004,Luiz Silva Rocha,C041,Auxiliar de Limpeza,2022-08-19,2026-08-26,48.2,Pedido de demissão,Distância do posto,Trabalhado
+E02010,Fernanda Monteiro Almeida,C041,Auxiliar de Limpeza,2023-09-09,2026-04-11,31.0,Justa causa,Faltas reiteradas,Não se aplica
+E02012,Roberto Freitas Vieira,C041,Auxiliar de Limpeza,2024-11-26,2026-07-18,19.7,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02016,Vera Teixeira Barbosa,C041,Auxiliar de Limpeza,2024-03-02,2026-06-26,27.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E02018,Rafael Batista Ribeiro,C041,Auxiliar de Limpeza,2022-06-05,2026-04-24,46.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E02024,Francisca Fonseca Batista,C041,Controlador de Acesso,2025-06-23,2026-06-25,12.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02032,Edson Almeida Pereira,C041,Recepcionista,2023-12-26,2026-07-01,30.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E02040,José Silva Ribeiro,C041,Jardineiro,2022-11-22,2026-06-29,43.2,Justa causa,Abandono de emprego,Não se aplica
+E02044,Natália Freitas Monteiro,C041,Encarregado,2024-11-21,2026-04-27,17.1,Sem justa causa,Reestruturação do posto,Indenizado
+E02053,Maria Cavalcanti Barbosa,C042,Auxiliar de Limpeza,2023-04-24,2026-07-28,39.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02057,Camila Correia Martins,C042,Auxiliar de Limpeza,2024-09-04,2026-01-11,16.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02058,Edson Campos Castro,C042,Auxiliar de Limpeza,2022-12-14,2026-02-17,38.1,Justa causa,Descumprimento de norma interna,Não se aplica
+E02059,Rafael Santos Monteiro,C042,Auxiliar de Limpeza,2023-09-11,2025-12-26,27.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E02060,Rosângela Campos Lima,C042,Auxiliar de Limpeza,2023-07-22,2026-04-25,33.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02063,Luciana Castro Martins,C042,Auxiliar de Limpeza,2025-04-14,2026-11-16,19.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02074,Leandro Correia Carvalho,C042,Controlador de Acesso,2025-01-24,2026-06-26,17.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E02082,Leandro Nascimento Fonseca,C042,Recepcionista,2023-11-23,2026-02-01,26.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02083,Fernanda Freitas Batista,C042,Recepcionista,2023-08-15,2026-04-14,32.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02084,Carlos Martins Teixeira,C042,Recepcionista,2023-08-13,2026-08-28,36.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E02094,Fernanda Moura Araújo,C042,Copeira,2023-08-29,2026-03-17,30.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E02100,Daniela Monteiro Lima,C043,Auxiliar de Limpeza,2024-12-05,2026-09-10,21.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02101,Cristiane Rodrigues Melo,C043,Auxiliar de Limpeza,2024-09-24,2026-03-19,17.8,Justa causa,Abandono de emprego,Não se aplica
+E02102,Diego Moura Teixeira,C043,Auxiliar de Limpeza,2025-08-03,2026-10-23,14.7,Pedido de demissão,Mudança de cidade,Indenizado
+E02109,Eduardo Ramos Almeida,C043,Auxiliar de Limpeza,2025-06-28,2026-06-05,11.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02110,Bruna Cavalcanti Santos,C043,Auxiliar de Limpeza,2023-11-26,2026-08-18,32.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E02115,Wagner Vieira Pereira,C043,Auxiliar de Limpeza,2023-04-21,2026-10-19,42.0,Pedido de demissão,Distância do posto,Indenizado
+E02116,Natália Dias Rodrigues,C043,Auxiliar de Limpeza,2023-03-02,2025-12-22,33.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E02117,Simone Vieira Nunes,C043,Auxiliar de Limpeza,2023-03-06,2026-05-24,38.6,Pedido de demissão,Distância do posto,Trabalhado
+E02121,Fernanda Pinto Rodrigues,C043,Controlador de Acesso,2023-12-31,2026-09-18,32.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E02123,Ana Barbosa Lima,C043,Controlador de Acesso,2025-10-25,2026-11-03,12.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02125,Fernanda Araújo Gomes,C043,Controlador de Acesso,2023-07-02,2026-07-29,36.9,Pedido de demissão,Distância do posto,Trabalhado
+E02138,Maria Silva Pinto,C043,Encarregado,2025-02-22,2026-10-16,19.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02143,Rodrigo Rocha Gomes,C044,Auxiliar de Limpeza,2024-09-13,2026-01-07,15.8,Pedido de demissão,Distância do posto,Trabalhado
+E02145,Hugo Rodrigues Santos,C044,Auxiliar de Limpeza,2025-04-20,2026-07-07,14.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02150,Diego Ribeiro Monteiro,C044,Auxiliar de Limpeza,2025-04-15,2026-11-06,18.7,Pedido de demissão,Distância do posto,Indenizado
+E02151,Sérgio Barbosa Oliveira,C044,Auxiliar de Limpeza,2024-04-13,2026-02-07,21.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E02153,Rosângela Costa Ramos,C044,Auxiliar de Limpeza,2025-01-05,2026-03-11,14.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02154,Otávio Teixeira Costa,C044,Auxiliar de Limpeza,2025-08-27,2026-02-15,5.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02169,Aline Nunes Moura,C044,Técnico de Manutenção,2025-06-27,2026-05-13,10.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E02172,Gilberto Mendes Campos,C044,Copeira,2023-07-03,2026-08-16,37.5,Pedido de demissão,Distância do posto,Trabalhado
+E02181,Paulo Correia Barbosa,C045,Auxiliar de Limpeza,2025-02-23,2026-02-06,11.4,Justa causa,Faltas reiteradas,Não se aplica
+E02184,Marcos Fonseca Freitas,C045,Auxiliar de Limpeza,2022-10-18,2026-05-25,43.2,Pedido de demissão,Mudança de cidade,Indenizado
+E02186,Otávio Moreira Freitas,C045,Controlador de Acesso,2022-12-02,2026-01-25,37.8,Sem justa causa,Reestruturação do posto,Indenizado
+E02190,Carlos Rodrigues Lima,C045,Recepcionista,2023-06-25,2025-12-21,29.9,Pedido de demissão,Distância do posto,Indenizado
+E02192,Hugo Castro Dias,C045,Recepcionista,2023-08-10,2026-06-28,34.6,Sem justa causa,Reestruturação do posto,Indenizado
+E02193,Roberto Ribeiro Martins,C045,Técnico de Manutenção,2024-03-20,2026-11-15,31.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02201,Carlos Barbosa Campos,C046,Auxiliar de Limpeza,2024-09-30,2026-05-11,19.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E02204,Fernanda Campos Campos,C046,Auxiliar de Limpeza,2024-09-18,2026-07-13,21.8,Justa causa,Descumprimento de norma interna,Não se aplica
+E02206,Fernanda Pereira Nascimento,C046,Auxiliar de Limpeza,2024-09-29,2026-06-15,20.5,Pedido de demissão,Distância do posto,Indenizado
+E02209,Daniela Almeida Freitas,C046,Auxiliar de Limpeza,2025-08-28,2026-01-15,4.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02213,Luiz Campos Castro,C046,Auxiliar de Limpeza,2024-02-27,2026-10-14,31.5,Justa causa,Faltas reiteradas,Não se aplica
+E02220,João Carvalho Moreira,C046,Auxiliar de Limpeza,2024-05-23,2026-05-23,24.0,Pedido de demissão,Mudança de cidade,Indenizado
+E02226,Jéssica Melo Fonseca,C046,Auxiliar de Limpeza,2024-05-30,2026-01-11,19.4,Pedido de demissão,Distância do posto,Indenizado
+E02234,Edson Almeida Pereira,C046,Controlador de Acesso,2024-08-05,2026-05-21,21.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02237,Aline Araújo Teixeira,C046,Controlador de Acesso,2023-12-15,2026-11-08,34.8,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02239,Edson Correia Ribeiro,C046,Controlador de Acesso,2022-06-14,2026-08-24,50.3,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02240,Otávio Moura Oliveira,C046,Recepcionista,2024-12-20,2026-11-12,22.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02243,Paulo Oliveira Castro,C046,Recepcionista,2023-11-17,2026-04-29,29.4,Justa causa,Faltas reiteradas,Não se aplica
+E02245,Francisca Vieira Melo,C046,Técnico de Manutenção,2023-04-30,2026-02-11,33.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02246,Juliana Moreira Costa,C046,Técnico de Manutenção,2022-08-01,2026-05-10,45.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02247,Carlos Cavalcanti Freitas,C046,Técnico de Manutenção,2023-10-11,2026-09-13,35.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02248,José Gomes Nascimento,C046,Jardineiro,2025-02-20,2025-12-27,10.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02251,Fernanda Costa Fonseca,C046,Jardineiro,2023-12-04,2026-03-23,27.6,Pedido de demissão,Motivo pessoal,Indenizado
+E02254,Vera Rodrigues Vieira,C046,Encarregado,2023-06-02,2026-03-18,33.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02258,Carlos Lima Santos,C047,Auxiliar de Limpeza,2024-04-02,2026-07-05,27.1,Pedido de demissão,Motivo pessoal,Indenizado
+E02265,Leandro Moreira Carvalho,C047,Auxiliar de Limpeza,2022-12-27,2026-03-18,38.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02267,Kléber Gomes Campos,C047,Auxiliar de Limpeza,2025-06-06,2026-09-10,15.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02269,Roberto Silva Moura,C047,Auxiliar de Limpeza,2023-11-17,2026-03-24,28.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02270,Renata Rodrigues Ramos,C047,Auxiliar de Limpeza,2022-08-28,2026-03-13,42.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02273,Larissa Castro Pereira,C047,Auxiliar de Limpeza,2024-04-09,2026-11-03,30.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E02279,Antônio Martins Dias,C047,Auxiliar de Limpeza,2024-04-12,2026-05-17,25.1,Justa causa,Descumprimento de norma interna,Não se aplica
+E02280,Gisele Castro Moura,C047,Auxiliar de Limpeza,2025-07-22,2026-11-16,15.8,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02281,Priscila Freitas Teixeira,C047,Auxiliar de Limpeza,2022-08-13,2026-08-30,48.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E02288,Sérgio Campos Fonseca,C047,Auxiliar de Limpeza,2022-08-27,2025-12-27,40.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02289,Cristiane Campos Moura,C047,Auxiliar de Limpeza,2025-03-13,2026-04-02,12.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E02291,Rodrigo Carvalho Pereira,C047,Auxiliar de Limpeza,2025-07-26,2026-04-15,8.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02295,Vera Batista Oliveira,C047,Controlador de Acesso,2024-07-18,2026-09-07,25.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E02298,Rodrigo Nunes Gomes,C047,Controlador de Acesso,2025-02-25,2026-02-02,11.2,Sem justa causa,Reestruturação do posto,Indenizado
+E02312,Paulo Campos Castro,C047,Controlador de Acesso,2025-03-14,2026-06-27,15.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02319,Antônio Monteiro Dias,C047,Controlador de Acesso,2023-04-06,2026-10-14,42.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02320,Vera Dias Cavalcanti,C047,Controlador de Acesso,2025-06-21,2026-01-08,6.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02323,Lucas Lima Nunes,C047,Controlador de Acesso,2022-11-16,2026-02-18,39.1,Justa causa,Abandono de emprego,Não se aplica
+E02339,Isabela Pereira Melo,C047,Jardineiro,2023-09-09,2026-08-09,35.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02342,Rosângela Carvalho Dias,C047,Encarregado,2024-09-30,2026-08-17,22.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02343,Camila Mendes Freitas,C047,Encarregado,2023-07-28,2026-07-22,35.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02347,Sandra Araújo Freitas,C048,Auxiliar de Limpeza,2023-09-22,2026-01-02,27.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02351,Vera Cavalcanti Batista,C048,Auxiliar de Limpeza,2022-10-06,2026-06-08,44.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02352,Luciana Campos Souza,C048,Auxiliar de Limpeza,2025-11-15,2026-09-04,9.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E02354,Priscila Dias Castro,C048,Auxiliar de Limpeza,2022-07-26,2025-12-02,40.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02359,Márcia Araújo Gomes,C048,Auxiliar de Limpeza,2024-10-02,2026-03-14,17.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02363,Hugo Pereira Oliveira,C048,Auxiliar de Limpeza,2022-10-30,2026-02-08,39.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02371,Vera Souza Lima,C048,Controlador de Acesso,2025-05-06,2026-11-18,18.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E02375,Paulo Castro Barbosa,C048,Controlador de Acesso,2022-10-27,2026-11-06,48.3,Pedido de demissão,Motivo pessoal,Trabalhado
+E02376,Vera Oliveira Rodrigues,C048,Recepcionista,2024-04-03,2026-10-10,30.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02381,Cristiane Lima Vieira,C048,Recepcionista,2023-06-07,2026-11-14,41.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02382,Márcia Souza Teixeira,C048,Técnico de Manutenção,2025-10-03,2025-12-12,2.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02385,Rosângela Moura Cavalcanti,C048,Jardineiro,2025-03-10,2026-09-11,18.1,Pedido de demissão,Mudança de cidade,Trabalhado
+E02388,Roberto Carvalho Araújo,C048,Encarregado,2025-01-04,2026-07-13,18.2,Sem justa causa,Reestruturação do posto,Indenizado
+E02393,Natália Almeida Souza,C049,Auxiliar de Limpeza,2023-06-28,2026-03-21,32.8,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02394,Patrícia Teixeira Silva,C049,Auxiliar de Limpeza,2023-05-06,2026-04-22,35.5,Pedido de demissão,Distância do posto,Trabalhado
+E02395,Márcia Martins Freitas,C049,Auxiliar de Limpeza,2023-04-01,2026-03-02,35.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E02403,Roberto Santos Cardoso,C049,Auxiliar de Limpeza,2024-01-03,2026-04-17,27.4,Pedido de demissão,Distância do posto,Trabalhado
+E02406,Rodrigo Araújo Castro,C049,Auxiliar de Limpeza,2024-09-26,2026-01-20,15.8,Sem justa causa,Reestruturação do posto,Indenizado
+E02407,João Pereira Fonseca,C049,Auxiliar de Limpeza,2022-06-19,2026-02-06,43.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02411,Otávio Cavalcanti Carvalho,C049,Controlador de Acesso,2024-07-28,2026-06-09,22.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02417,Carlos Teixeira Nascimento,C049,Recepcionista,2024-02-27,2026-01-13,22.5,Justa causa,Descumprimento de norma interna,Não se aplica
+E02420,Diego Gomes Teixeira,C049,Técnico de Manutenção,2022-07-25,2026-10-05,50.4,Sem justa causa,Reestruturação do posto,Indenizado
+E02426,Luiz Dias Cardoso,C049,Encarregado,2025-05-29,2026-07-16,13.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02440,Wagner Lima Moreira,C050,Auxiliar de Limpeza,2022-12-10,2026-11-18,47.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02450,Márcia Souza Araújo,C050,Auxiliar de Limpeza,2023-10-12,2026-01-05,26.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02452,Paulo Teixeira Santos,C050,Auxiliar de Limpeza,2023-12-01,2026-03-07,27.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E02453,Cristiane Almeida Nascimento,C050,Auxiliar de Limpeza,2025-05-14,2026-06-01,12.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02457,Edson Martins Carvalho,C050,Auxiliar de Limpeza,2024-08-15,2026-11-06,26.7,Pedido de demissão,Distância do posto,Trabalhado
+E02464,Carlos Cardoso Vieira,C050,Controlador de Acesso,2025-03-26,2026-02-05,10.4,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02466,Francisca Castro Oliveira,C050,Controlador de Acesso,2022-08-27,2026-05-29,45.0,Pedido de demissão,Distância do posto,Trabalhado
+E02471,Maria Monteiro Batista,C050,Recepcionista,2023-08-17,2026-01-10,28.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E02472,José Lima Santos,C050,Técnico de Manutenção,2022-08-24,2026-11-03,50.3,Sem justa causa,Reestruturação do posto,Indenizado
+E02481,Sandra Correia Freitas,C050,Encarregado,2023-09-10,2026-10-28,37.6,Pedido de demissão,Distância do posto,Indenizado
+E02482,Jéssica Gomes Melo,C050,Encarregado,2022-09-16,2025-12-30,39.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E02484,João Moura Melo,C050,Encarregado,2023-11-05,2026-02-25,27.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02487,Jéssica Gomes Lima,C051,Auxiliar de Limpeza,2022-08-11,2026-04-27,44.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02489,Rafael Araújo Cardoso,C051,Auxiliar de Limpeza,2022-08-24,2026-04-04,43.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02491,Maria Lima Souza,C051,Auxiliar de Limpeza,2024-04-10,2026-11-17,31.2,Sem justa causa,Reestruturação do posto,Indenizado
+E02496,Lucas Barbosa Batista,C051,Auxiliar de Limpeza,2023-01-19,2026-07-02,41.4,Sem justa causa,Reestruturação do posto,Indenizado
+E02498,Hugo Mendes Nascimento,C051,Auxiliar de Limpeza,2022-09-30,2025-12-19,38.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E02499,Tatiane Mendes Martins,C051,Auxiliar de Limpeza,2024-07-17,2026-06-12,22.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02503,Sandra Carvalho Castro,C051,Auxiliar de Limpeza,2023-08-30,2026-09-21,36.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E02506,Rodrigo Pinto Pereira,C051,Auxiliar de Limpeza,2022-06-06,2026-09-27,51.7,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02512,Bruna Rocha Moreira,C051,Controlador de Acesso,2025-10-28,2026-06-23,7.8,Pedido de demissão,Motivo pessoal,Indenizado
+E02515,Natália Ribeiro Ramos,C051,Controlador de Acesso,2024-11-14,2026-06-29,19.4,Justa causa,Descumprimento de norma interna,Não se aplica
+E02519,Antônio Monteiro Silva,C051,Recepcionista,2023-02-07,2026-05-30,39.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E02520,Carlos Nascimento Vieira,C051,Recepcionista,2024-11-30,2026-04-10,16.3,Justa causa,Descumprimento de norma interna,Não se aplica
+E02523,Kléber Melo Moura,C051,Técnico de Manutenção,2023-02-03,2026-03-04,37.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02524,Francisca Martins Melo,C051,Técnico de Manutenção,2022-07-27,2026-11-06,51.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02537,Gilberto Rodrigues Nascimento,C052,Auxiliar de Limpeza,2023-12-17,2026-09-08,32.7,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02538,José Pereira Moreira,C052,Auxiliar de Limpeza,2024-05-18,2026-02-10,20.8,Justa causa,Abandono de emprego,Não se aplica
+E02541,Hugo Rocha Barbosa,C052,Controlador de Acesso,2023-12-27,2026-01-23,24.9,Sem justa causa,Reestruturação do posto,Indenizado
+E02546,Isabela Moreira Ramos,C052,Controlador de Acesso,2025-04-30,2026-07-09,14.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02547,Maria Costa Rocha,C052,Controlador de Acesso,2024-08-21,2026-03-13,18.7,Justa causa,Faltas reiteradas,Não se aplica
+E02550,Priscila Ramos Ribeiro,C052,Jardineiro,2025-09-03,2026-05-04,8.0,Sem justa causa,Reestruturação do posto,Indenizado
+E02552,Juliana Rodrigues Barbosa,C052,Encarregado,2025-04-24,2026-10-23,18.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02553,Rodrigo Ribeiro Carvalho,C053,Auxiliar de Limpeza,2023-11-28,2026-09-25,33.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E02558,Gisele Vieira Vieira,C053,Auxiliar de Limpeza,2022-08-08,2026-05-19,45.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02562,João Rodrigues Freitas,C053,Auxiliar de Limpeza,2024-01-07,2026-07-31,30.7,Pedido de demissão,Distância do posto,Indenizado
+E02563,Simone Silva Oliveira,C053,Auxiliar de Limpeza,2024-06-24,2026-04-21,21.9,Sem justa causa,Reestruturação do posto,Trabalhado
+E02576,Eduardo Ramos Dias,C053,Auxiliar de Limpeza,2023-05-21,2026-03-21,34.0,Justa causa,Abandono de emprego,Não se aplica
+E02577,Sandra Melo Castro,C053,Auxiliar de Limpeza,2023-02-15,2026-04-03,37.5,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02579,Luciana Souza Oliveira,C053,Auxiliar de Limpeza,2024-12-04,2026-08-07,20.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02581,Maria Vieira Castro,C053,Auxiliar de Limpeza,2023-08-18,2026-02-24,30.3,Pedido de demissão,Mudança de cidade,Indenizado
+E02582,Camila Castro Santos,C053,Controlador de Acesso,2022-12-17,2025-12-24,36.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E02588,Aline Souza Correia,C053,Controlador de Acesso,2025-06-03,2026-05-09,11.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02589,Adriana Costa Castro,C053,Controlador de Acesso,2024-06-28,2026-05-13,22.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E02594,Edson Gomes Nascimento,C053,Recepcionista,2025-01-03,2025-12-05,11.0,Sem justa causa,Reestruturação do posto,Indenizado
+E02596,Natália Vieira Cardoso,C053,Técnico de Manutenção,2022-12-09,2026-06-21,42.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02599,Edson Freitas Ramos,C053,Técnico de Manutenção,2023-05-27,2026-03-26,34.0,Justa causa,Abandono de emprego,Não se aplica
+E02602,Priscila Pinto Souza,C053,Jardineiro,2025-02-06,2026-01-05,10.9,Justa causa,Descumprimento de norma interna,Não se aplica
+E02604,Rosângela Melo Ribeiro,C053,Encarregado,2023-05-14,2026-02-01,32.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02605,Eduardo Pinto Souza,C053,Encarregado,2023-07-22,2026-08-22,37.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E02606,Roberto Barbosa Moreira,C053,Encarregado,2024-03-07,2026-04-17,25.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02611,Carlos Vieira Barbosa,C054,Auxiliar de Limpeza,2024-05-03,2026-07-05,26.1,Pedido de demissão,Motivo pessoal,Indenizado
+E02613,Camila Vieira Castro,C054,Auxiliar de Limpeza,2025-10-19,2026-09-27,11.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02614,Renata Rodrigues Gomes,C054,Controlador de Acesso,2023-05-28,2026-05-02,35.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02615,Sérgio Campos Nascimento,C054,Controlador de Acesso,2023-06-12,2025-12-18,30.2,Pedido de demissão,Distância do posto,Trabalhado
+E02619,Juliana Campos Cardoso,C054,Encarregado,2023-01-07,2026-04-06,38.9,Pedido de demissão,Distância do posto,Trabalhado
+E02630,Francisca Rodrigues Barbosa,C055,Auxiliar de Limpeza,2025-10-05,2026-01-11,3.2,Pedido de demissão,Motivo pessoal,Trabalhado
+E02634,Sandra Pereira Souza,C055,Auxiliar de Limpeza,2024-04-09,2026-10-25,30.5,Pedido de demissão,Distância do posto,Indenizado
+E02636,Otávio Batista Lima,C055,Auxiliar de Limpeza,2025-06-20,2026-07-16,12.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E02638,Diego Cavalcanti Nascimento,C055,Auxiliar de Limpeza,2024-09-28,2026-10-02,24.1,Sem justa causa,Reestruturação do posto,Indenizado
+E02662,João Correia Moura,C055,Jardineiro,2023-10-23,2026-07-07,32.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02664,Ana Santos Nunes,C055,Encarregado,2022-10-25,2026-05-14,42.6,Pedido de demissão,Mudança de cidade,Trabalhado
+E02665,Aline Rocha Melo,C055,Encarregado,2025-02-28,2026-09-28,19.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E02669,Wagner Campos Nunes,C056,Auxiliar de Limpeza,2025-10-19,2026-07-06,8.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02682,Ana Pereira Cavalcanti,C056,Controlador de Acesso,2025-02-23,2026-11-14,20.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02686,Luiz Carvalho Oliveira,C056,Controlador de Acesso,2023-02-23,2026-03-19,36.8,Pedido de demissão,Mudança de cidade,Indenizado
+E02687,Rafael Barbosa Ribeiro,C056,Controlador de Acesso,2025-10-13,2026-06-16,8.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E02688,Gilberto Rodrigues Souza,C056,Controlador de Acesso,2022-07-27,2026-05-25,45.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02691,Patrícia Souza Carvalho,C056,Técnico de Manutenção,2024-03-13,2025-12-29,21.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02697,Juliana Almeida Pereira,C056,Encarregado,2025-07-08,2025-12-19,5.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02706,Sérgio Almeida Lima,C057,Auxiliar de Limpeza,2025-06-16,2026-10-12,15.9,Pedido de demissão,Motivo pessoal,Trabalhado
+E02708,Kléber Pinto Correia,C057,Controlador de Acesso,2022-10-29,2026-10-16,47.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02710,Cristiane Cardoso Freitas,C057,Recepcionista,2024-05-31,2025-12-31,19.0,Sem justa causa,Reestruturação do posto,Indenizado
+E02711,Daniela Nunes Carvalho,C057,Recepcionista,2024-07-23,2026-05-04,21.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02713,Aline Correia Ribeiro,C057,Técnico de Manutenção,2024-08-28,2026-05-10,20.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02723,Rodrigo Cavalcanti Fonseca,C058,Auxiliar de Limpeza,2023-12-05,2026-01-05,25.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02734,Wagner Lima Carvalho,C058,Auxiliar de Limpeza,2025-11-03,2026-06-02,6.9,Sem justa causa,Reestruturação do posto,Indenizado
+E02740,Kléber Moreira Gomes,C058,Auxiliar de Limpeza,2024-08-24,2026-10-02,25.3,Pedido de demissão,Distância do posto,Indenizado
+E02742,Otávio Oliveira Freitas,C058,Controlador de Acesso,2024-10-08,2026-02-02,15.8,Sem justa causa,Reestruturação do posto,Indenizado
+E02743,Renata Moreira Almeida,C058,Controlador de Acesso,2025-06-23,2026-07-29,13.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02747,Vanessa Dias Correia,C058,Controlador de Acesso,2022-07-01,2026-06-04,47.1,Pedido de demissão,Proposta em outra empresa,Indenizado
+E02749,Antônio Souza Silva,C058,Controlador de Acesso,2024-08-06,2026-10-18,26.4,Pedido de demissão,Mudança de cidade,Indenizado
+E02750,Fernanda Silva Pinto,C058,Controlador de Acesso,2022-08-31,2026-06-12,45.4,Sem justa causa,Reestruturação do posto,Indenizado
+E02754,Gilberto Gomes Lima,C058,Recepcionista,2024-03-23,2026-03-06,23.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02755,Fábio Ramos Teixeira,C058,Técnico de Manutenção,2024-07-01,2026-06-14,23.4,Sem justa causa,Reestruturação do posto,Trabalhado
+E02760,Márcio Melo Oliveira,C058,Técnico de Manutenção,2025-03-20,2026-11-01,19.4,Sem justa causa,Reestruturação do posto,Indenizado
+E02764,José Lima Ribeiro,C058,Jardineiro,2024-10-15,2026-04-27,18.4,Justa causa,Faltas reiteradas,Não se aplica
+E02765,Leandro Nunes Mendes,C058,Jardineiro,2023-12-06,2026-10-23,34.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02767,Paulo Campos Melo,C058,Encarregado,2024-09-16,2026-06-04,20.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02770,Simone Campos Ribeiro,C058,Supervisor,2025-09-09,2026-09-04,11.8,Pedido de demissão,Mudança de cidade,Indenizado
+E02771,Gisele Melo Correia,C059,Auxiliar de Limpeza,2024-05-09,2026-09-10,28.1,Justa causa,Faltas reiteradas,Não se aplica
+E02774,Maria Carvalho Monteiro,C059,Auxiliar de Limpeza,2024-01-01,2025-12-09,23.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E02775,Isabela Lima Melo,C059,Auxiliar de Limpeza,2023-08-10,2026-07-25,35.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02776,Márcia Moreira Nunes,C059,Auxiliar de Limpeza,2024-12-03,2026-06-17,18.4,Pedido de demissão,Distância do posto,Indenizado
+E02778,José Lima Ribeiro,C059,Auxiliar de Limpeza,2025-10-26,2026-01-02,2.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02791,João Moreira Mendes,C059,Controlador de Acesso,2025-01-10,2026-08-17,19.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02793,Marcos Cavalcanti Barbosa,C059,Controlador de Acesso,2025-05-20,2026-03-14,9.8,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02802,Eduardo Nascimento Santos,C059,Técnico de Manutenção,2022-06-22,2026-06-27,48.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02805,Fernanda Campos Carvalho,C059,Copeira,2025-03-11,2026-04-25,13.5,Pedido de demissão,Motivo pessoal,Indenizado
+E02809,Simone Mendes Silva,C060,Auxiliar de Limpeza,2023-07-08,2026-11-18,40.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02810,Luiz Melo Melo,C060,Auxiliar de Limpeza,2025-04-22,2026-04-27,12.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E02813,Gilberto Fonseca Santos,C060,Auxiliar de Limpeza,2024-01-12,2026-09-22,32.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02825,Vera Costa Lima,C061,Auxiliar de Limpeza,2025-02-06,2026-02-10,12.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E02834,Bruna Costa Moura,C061,Auxiliar de Limpeza,2024-02-28,2025-12-31,22.1,Justa causa,Descumprimento de norma interna,Não se aplica
+E02840,Renata Campos Monteiro,C061,Controlador de Acesso,2022-06-20,2026-03-02,44.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02848,Paulo Ribeiro Nascimento,C061,Recepcionista,2024-12-04,2026-02-14,14.4,Sem justa causa,Reestruturação do posto,Indenizado
+E02849,Fábio Oliveira Correia,C061,Recepcionista,2024-07-03,2026-01-20,18.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E02850,João Rocha Moreira,C061,Recepcionista,2023-03-09,2026-04-30,37.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02860,Tatiane Santos Melo,C062,Auxiliar de Limpeza,2024-03-19,2026-01-19,22.0,Sem justa causa,Reestruturação do posto,Trabalhado
+E02861,Sérgio Moreira Cardoso,C062,Auxiliar de Limpeza,2024-09-01,2026-08-18,23.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02867,Edson Mendes Melo,C062,Auxiliar de Limpeza,2022-08-19,2026-05-05,44.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02868,Antônio Cavalcanti Monteiro,C062,Auxiliar de Limpeza,2023-10-19,2026-06-06,31.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E02869,Wagner Ramos Campos,C062,Auxiliar de Limpeza,2025-09-03,2026-02-22,5.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02873,Daniela Rodrigues Almeida,C062,Auxiliar de Limpeza,2022-08-20,2026-11-07,50.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E02877,Cristiane Cardoso Vieira,C062,Auxiliar de Limpeza,2023-09-01,2026-02-06,29.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02878,Roberto Araújo Oliveira,C062,Auxiliar de Limpeza,2024-10-31,2026-02-21,15.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E02881,Sérgio Gomes Rocha,C062,Auxiliar de Limpeza,2025-11-05,2026-08-07,9.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E02883,Eduardo Monteiro Oliveira,C062,Auxiliar de Limpeza,2024-09-24,2025-12-07,14.4,Pedido de demissão,Motivo pessoal,Indenizado
+E02886,Vanessa Correia Correia,C062,Auxiliar de Limpeza,2023-05-22,2026-01-17,31.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E02898,Fernanda Correia Ramos,C062,Controlador de Acesso,2024-04-27,2026-09-09,28.4,Justa causa,Abandono de emprego,Não se aplica
+E02899,Cristiane Moura Castro,C062,Controlador de Acesso,2023-09-29,2026-10-17,36.6,Pedido de demissão,Mudança de cidade,Indenizado
+E02914,Roberto Silva Vieira,C062,Técnico de Manutenção,2024-05-13,2026-04-20,23.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02921,Márcia Oliveira Pinto,C062,Encarregado,2022-06-07,2026-08-04,49.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E02927,Antônio Nunes Cardoso,C063,Auxiliar de Limpeza,2024-12-30,2025-12-22,11.7,Pedido de demissão,Mudança de cidade,Trabalhado
+E02938,Sandra Melo Correia,C063,Auxiliar de Limpeza,2023-08-03,2026-03-10,31.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02942,Otávio Almeida Nascimento,C063,Auxiliar de Limpeza,2022-06-02,2026-08-05,50.1,Sem justa causa,Reestruturação do posto,Trabalhado
+E02946,Patrícia Pinto Lima,C063,Auxiliar de Limpeza,2025-07-01,2026-04-24,9.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E02950,Camila Araújo Martins,C063,Auxiliar de Limpeza,2023-09-29,2025-12-25,26.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02959,Carlos Dias Campos,C063,Controlador de Acesso,2023-09-22,2026-06-08,32.5,Justa causa,Descumprimento de norma interna,Não se aplica
+E02963,Bruna Teixeira Almeida,C063,Recepcionista,2023-06-21,2026-03-20,33.0,Pedido de demissão,Mudança de cidade,Indenizado
+E02966,Fernanda Ramos Moura,C063,Recepcionista,2022-10-25,2025-12-04,37.3,Pedido de demissão,Motivo pessoal,Indenizado
+E02972,Vanessa Moreira Teixeira,C063,Técnico de Manutenção,2024-01-31,2026-07-11,29.3,Sem justa causa,Reestruturação do posto,Trabalhado
+E02973,Isabela Moura Nunes,C063,Técnico de Manutenção,2025-04-28,2026-08-05,15.2,Justa causa,Abandono de emprego,Não se aplica
+E02975,Fernanda Ribeiro Oliveira,C063,Jardineiro,2024-01-30,2026-01-11,23.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E02978,Luciana Oliveira Cavalcanti,C063,Encarregado,2024-05-27,2026-05-09,23.4,Sem justa causa,Reestruturação do posto,Indenizado
+E02980,Leandro Moreira Pereira,C063,Encarregado,2024-08-23,2026-07-17,22.8,Justa causa,Faltas reiteradas,Não se aplica
+E02981,Eduardo Pereira Pinto,C063,Supervisor,2023-08-03,2026-09-12,37.3,Sem justa causa,Reestruturação do posto,Indenizado
+E02985,Gisele Batista Campos,C064,Auxiliar de Limpeza,2023-09-30,2026-07-23,33.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E02997,Camila Vieira Almeida,C064,Auxiliar de Limpeza,2023-11-18,2026-09-08,33.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E02999,Márcia Monteiro Pereira,C064,Controlador de Acesso,2025-05-18,2026-05-06,11.6,Pedido de demissão,Mudança de cidade,Indenizado
+E03002,Antônio Monteiro Santos,C064,Controlador de Acesso,2024-05-10,2026-03-06,21.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03005,Edson Ramos Barbosa,C064,Controlador de Acesso,2025-05-22,2026-06-26,13.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03007,Luiz Barbosa Costa,C064,Recepcionista,2024-06-14,2026-05-05,22.7,Pedido de demissão,Mudança de cidade,Indenizado
+E03008,Eduardo Cavalcanti Silva,C064,Recepcionista,2024-05-25,2026-07-24,26.0,Pedido de demissão,Distância do posto,Trabalhado
+E03010,Renata Rodrigues Melo,C064,Técnico de Manutenção,2024-11-28,2026-11-15,23.6,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03022,Hugo Nascimento Batista,C065,Auxiliar de Limpeza,2024-03-30,2026-07-04,27.1,Sem justa causa,Reestruturação do posto,Indenizado
+E03024,Rodrigo Ramos Freitas,C065,Auxiliar de Limpeza,2025-03-07,2026-04-18,13.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E03030,José Santos Nunes,C065,Controlador de Acesso,2024-04-21,2026-05-09,24.6,Pedido de demissão,Distância do posto,Indenizado
+E03031,Luiz Freitas Moreira,C065,Controlador de Acesso,2023-01-07,2025-12-07,35.0,Pedido de demissão,Mudança de cidade,Indenizado
+E03033,Vera Correia Teixeira,C065,Controlador de Acesso,2024-09-14,2026-03-22,18.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E03035,Rosângela Vieira Pinto,C065,Técnico de Manutenção,2024-10-25,2025-12-28,14.1,Pedido de demissão,Mudança de cidade,Indenizado
+E03039,Vanessa Souza Monteiro,C065,Encarregado,2024-09-15,2026-03-11,17.8,Sem justa causa,Reestruturação do posto,Indenizado
+E03040,Patrícia Araújo Castro,C065,Supervisor,2022-07-05,2026-07-31,48.9,Pedido de demissão,Distância do posto,Indenizado
+E03048,Sérgio Dias Santos,C066,Auxiliar de Limpeza,2024-11-10,2026-09-14,22.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03073,Fábio Pereira Teixeira,C066,Jardineiro,2025-04-18,2026-02-06,9.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E03074,Priscila Fonseca Mendes,C066,Encarregado,2024-08-29,2026-06-01,21.1,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03075,Maria Oliveira Freitas,C066,Encarregado,2024-10-20,2026-05-28,19.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03076,Bruna Mendes Rodrigues,C066,Encarregado,2025-07-27,2026-02-22,6.9,Justa causa,Descumprimento de norma interna,Não se aplica
+E03078,Sandra Melo Ribeiro,C067,Auxiliar de Limpeza,2025-06-21,2026-06-27,12.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03079,Simone Barbosa Santos,C067,Auxiliar de Limpeza,2024-04-05,2025-12-11,20.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03081,Lucas Martins Almeida,C067,Auxiliar de Limpeza,2022-11-08,2026-08-07,44.9,Pedido de demissão,Distância do posto,Trabalhado
+E03082,Larissa Carvalho Lima,C067,Auxiliar de Limpeza,2023-10-05,2026-01-03,27.0,Sem justa causa,Reestruturação do posto,Indenizado
+E03088,Vera Pinto Dias,C067,Auxiliar de Limpeza,2023-10-12,2026-06-02,31.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03090,Bruna Rocha Pereira,C067,Auxiliar de Limpeza,2025-10-12,2026-03-16,5.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03096,Sérgio Nunes Lima,C067,Auxiliar de Limpeza,2022-11-15,2026-06-25,43.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03099,Wagner Teixeira Silva,C067,Auxiliar de Limpeza,2023-07-04,2026-03-10,32.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03101,Rodrigo Lima Oliveira,C067,Auxiliar de Limpeza,2023-05-02,2026-08-18,39.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03102,Priscila Pereira Moreira,C067,Auxiliar de Limpeza,2022-07-17,2026-03-06,43.6,Pedido de demissão,Mudança de cidade,Indenizado
+E03112,José Castro Campos,C067,Recepcionista,2023-06-14,2026-08-14,38.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03122,Marcos Silva Lima,C067,Jardineiro,2023-04-28,2026-10-15,41.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03127,Luiz Nascimento Costa,C068,Auxiliar de Limpeza,2024-04-13,2026-01-04,20.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E03130,Daniela Moreira Nunes,C068,Auxiliar de Limpeza,2025-10-01,2026-08-04,10.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03132,Fernanda Monteiro Monteiro,C068,Auxiliar de Limpeza,2025-01-27,2026-09-19,19.7,Pedido de demissão,Distância do posto,Indenizado
+E03133,Lucas Correia Freitas,C068,Auxiliar de Limpeza,2022-09-29,2026-01-25,39.9,Justa causa,Faltas reiteradas,Não se aplica
+E03136,Marcos Souza Pereira,C068,Auxiliar de Limpeza,2024-01-08,2026-04-30,27.7,Pedido de demissão,Distância do posto,Trabalhado
+E03139,Isabela Costa Batista,C068,Auxiliar de Limpeza,2025-01-06,2026-03-16,14.3,Pedido de demissão,Motivo pessoal,Indenizado
+E03141,Leandro Pinto Pinto,C068,Auxiliar de Limpeza,2024-07-01,2026-11-18,28.6,Justa causa,Faltas reiteradas,Não se aplica
+E03144,Eduardo Rocha Fonseca,C068,Auxiliar de Limpeza,2022-06-13,2026-01-10,42.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03157,Lucas Moreira Monteiro,C068,Auxiliar de Limpeza,2024-02-03,2025-12-29,22.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03158,Natália Nunes Moreira,C068,Auxiliar de Limpeza,2022-07-19,2026-03-02,43.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03162,Leandro Dias Gomes,C068,Auxiliar de Limpeza,2023-01-12,2026-06-19,41.2,Sem justa causa,Reestruturação do posto,Indenizado
+E03165,Eduardo Nascimento Ribeiro,C068,Auxiliar de Limpeza,2024-01-31,2026-08-03,30.1,Justa causa,Faltas reiteradas,Não se aplica
+E03168,Lucas Moura Gomes,C068,Controlador de Acesso,2024-04-29,2026-10-30,30.0,Sem justa causa,Reestruturação do posto,Trabalhado
+E03172,Gisele Fonseca Nascimento,C068,Recepcionista,2025-09-15,2026-07-27,10.3,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03174,Sérgio Monteiro Pinto,C068,Recepcionista,2025-07-16,2026-03-13,7.9,Sem justa causa,Reestruturação do posto,Indenizado
+E03177,Márcia Monteiro Moreira,C068,Recepcionista,2024-02-27,2026-11-13,32.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03189,Carlos Almeida Moreira,C068,Encarregado,2023-01-27,2026-01-02,35.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03191,Gilberto Costa Vieira,C068,Supervisor,2023-09-30,2026-01-29,28.0,Justa causa,Faltas reiteradas,Não se aplica
+E03192,Cristiane Souza Rodrigues,C069,Auxiliar de Limpeza,2022-10-19,2026-04-09,41.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03201,Sérgio Silva Araújo,C069,Auxiliar de Limpeza,2022-10-21,2026-07-09,44.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03204,Edson Pinto Silva,C069,Auxiliar de Limpeza,2024-10-15,2025-12-08,13.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03206,Rafael Nunes Campos,C069,Auxiliar de Limpeza,2025-05-20,2026-06-05,12.5,Sem justa causa,Reestruturação do posto,Indenizado
+E03207,João Carvalho Lima,C069,Auxiliar de Limpeza,2025-08-04,2026-02-04,6.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03209,Leandro Campos Pinto,C069,Controlador de Acesso,2023-06-11,2026-07-06,36.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03212,Carlos Ramos Correia,C069,Recepcionista,2024-09-03,2026-08-23,23.6,Sem justa causa,Reestruturação do posto,Indenizado
+E03215,Renata Santos Vieira,C069,Copeira,2025-07-21,2026-07-27,12.2,Sem justa causa,Reestruturação do posto,Indenizado
+E03216,Simone Gomes Pereira,C069,Encarregado,2022-06-24,2026-05-10,46.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03224,Márcio Campos Mendes,C070,Auxiliar de Limpeza,2024-07-22,2026-10-23,27.0,Pedido de demissão,Distância do posto,Trabalhado
+E03227,Francisca Fonseca Santos,C070,Auxiliar de Limpeza,2025-11-19,2026-04-16,4.9,Sem justa causa,Reestruturação do posto,Indenizado
+E03229,Ana Fonseca Batista,C070,Auxiliar de Limpeza,2025-07-14,2025-12-24,5.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03234,Edson Dias Ribeiro,C070,Auxiliar de Limpeza,2023-10-26,2026-11-15,36.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03237,Camila Monteiro Barbosa,C070,Auxiliar de Limpeza,2023-07-12,2026-07-23,36.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03241,Bruna Castro Melo,C070,Auxiliar de Limpeza,2022-08-02,2026-08-17,48.5,Sem justa causa,Reestruturação do posto,Indenizado
+E03252,Luciana Almeida Rocha,C070,Auxiliar de Limpeza,2025-04-07,2026-10-18,18.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03256,Eduardo Teixeira Cavalcanti,C070,Controlador de Acesso,2022-11-28,2026-05-24,41.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03257,Lucas Fonseca Nunes,C070,Controlador de Acesso,2023-11-19,2026-05-26,30.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E03269,Tatiane Castro Monteiro,C070,Recepcionista,2022-07-01,2026-05-29,46.9,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03273,Márcio Almeida Martins,C070,Recepcionista,2023-11-01,2026-10-31,36.0,Justa causa,Descumprimento de norma interna,Não se aplica
+E03279,Cristiane Cardoso Rodrigues,C070,Recepcionista,2023-11-25,2026-06-30,31.1,Pedido de demissão,Distância do posto,Indenizado
+E03286,Gisele Rocha Rocha,C070,Técnico de Manutenção,2025-02-01,2026-05-18,15.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03290,Adriana Nascimento Pinto,C070,Copeira,2022-10-28,2026-04-28,42.0,Justa causa,Faltas reiteradas,Não se aplica
+E03291,Adriana Pereira Cavalcanti,C070,Copeira,2024-07-02,2026-07-22,24.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E03293,Priscila Almeida Oliveira,C070,Copeira,2023-07-30,2025-12-29,29.0,Sem justa causa,Reestruturação do posto,Indenizado
+E03295,Ana Rocha Nascimento,C070,Encarregado,2024-12-24,2026-01-17,12.8,Pedido de demissão,Motivo pessoal,Trabalhado
+E03298,Renata Nunes Rodrigues,C070,Encarregado,2025-04-02,2026-03-28,11.8,Pedido de demissão,Mudança de cidade,Trabalhado
+E03300,Luciana Mendes Silva,C071,Auxiliar de Limpeza,2024-04-18,2026-09-03,28.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E03309,Fernanda Silva Castro,C071,Auxiliar de Limpeza,2024-08-15,2026-04-13,19.9,Pedido de demissão,Distância do posto,Indenizado
+E03319,Luciana Ramos Barbosa,C071,Auxiliar de Limpeza,2023-09-25,2025-12-04,26.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03320,Gilberto Castro Batista,C071,Auxiliar de Limpeza,2024-10-28,2026-06-24,19.8,Sem justa causa,Reestruturação do posto,Indenizado
+E03321,Leandro Almeida Gomes,C071,Auxiliar de Limpeza,2024-04-17,2026-10-25,30.3,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03322,Maria Cardoso Castro,C071,Auxiliar de Limpeza,2024-11-22,2026-03-25,16.0,Pedido de demissão,Motivo pessoal,Indenizado
+E03323,Simone Martins Castro,C071,Auxiliar de Limpeza,2023-01-11,2026-10-16,45.1,Pedido de demissão,Mudança de cidade,Trabalhado
+E03326,Antônio Nascimento Ramos,C071,Controlador de Acesso,2023-09-26,2025-12-31,27.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03329,Daniela Batista Cardoso,C071,Controlador de Acesso,2023-03-10,2026-01-22,34.5,Pedido de demissão,Motivo pessoal,Trabalhado
+E03330,Tatiane Ribeiro Carvalho,C071,Controlador de Acesso,2025-02-16,2026-05-25,15.2,Justa causa,Faltas reiteradas,Não se aplica
+E03332,Edson Correia Batista,C071,Controlador de Acesso,2022-11-16,2026-04-08,40.7,Sem justa causa,Reestruturação do posto,Indenizado
+E03333,Otávio Nascimento Dias,C071,Recepcionista,2024-11-07,2026-06-27,19.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03337,Priscila Moreira Pinto,C071,Técnico de Manutenção,2024-09-01,2026-06-15,21.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03346,Rodrigo Araújo Pinto,C071,Encarregado,2024-12-28,2025-12-25,11.9,Pedido de demissão,Distância do posto,Indenizado
+E03363,Luciana Souza Barbosa,C072,Auxiliar de Limpeza,2023-04-28,2026-08-02,39.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03371,Hugo Mendes Oliveira,C072,Controlador de Acesso,2024-11-13,2026-01-01,13.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E03375,Juliana Oliveira Moura,C072,Controlador de Acesso,2024-06-11,2025-12-14,18.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03376,Edson Carvalho Ribeiro,C072,Controlador de Acesso,2025-09-30,2026-04-22,6.7,Pedido de demissão,Motivo pessoal,Indenizado
+E03379,Luiz Costa Gomes,C072,Técnico de Manutenção,2025-09-25,2026-05-12,7.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03385,Larissa Santos Dias,C072,Copeira,2025-06-28,2026-07-30,13.0,Justa causa,Descumprimento de norma interna,Não se aplica
+E03386,Rodrigo Rocha Moreira,C072,Encarregado,2025-08-24,2026-06-23,10.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03387,Sérgio Martins Castro,C072,Encarregado,2024-09-05,2026-03-11,18.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03393,Fábio Costa Nascimento,C073,Auxiliar de Limpeza,2022-08-28,2026-05-29,45.0,Pedido de demissão,Motivo pessoal,Indenizado
+E03394,José Araújo Lima,C073,Auxiliar de Limpeza,2024-07-31,2026-10-27,26.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E03399,Carlos Nascimento Monteiro,C073,Auxiliar de Limpeza,2024-06-28,2026-07-28,25.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03402,Tatiane Freitas Carvalho,C073,Auxiliar de Limpeza,2024-09-10,2026-10-26,25.5,Justa causa,Abandono de emprego,Não se aplica
+E03406,Rodrigo Pinto Vieira,C073,Controlador de Acesso,2022-10-12,2026-05-11,42.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03407,Fernanda Nascimento Carvalho,C073,Controlador de Acesso,2022-11-28,2026-04-20,40.7,Pedido de demissão,Distância do posto,Trabalhado
+E03412,Marcos Pereira Melo,C073,Controlador de Acesso,2024-08-17,2026-08-03,23.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03416,Bruna Rocha Batista,C073,Controlador de Acesso,2025-07-21,2026-01-23,6.1,Pedido de demissão,Mudança de cidade,Trabalhado
+E03419,Daniela Rodrigues Dias,C073,Controlador de Acesso,2025-01-31,2026-11-09,21.3,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03421,Hugo Castro Costa,C073,Recepcionista,2024-09-23,2026-10-09,24.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E03422,Simone Pinto Nascimento,C073,Técnico de Manutenção,2024-05-13,2026-04-07,22.8,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03426,Sérgio Ramos Fonseca,C073,Jardineiro,2023-03-22,2026-11-13,43.8,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03430,Marcos Dias Martins,C074,Auxiliar de Limpeza,2024-04-23,2026-11-01,30.3,Justa causa,Abandono de emprego,Não se aplica
+E03457,Paulo Almeida Costa,C075,Auxiliar de Limpeza,2024-08-29,2026-02-11,17.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03460,Gisele Martins Castro,C075,Auxiliar de Limpeza,2022-11-09,2026-09-27,46.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E03463,Adriana Barbosa Cavalcanti,C075,Auxiliar de Limpeza,2023-03-16,2026-02-22,35.3,Sem justa causa,Reestruturação do posto,Trabalhado
+E03472,Wagner Oliveira Souza,C075,Auxiliar de Limpeza,2023-08-05,2026-10-08,38.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03474,Ana Castro Barbosa,C075,Controlador de Acesso,2022-07-27,2026-08-22,48.9,Pedido de demissão,Motivo pessoal,Indenizado
+E03475,Roberto Teixeira Ribeiro,C075,Controlador de Acesso,2022-09-07,2026-01-29,40.7,Pedido de demissão,Distância do posto,Indenizado
+E03480,Márcio Castro Costa,C075,Controlador de Acesso,2023-04-27,2025-12-30,32.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03481,Adriana Correia Moreira,C075,Controlador de Acesso,2024-07-03,2026-07-06,24.1,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03485,Fábio Ribeiro Almeida,C075,Recepcionista,2024-06-09,2026-04-07,21.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03486,Camila Monteiro Gomes,C075,Recepcionista,2023-10-18,2026-08-28,34.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03488,Rosângela Rodrigues Pinto,C075,Recepcionista,2024-11-19,2025-12-19,13.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E03492,Sandra Nunes Silva,C075,Técnico de Manutenção,2024-09-03,2026-10-27,25.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03494,João Rocha Carvalho,C075,Jardineiro,2023-04-25,2025-12-23,32.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03500,Leandro Rodrigues Lima,C076,Auxiliar de Limpeza,2023-04-21,2026-07-16,38.8,Pedido de demissão,Distância do posto,Indenizado
+E03512,Vanessa Batista Almeida,C076,Auxiliar de Limpeza,2025-10-08,2026-01-26,3.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03513,Juliana Teixeira Costa,C076,Auxiliar de Limpeza,2024-06-22,2026-05-05,22.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03519,Francisca Pinto Ramos,C076,Auxiliar de Limpeza,2023-10-20,2026-02-03,27.5,Sem justa causa,Reestruturação do posto,Indenizado
+E03521,Diego Cavalcanti Costa,C076,Auxiliar de Limpeza,2024-08-01,2026-08-17,24.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E03526,Sandra Rodrigues Araújo,C076,Auxiliar de Limpeza,2023-12-21,2026-09-14,32.8,Sem justa causa,Reestruturação do posto,Indenizado
+E03533,Roberto Correia Almeida,C076,Auxiliar de Limpeza,2024-09-26,2026-02-01,16.2,Pedido de demissão,Mudança de cidade,Indenizado
+E03536,Fábio Dias Ramos,C076,Auxiliar de Limpeza,2023-11-09,2026-03-31,28.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03537,Márcio Cavalcanti Ribeiro,C076,Auxiliar de Limpeza,2023-06-30,2026-06-01,35.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03540,Paulo Pereira Silva,C076,Auxiliar de Limpeza,2024-11-03,2026-07-05,20.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E03543,Rodrigo Correia Nunes,C076,Controlador de Acesso,2025-08-17,2026-06-12,9.8,Pedido de demissão,Distância do posto,Trabalhado
+E03544,Ana Souza Fonseca,C076,Controlador de Acesso,2025-07-10,2026-07-05,11.8,Pedido de demissão,Distância do posto,Indenizado
+E03546,Daniela Gomes Nunes,C076,Controlador de Acesso,2024-09-26,2026-06-05,20.3,Justa causa,Descumprimento de norma interna,Não se aplica
+E03549,Luiz Costa Melo,C076,Controlador de Acesso,2025-09-11,2026-10-10,12.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03563,Vanessa Monteiro Nunes,C076,Técnico de Manutenção,2025-10-20,2026-01-25,3.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03566,Fábio Araújo Cardoso,C076,Jardineiro,2025-08-19,2026-09-22,13.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03568,Francisca Cardoso Moreira,C076,Jardineiro,2023-10-13,2025-12-27,26.5,Sem justa causa,Reestruturação do posto,Indenizado
+E03569,Priscila Costa Pereira,C076,Jardineiro,2022-10-13,2026-03-28,41.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03573,Daniela Silva Barbosa,C076,Copeira,2024-01-05,2026-05-20,28.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03575,José Nascimento Pinto,C076,Encarregado,2024-10-03,2026-02-17,16.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03576,Francisca Ribeiro Fonseca,C076,Encarregado,2022-06-04,2026-03-01,44.9,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03579,Roberto Lima Barbosa,C077,Auxiliar de Limpeza,2025-01-11,2026-02-07,12.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03580,Diego Batista Freitas,C077,Auxiliar de Limpeza,2024-10-26,2026-06-24,19.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03581,Francisca Ramos Dias,C077,Auxiliar de Limpeza,2023-09-14,2025-12-30,27.5,Pedido de demissão,Mudança de cidade,Indenizado
+E03593,Vanessa Correia Costa,C077,Auxiliar de Limpeza,2022-09-10,2026-01-18,40.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03598,Sandra Ribeiro Teixeira,C077,Auxiliar de Limpeza,2024-10-01,2026-02-15,16.5,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03600,Daniela Pereira Costa,C077,Auxiliar de Limpeza,2024-08-05,2026-03-13,19.2,Sem justa causa,Reestruturação do posto,Indenizado
+E03603,Wagner Rodrigues Cardoso,C077,Auxiliar de Limpeza,2025-03-22,2026-04-17,12.8,Pedido de demissão,Distância do posto,Indenizado
+E03604,Renata Cavalcanti Lima,C077,Auxiliar de Limpeza,2024-03-29,2026-10-25,30.9,Pedido de demissão,Motivo pessoal,Indenizado
+E03606,Maria Pereira Cavalcanti,C077,Auxiliar de Limpeza,2025-07-12,2026-03-24,8.4,Sem justa causa,Reestruturação do posto,Indenizado
+E03609,Rosângela Fonseca Campos,C077,Auxiliar de Limpeza,2024-05-04,2025-12-21,19.6,Sem justa causa,Reestruturação do posto,Indenizado
+E03611,Rodrigo Lima Araújo,C077,Auxiliar de Limpeza,2023-07-30,2026-08-03,36.1,Pedido de demissão,Distância do posto,Trabalhado
+E03612,Diego Teixeira Nascimento,C077,Auxiliar de Limpeza,2023-11-18,2026-11-16,35.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03614,Larissa Moreira Rodrigues,C077,Auxiliar de Limpeza,2024-08-16,2026-09-12,24.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03617,Carlos Moreira Nascimento,C077,Auxiliar de Limpeza,2024-02-21,2025-12-04,21.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E03620,Rodrigo Moreira Moreira,C077,Auxiliar de Limpeza,2025-10-19,2026-11-01,12.4,Pedido de demissão,Distância do posto,Indenizado
+E03623,João Vieira Rocha,C077,Auxiliar de Limpeza,2023-12-21,2026-04-28,28.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E03624,Ana Teixeira Mendes,C077,Auxiliar de Limpeza,2022-08-17,2026-08-02,47.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03626,Rosângela Cavalcanti Rocha,C077,Auxiliar de Limpeza,2025-10-30,2026-09-25,10.8,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03634,Fernanda Dias Mendes,C077,Auxiliar de Limpeza,2022-09-21,2026-04-13,42.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E03635,Sandra Castro Costa,C077,Auxiliar de Limpeza,2025-09-10,2026-02-14,5.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03637,Ana Castro Cardoso,C077,Auxiliar de Limpeza,2023-05-22,2026-04-05,34.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03640,Márcia Almeida Moreira,C077,Controlador de Acesso,2025-02-28,2026-01-01,10.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03645,Bruna Cavalcanti Martins,C077,Controlador de Acesso,2023-11-16,2026-01-17,26.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03653,Aline Fonseca Cardoso,C077,Controlador de Acesso,2022-12-12,2026-06-24,42.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03655,Fernanda Nunes Teixeira,C077,Controlador de Acesso,2025-09-22,2025-12-12,2.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03656,Vanessa Teixeira Santos,C077,Controlador de Acesso,2024-09-10,2026-07-03,21.7,Pedido de demissão,Motivo pessoal,Trabalhado
+E03661,Daniela Ribeiro Araújo,C077,Recepcionista,2024-03-25,2026-05-23,25.9,Sem justa causa,Reestruturação do posto,Indenizado
+E03663,Fábio Silva Pereira,C077,Recepcionista,2023-11-11,2026-08-22,33.3,Justa causa,Abandono de emprego,Não se aplica
+E03666,Simone Dias Souza,C077,Recepcionista,2023-05-22,2026-06-02,36.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03681,Jéssica Castro Araújo,C077,Técnico de Manutenção,2025-09-14,2026-04-06,6.7,Pedido de demissão,Distância do posto,Indenizado
+E03682,Fernanda Teixeira Cavalcanti,C077,Técnico de Manutenção,2023-06-01,2026-05-23,35.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03684,Ana Moreira Freitas,C077,Jardineiro,2023-10-14,2026-05-05,30.7,Pedido de demissão,Distância do posto,Trabalhado
+E03697,Márcia Silva Carvalho,C077,Supervisor,2023-01-18,2026-04-30,39.4,Justa causa,Faltas reiteradas,Não se aplica
+E03700,Gilberto Teixeira Pinto,C078,Auxiliar de Limpeza,2025-01-03,2026-05-28,16.8,Pedido de demissão,Distância do posto,Indenizado
+E03701,Wagner Mendes Ribeiro,C078,Auxiliar de Limpeza,2024-12-31,2026-08-04,19.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03702,Luiz Mendes Nascimento,C078,Auxiliar de Limpeza,2024-07-12,2026-07-29,24.5,Pedido de demissão,Distância do posto,Trabalhado
+E03705,Edson Monteiro Barbosa,C078,Auxiliar de Limpeza,2024-10-08,2026-09-01,22.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03707,Eduardo Almeida Ramos,C078,Auxiliar de Limpeza,2023-06-22,2026-11-05,40.5,Pedido de demissão,Distância do posto,Indenizado
+E03712,Wagner Pinto Ramos,C078,Auxiliar de Limpeza,2024-08-06,2026-03-10,19.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03713,Jéssica Martins Rocha,C078,Auxiliar de Limpeza,2025-03-16,2026-09-09,17.8,Pedido de demissão,Mudança de cidade,Indenizado
+E03715,Priscila Nascimento Carvalho,C078,Auxiliar de Limpeza,2022-06-29,2026-03-19,44.6,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03716,Ana Pereira Barbosa,C078,Auxiliar de Limpeza,2024-07-29,2026-01-05,17.2,Pedido de demissão,Motivo pessoal,Indenizado
+E03719,Natália Gomes Melo,C078,Auxiliar de Limpeza,2025-05-13,2026-03-28,10.5,Pedido de demissão,Mudança de cidade,Indenizado
+E03723,Luiz Barbosa Rodrigues,C078,Auxiliar de Limpeza,2025-06-11,2026-05-27,11.5,Pedido de demissão,Distância do posto,Indenizado
+E03733,Edson Oliveira Freitas,C078,Controlador de Acesso,2024-08-25,2026-04-27,20.0,Pedido de demissão,Mudança de cidade,Indenizado
+E03741,Roberto Campos Almeida,C078,Controlador de Acesso,2023-11-05,2026-10-16,35.3,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03742,Camila Cardoso Gomes,C078,Controlador de Acesso,2024-03-07,2025-12-30,21.8,Justa causa,Faltas reiteradas,Não se aplica
+E03744,João Melo Mendes,C078,Controlador de Acesso,2022-10-15,2025-12-03,37.6,Justa causa,Abandono de emprego,Não se aplica
+E03748,Juliana Araújo Rodrigues,C078,Recepcionista,2022-08-12,2026-06-13,46.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03750,Carlos Almeida Martins,C078,Técnico de Manutenção,2024-10-17,2026-04-03,17.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E03751,Ana Mendes Carvalho,C078,Técnico de Manutenção,2024-01-06,2025-12-26,23.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03753,Diego Lima Rodrigues,C078,Técnico de Manutenção,2025-10-27,2026-04-05,5.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03756,Luciana Rocha Araújo,C078,Técnico de Manutenção,2024-05-17,2026-08-08,26.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03760,Isabela Batista Carvalho,C078,Encarregado,2024-01-02,2026-03-04,26.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E03762,Maria Ribeiro Correia,C078,Encarregado,2022-08-25,2026-10-08,49.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03779,Carlos Rocha Moreira,C079,Auxiliar de Limpeza,2024-01-28,2026-10-11,32.4,Pedido de demissão,Motivo pessoal,Indenizado
+E03795,Daniela Ribeiro Santos,C079,Controlador de Acesso,2024-04-13,2025-12-19,20.2,Pedido de demissão,Distância do posto,Indenizado
+E03797,Wagner Mendes Batista,C079,Recepcionista,2022-06-11,2026-09-01,50.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E03800,Cristiane Castro Silva,C079,Recepcionista,2024-10-29,2026-05-25,18.8,Justa causa,Abandono de emprego,Não se aplica
+E03809,Daniela Rocha Souza,C079,Encarregado,2023-10-20,2026-05-22,31.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03810,Gilberto Fonseca Souza,C080,Auxiliar de Limpeza,2025-03-10,2025-12-10,9.0,Pedido de demissão,Distância do posto,Indenizado
+E03814,João Costa Cardoso,C080,Auxiliar de Limpeza,2024-10-06,2026-07-07,21.0,Sem justa causa,Reestruturação do posto,Indenizado
+E03815,Paulo Cavalcanti Carvalho,C080,Auxiliar de Limpeza,2023-12-22,2025-12-29,24.2,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03819,Carlos Almeida Almeida,C080,Recepcionista,2024-12-09,2026-03-23,15.4,Pedido de demissão,Motivo pessoal,Indenizado
+E03828,Vera Rodrigues Martins,C081,Auxiliar de Limpeza,2022-11-10,2025-12-06,36.9,Pedido de demissão,Distância do posto,Trabalhado
+E03830,Maria Cavalcanti Nascimento,C081,Auxiliar de Limpeza,2022-07-01,2026-03-05,44.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03831,Sandra Campos Fonseca,C081,Auxiliar de Limpeza,2025-07-30,2026-06-07,10.2,Sem justa causa,Reestruturação do posto,Indenizado
+E03835,Larissa Cavalcanti Rodrigues,C081,Auxiliar de Limpeza,2025-06-01,2026-10-26,16.8,Justa causa,Descumprimento de norma interna,Não se aplica
+E03842,Sérgio Moreira Teixeira,C081,Auxiliar de Limpeza,2022-08-21,2026-01-18,40.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03847,Bruna Lima Ribeiro,C081,Auxiliar de Limpeza,2023-01-14,2026-11-01,45.6,Justa causa,Abandono de emprego,Não se aplica
+E03849,Ana Correia Batista,C081,Auxiliar de Limpeza,2025-02-14,2026-04-07,13.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03851,Lucas Fonseca Nascimento,C081,Auxiliar de Limpeza,2025-03-09,2026-08-12,17.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03856,Camila Rodrigues Moreira,C081,Auxiliar de Limpeza,2023-04-18,2025-12-08,31.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03861,Isabela Mendes Moura,C081,Auxiliar de Limpeza,2023-10-26,2026-11-01,36.2,Justa causa,Abandono de emprego,Não se aplica
+E03867,Aline Pinto Cavalcanti,C081,Auxiliar de Limpeza,2024-12-03,2026-08-30,20.9,Pedido de demissão,Motivo pessoal,Indenizado
+E03871,Kléber Santos Carvalho,C081,Auxiliar de Limpeza,2025-02-11,2026-01-29,11.6,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03884,Vera Nascimento Vieira,C081,Recepcionista,2023-11-30,2026-04-13,28.4,Pedido de demissão,Distância do posto,Indenizado
+E03885,Márcio Rodrigues Rodrigues,C081,Recepcionista,2024-04-10,2026-01-25,21.5,Justa causa,Descumprimento de norma interna,Não se aplica
+E03889,Otávio Barbosa Nascimento,C081,Técnico de Manutenção,2023-12-12,2026-04-06,27.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03890,Wagner Ramos Dias,C081,Técnico de Manutenção,2025-01-06,2026-04-19,15.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03895,Edson Silva Correia,C081,Jardineiro,2023-03-04,2025-12-03,33.0,Pedido de demissão,Distância do posto,Trabalhado
+E03897,Carlos Lima Carvalho,C081,Copeira,2022-11-23,2026-01-13,37.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03900,Gilberto Monteiro Gomes,C081,Copeira,2022-08-07,2026-11-06,51.0,Sem justa causa,Reestruturação do posto,Indenizado
+E03918,Márcio Dias Melo,C082,Auxiliar de Limpeza,2024-08-20,2026-09-11,24.7,Justa causa,Descumprimento de norma interna,Não se aplica
+E03919,Vera Monteiro Cardoso,C082,Auxiliar de Limpeza,2024-06-28,2026-11-07,28.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03922,Gilberto Costa Dias,C082,Auxiliar de Limpeza,2025-06-25,2026-02-21,7.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03934,Paulo Castro Rodrigues,C082,Controlador de Acesso,2025-10-20,2026-03-16,4.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03935,Antônio Martins Freitas,C082,Controlador de Acesso,2024-09-04,2026-02-17,17.4,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03937,Aline Fonseca Correia,C082,Controlador de Acesso,2023-06-21,2026-03-31,33.3,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03938,Eduardo Melo Dias,C082,Controlador de Acesso,2025-07-28,2025-12-31,5.1,Pedido de demissão,Motivo pessoal,Indenizado
+E03939,Marcos Cardoso Rodrigues,C082,Recepcionista,2024-12-04,2026-06-08,18.1,Sem justa causa,Reestruturação do posto,Indenizado
+E03941,Priscila Oliveira Ribeiro,C082,Recepcionista,2022-06-30,2026-03-06,44.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E03943,Antônio Campos Araújo,C082,Recepcionista,2023-10-19,2025-12-04,25.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03945,Camila Moreira Campos,C082,Recepcionista,2025-07-18,2026-06-01,10.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03946,Fernanda Santos Nunes,C082,Recepcionista,2023-09-01,2026-08-30,35.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03947,Marcos Pereira Vieira,C082,Recepcionista,2022-10-19,2026-02-12,39.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03951,Sérgio Martins Melo,C082,Técnico de Manutenção,2025-11-12,2026-08-17,9.1,Sem justa causa,Reestruturação do posto,Indenizado
+E03955,Marcos Fonseca Costa,C082,Copeira,2024-08-17,2026-06-03,21.5,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E03959,Adriana Correia Nascimento,C082,Encarregado,2023-02-03,2026-04-26,38.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E03961,Paulo Ribeiro Mendes,C083,Auxiliar de Limpeza,2024-10-05,2026-01-13,15.3,Sem justa causa,Reestruturação do posto,Indenizado
+E03963,Carlos Batista Costa,C083,Auxiliar de Limpeza,2024-09-21,2026-07-10,21.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E03966,Sandra Ribeiro Cavalcanti,C083,Auxiliar de Limpeza,2022-07-09,2026-06-08,47.0,Pedido de demissão,Distância do posto,Trabalhado
+E03969,Ana Souza Teixeira,C083,Auxiliar de Limpeza,2022-07-02,2026-11-06,52.2,Sem justa causa,Reestruturação do posto,Indenizado
+E03974,Roberto Correia Dias,C083,Controlador de Acesso,2023-03-10,2026-02-22,35.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E03978,Rafael Vieira Moreira,C083,Recepcionista,2024-02-01,2026-03-27,25.8,Sem justa causa,Reestruturação do posto,Trabalhado
+E03982,Ana Gomes Monteiro,C083,Copeira,2025-11-02,2026-08-30,9.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E03990,Luiz Correia Martins,C084,Auxiliar de Limpeza,2023-04-23,2026-04-21,35.9,Pedido de demissão,Distância do posto,Trabalhado
+E03996,Márcio Pereira Correia,C084,Auxiliar de Limpeza,2023-07-06,2026-07-06,36.0,Sem justa causa,Reestruturação do posto,Indenizado
+E03997,Maria Pinto Vieira,C084,Auxiliar de Limpeza,2023-12-05,2026-08-06,32.0,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04005,Lucas Souza Carvalho,C084,Controlador de Acesso,2024-01-08,2026-02-27,25.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04007,Edson Campos Silva,C084,Controlador de Acesso,2023-07-19,2026-02-19,31.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E04010,Eduardo Lima Nunes,C084,Recepcionista,2024-07-17,2026-02-12,18.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04014,Vera Fonseca Lima,C084,Jardineiro,2025-07-21,2026-08-23,13.1,Sem justa causa,Reestruturação do posto,Indenizado
+E04019,Carlos Fonseca Melo,C085,Auxiliar de Limpeza,2025-01-13,2025-12-10,10.9,Justa causa,Descumprimento de norma interna,Não se aplica
+E04020,Cristiane Correia Gomes,C085,Auxiliar de Limpeza,2025-01-03,2026-11-19,22.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04031,Patrícia Monteiro Silva,C085,Auxiliar de Limpeza,2023-04-08,2026-02-02,33.9,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04032,Cristiane Gomes Vieira,C085,Auxiliar de Limpeza,2025-09-13,2026-03-13,5.9,Pedido de demissão,Mudança de cidade,Indenizado
+E04033,Eduardo Souza Lima,C085,Auxiliar de Limpeza,2022-11-19,2026-01-31,38.4,Justa causa,Faltas reiteradas,Não se aplica
+E04038,Ana Batista Gomes,C085,Auxiliar de Limpeza,2023-07-29,2026-01-22,29.8,Justa causa,Faltas reiteradas,Não se aplica
+E04039,Vera Dias Nunes,C085,Auxiliar de Limpeza,2022-08-02,2026-08-02,48.0,Sem justa causa,Reestruturação do posto,Indenizado
+E04046,Renata Ramos Silva,C085,Auxiliar de Limpeza,2025-02-25,2026-10-17,19.7,Pedido de demissão,Motivo pessoal,Indenizado
+E04049,Juliana Correia Melo,C085,Auxiliar de Limpeza,2023-09-18,2026-07-30,34.4,Justa causa,Abandono de emprego,Não se aplica
+E04050,Márcio Gomes Martins,C085,Auxiliar de Limpeza,2024-01-19,2026-03-11,25.7,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04051,Lucas Dias Almeida,C085,Auxiliar de Limpeza,2024-08-01,2026-07-31,23.9,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04055,Marcos Nunes Nascimento,C085,Recepcionista,2024-04-15,2026-03-16,23.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04062,Wagner Moura Pinto,C085,Técnico de Manutenção,2022-08-21,2026-05-22,45.0,Pedido de demissão,Distância do posto,Trabalhado
+E04064,Ana Santos Batista,C085,Jardineiro,2024-07-03,2026-04-15,21.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E04065,Lucas Santos Martins,C085,Copeira,2025-05-23,2025-12-19,6.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E04068,José Costa Costa,C085,Encarregado,2024-01-27,2026-06-03,28.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E04070,João Moreira Ramos,C085,Encarregado,2025-06-13,2026-06-09,11.9,Sem justa causa,Reestruturação do posto,Indenizado
+E04071,Juliana Oliveira Pinto,C085,Supervisor,2023-10-27,2026-08-09,33.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04074,Kléber Martins Moura,C086,Auxiliar de Limpeza,2022-12-21,2026-04-08,39.6,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04077,Edson Gomes Souza,C086,Auxiliar de Limpeza,2025-02-25,2026-06-16,15.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E04086,Carlos Souza Lima,C086,Auxiliar de Limpeza,2025-02-11,2026-06-05,15.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04093,Maria Freitas Gomes,C086,Auxiliar de Limpeza,2023-09-24,2026-02-16,28.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04096,Renata Araújo Costa,C086,Auxiliar de Limpeza,2024-06-04,2026-11-19,29.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04103,Tatiane Monteiro Almeida,C086,Auxiliar de Limpeza,2023-08-15,2026-07-07,34.7,Pedido de demissão,Distância do posto,Indenizado
+E04105,João Mendes Moreira,C086,Auxiliar de Limpeza,2025-10-31,2026-08-20,9.6,Sem justa causa,Reestruturação do posto,Indenizado
+E04114,Edson Rodrigues Moreira,C086,Auxiliar de Limpeza,2024-05-29,2026-05-18,23.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04116,Carlos Costa Castro,C086,Auxiliar de Limpeza,2023-08-01,2026-09-15,37.5,Pedido de demissão,Distância do posto,Indenizado
+E04118,Hugo Pinto Santos,C086,Controlador de Acesso,2024-02-14,2025-12-25,22.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04124,Marcos Batista Ribeiro,C086,Controlador de Acesso,2024-12-28,2026-11-10,22.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04126,Márcio Batista Costa,C086,Controlador de Acesso,2025-02-20,2026-02-10,11.7,Pedido de demissão,Distância do posto,Indenizado
+E04131,Rosângela Mendes Mendes,C086,Recepcionista,2024-11-08,2026-07-01,19.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04141,Adriana Castro Nascimento,C086,Jardineiro,2024-10-22,2026-11-12,24.7,Pedido de demissão,Motivo pessoal,Indenizado
+E04143,Renata Barbosa Pinto,C086,Jardineiro,2024-06-13,2025-12-26,18.4,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04146,Larissa Costa Costa,C086,Copeira,2024-03-19,2026-02-13,22.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04148,Bruna Carvalho Melo,C086,Encarregado,2024-11-13,2026-09-07,21.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04149,Bruna Carvalho Pereira,C086,Encarregado,2024-11-19,2026-09-25,22.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04151,Adriana Ribeiro Rodrigues,C086,Encarregado,2023-04-11,2026-01-13,33.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04155,Maria Costa Moura,C087,Auxiliar de Limpeza,2023-02-15,2025-12-31,34.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E04163,Fábio Oliveira Nunes,C087,Auxiliar de Limpeza,2022-06-25,2026-05-03,46.3,Pedido de demissão,Motivo pessoal,Indenizado
+E04168,Carlos Freitas Correia,C087,Auxiliar de Limpeza,2025-11-20,2026-02-12,2.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04171,Cristiane Nunes Correia,C087,Auxiliar de Limpeza,2025-09-27,2026-02-27,5.0,Pedido de demissão,Mudança de cidade,Indenizado
+E04174,Paulo Pereira Cavalcanti,C087,Auxiliar de Limpeza,2022-09-13,2026-10-13,49.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04180,Tatiane Costa Barbosa,C087,Auxiliar de Limpeza,2024-05-25,2026-03-28,22.1,Pedido de demissão,Distância do posto,Indenizado
+E04181,Antônio Oliveira Pereira,C087,Auxiliar de Limpeza,2024-12-05,2026-06-07,18.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04185,Diego Ribeiro Araújo,C087,Auxiliar de Limpeza,2025-06-28,2026-01-15,6.6,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04189,Sandra Moreira Souza,C087,Auxiliar de Limpeza,2022-09-17,2026-02-15,41.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04191,Francisca Nascimento Martins,C087,Auxiliar de Limpeza,2025-04-02,2026-07-29,15.9,Pedido de demissão,Distância do posto,Indenizado
+E04194,Roberto Ribeiro Barbosa,C087,Auxiliar de Limpeza,2025-08-08,2026-11-10,15.1,Pedido de demissão,Motivo pessoal,Indenizado
+E04195,Fernanda Almeida Almeida,C087,Auxiliar de Limpeza,2025-05-24,2025-12-26,7.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04196,Marcos Souza Pereira,C087,Auxiliar de Limpeza,2024-11-15,2026-06-02,18.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04200,Rosângela Vieira Rocha,C087,Auxiliar de Limpeza,2024-10-04,2026-05-10,19.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E04201,Jéssica Pereira Ramos,C087,Auxiliar de Limpeza,2024-03-28,2026-01-12,21.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E04204,João Silva Vieira,C087,Controlador de Acesso,2022-12-03,2026-05-26,41.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04205,Fernanda Mendes Costa,C087,Controlador de Acesso,2023-09-05,2026-10-08,37.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04210,Sérgio Dias Araújo,C087,Controlador de Acesso,2023-04-09,2026-03-29,35.6,Pedido de demissão,Mudança de cidade,Trabalhado
+E04211,Ana Freitas Mendes,C087,Controlador de Acesso,2022-09-05,2026-05-13,44.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04212,Maria Mendes Martins,C087,Controlador de Acesso,2022-10-31,2026-03-31,41.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04215,Paulo Batista Barbosa,C087,Recepcionista,2022-12-01,2026-05-07,41.2,Pedido de demissão,Mudança de cidade,Indenizado
+E04234,Paulo Rocha Pereira,C087,Copeira,2022-08-05,2026-07-26,47.7,Justa causa,Abandono de emprego,Não se aplica
+E04235,Tatiane Oliveira Pereira,C087,Copeira,2022-06-13,2026-02-24,44.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04238,Rosângela Monteiro Monteiro,C087,Encarregado,2025-09-19,2026-05-12,7.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04243,Wagner Araújo Araújo,C088,Auxiliar de Limpeza,2023-03-21,2026-06-05,38.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E04245,Sérgio Dias Freitas,C088,Auxiliar de Limpeza,2024-05-26,2026-09-24,28.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04248,Leandro Souza Nunes,C088,Auxiliar de Limpeza,2025-07-11,2026-04-08,8.9,Sem justa causa,Reestruturação do posto,Indenizado
+E04249,Cristiane Melo Cardoso,C088,Auxiliar de Limpeza,2025-06-01,2026-07-12,13.3,Justa causa,Faltas reiteradas,Não se aplica
+E04258,Diego Castro Teixeira,C088,Auxiliar de Limpeza,2023-05-02,2025-12-05,31.1,Pedido de demissão,Mudança de cidade,Indenizado
+E04259,Luciana Monteiro Nascimento,C088,Controlador de Acesso,2022-09-05,2026-10-28,49.7,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04261,Simone Campos Teixeira,C088,Controlador de Acesso,2025-08-17,2026-09-10,12.8,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04266,Francisca Martins Teixeira,C088,Controlador de Acesso,2023-10-27,2026-11-02,36.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04269,Gilberto Silva Barbosa,C088,Técnico de Manutenção,2022-11-26,2026-01-14,37.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04271,Ana Pereira Oliveira,C088,Técnico de Manutenção,2022-09-30,2026-03-01,41.0,Pedido de demissão,Motivo pessoal,Indenizado
+E04285,Priscila Souza Correia,C089,Auxiliar de Limpeza,2023-05-03,2026-11-11,42.3,Sem justa causa,Reestruturação do posto,Trabalhado
+E04287,Luciana Fonseca Santos,C089,Controlador de Acesso,2024-12-14,2026-04-04,15.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04288,José Gomes Araújo,C089,Controlador de Acesso,2024-02-03,2026-03-16,25.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E04289,Gilberto Cavalcanti Oliveira,C089,Controlador de Acesso,2024-07-09,2026-03-16,20.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04299,Maria Cavalcanti Almeida,C090,Auxiliar de Limpeza,2025-03-17,2026-01-29,10.4,Pedido de demissão,Distância do posto,Trabalhado
+E04301,Otávio Lima Almeida,C090,Auxiliar de Limpeza,2025-04-30,2026-08-20,15.7,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04303,Simone Silva Nunes,C090,Auxiliar de Limpeza,2023-07-13,2025-12-21,29.3,Sem justa causa,Reestruturação do posto,Trabalhado
+E04309,José Teixeira Fonseca,C090,Auxiliar de Limpeza,2023-12-27,2026-11-06,34.3,Justa causa,Faltas reiteradas,Não se aplica
+E04310,Vera Mendes Martins,C090,Auxiliar de Limpeza,2023-04-14,2026-05-23,37.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04312,Márcia Monteiro Oliveira,C090,Auxiliar de Limpeza,2023-09-18,2026-05-26,32.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04314,Juliana Souza Martins,C090,Auxiliar de Limpeza,2025-02-12,2026-02-06,11.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04317,Daniela Cardoso Gomes,C090,Auxiliar de Limpeza,2023-01-16,2026-04-21,39.1,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04325,Paulo Carvalho Pinto,C090,Auxiliar de Limpeza,2022-06-23,2026-05-31,47.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04326,Lucas Martins Araújo,C090,Controlador de Acesso,2022-08-13,2026-11-12,51.0,Pedido de demissão,Mudança de cidade,Indenizado
+E04329,Juliana Campos Cardoso,C090,Controlador de Acesso,2023-03-12,2026-03-15,36.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04334,Luiz Costa Rodrigues,C090,Controlador de Acesso,2025-10-11,2026-08-31,10.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04337,Sandra Nunes Vieira,C090,Recepcionista,2025-04-07,2026-01-02,8.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04338,Tatiane Barbosa Costa,C090,Recepcionista,2024-04-08,2026-04-21,24.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04339,Hugo Santos Castro,C090,Recepcionista,2023-10-04,2026-01-08,27.2,Sem justa causa,Reestruturação do posto,Indenizado
+E04340,Diego Melo Castro,C090,Recepcionista,2025-07-30,2026-05-30,10.0,Pedido de demissão,Distância do posto,Trabalhado
+E04342,Juliana Almeida Batista,C090,Recepcionista,2025-03-05,2026-08-13,17.3,Sem justa causa,Reestruturação do posto,Indenizado
+E04348,Leandro Mendes Cardoso,C090,Jardineiro,2023-01-21,2026-04-09,38.6,Pedido de demissão,Mudança de cidade,Indenizado
+E04350,Isabela Martins Gomes,C090,Copeira,2025-04-26,2026-02-25,10.0,Justa causa,Descumprimento de norma interna,Não se aplica
+E04351,Ana Santos Moura,C090,Encarregado,2023-09-24,2025-12-23,27.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04353,Daniela Pereira Melo,C090,Encarregado,2023-09-01,2026-10-18,37.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04355,Rafael Freitas Ribeiro,C091,Auxiliar de Limpeza,2024-09-15,2026-07-04,21.6,Pedido de demissão,Mudança de cidade,Indenizado
+E04363,Rafael Almeida Vieira,C091,Auxiliar de Limpeza,2024-09-11,2026-09-15,24.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04371,Maria Nunes Pereira,C091,Auxiliar de Limpeza,2022-07-20,2026-02-06,42.6,Pedido de demissão,Motivo pessoal,Trabalhado
+E04373,Sérgio Nunes Ribeiro,C091,Auxiliar de Limpeza,2022-06-14,2025-12-20,42.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04376,Camila Pinto Souza,C091,Auxiliar de Limpeza,2024-10-28,2026-05-11,18.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04383,Patrícia Nascimento Fonseca,C091,Auxiliar de Limpeza,2025-07-05,2026-09-13,14.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04395,Ana Nascimento Monteiro,C091,Controlador de Acesso,2023-05-28,2026-03-10,33.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04400,Renata Almeida Silva,C091,Controlador de Acesso,2025-04-06,2026-09-08,17.1,Sem justa causa,Reestruturação do posto,Indenizado
+E04401,Juliana Teixeira Ramos,C091,Recepcionista,2024-08-11,2026-01-06,16.9,Sem justa causa,Reestruturação do posto,Indenizado
+E04402,Márcia Fonseca Ribeiro,C091,Recepcionista,2022-06-06,2026-09-08,51.1,Sem justa causa,Reestruturação do posto,Trabalhado
+E04403,Roberto Melo Araújo,C091,Recepcionista,2025-03-31,2025-12-13,8.4,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04405,Marcos Lima Oliveira,C091,Técnico de Manutenção,2025-01-01,2026-02-14,13.4,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04408,Francisca Fonseca Freitas,C091,Técnico de Manutenção,2022-11-29,2026-03-07,39.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E04413,Natália Ribeiro Mendes,C091,Jardineiro,2025-11-02,2026-01-02,2.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04414,Sandra Souza Cardoso,C091,Copeira,2024-08-24,2026-09-27,25.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04418,Adriana Correia Fonseca,C091,Encarregado,2025-11-04,2026-02-15,3.4,Justa causa,Abandono de emprego,Não se aplica
+E04421,Larissa Ribeiro Martins,C092,Auxiliar de Limpeza,2023-08-06,2026-06-09,34.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04423,Isabela Pereira Gomes,C092,Auxiliar de Limpeza,2023-09-13,2026-07-17,34.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04429,Bruna Pereira Gomes,C092,Auxiliar de Limpeza,2023-06-21,2026-04-25,34.1,Justa causa,Descumprimento de norma interna,Não se aplica
+E04435,Larissa Cavalcanti Melo,C092,Auxiliar de Limpeza,2024-08-15,2026-07-01,22.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04438,João Fonseca Correia,C092,Auxiliar de Limpeza,2023-07-02,2025-12-02,29.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E04442,Rodrigo Moura Campos,C092,Auxiliar de Limpeza,2024-06-02,2026-11-02,29.0,Pedido de demissão,Distância do posto,Trabalhado
+E04444,Kléber Pinto Ribeiro,C092,Auxiliar de Limpeza,2025-11-21,2026-08-25,9.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04445,Sandra Freitas Vieira,C092,Auxiliar de Limpeza,2025-07-13,2026-06-14,11.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04448,Adriana Mendes Souza,C092,Auxiliar de Limpeza,2024-08-01,2026-08-15,24.4,Justa causa,Faltas reiteradas,Não se aplica
+E04457,Antônio Melo Ramos,C092,Auxiliar de Limpeza,2025-06-27,2026-02-03,7.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04467,Leandro Almeida Mendes,C092,Auxiliar de Limpeza,2024-03-16,2026-08-21,29.2,Pedido de demissão,Mudança de cidade,Trabalhado
+E04474,Rodrigo Mendes Moura,C092,Controlador de Acesso,2025-06-08,2026-10-05,15.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04478,Sandra Dias Dias,C092,Controlador de Acesso,2025-09-02,2026-04-12,7.3,Pedido de demissão,Mudança de cidade,Indenizado
+E04479,Antônio Carvalho Moura,C092,Controlador de Acesso,2024-09-05,2026-04-26,19.6,Pedido de demissão,Distância do posto,Trabalhado
+E04480,Lucas Ramos Melo,C092,Controlador de Acesso,2023-07-21,2026-03-07,31.5,Sem justa causa,Reestruturação do posto,Indenizado
+E04484,Ana Rocha Mendes,C092,Controlador de Acesso,2022-06-14,2026-05-17,47.1,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04486,Gisele Araújo Silva,C092,Recepcionista,2023-12-25,2026-11-09,34.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04488,José Lima Gomes,C092,Recepcionista,2022-09-23,2026-01-16,39.8,Sem justa causa,Reestruturação do posto,Indenizado
+E04492,Cristiane Souza Melo,C092,Técnico de Manutenção,2025-06-22,2026-09-24,15.1,Sem justa causa,Reestruturação do posto,Indenizado
+E04501,Wagner Batista Silva,C092,Jardineiro,2023-11-12,2026-08-30,33.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04502,Fábio Nunes Carvalho,C092,Jardineiro,2024-01-26,2026-04-20,26.8,Sem justa causa,Reestruturação do posto,Indenizado
+E04505,João Cavalcanti Rocha,C092,Encarregado,2024-02-10,2025-12-10,22.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04510,Hugo Dias Campos,C092,Encarregado,2025-07-25,2026-04-16,8.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04511,Paulo Pereira Martins,C092,Supervisor,2025-07-08,2026-04-05,8.9,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04513,Vera Costa Almeida,C093,Auxiliar de Limpeza,2025-07-01,2025-12-30,6.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E04514,Wagner Batista Martins,C093,Auxiliar de Limpeza,2023-03-07,2026-03-21,36.5,Pedido de demissão,Mudança de cidade,Trabalhado
+E04515,Kléber Monteiro Melo,C093,Auxiliar de Limpeza,2022-09-21,2026-04-21,43.0,Pedido de demissão,Distância do posto,Indenizado
+E04520,Leandro Ribeiro Ribeiro,C093,Auxiliar de Limpeza,2024-06-06,2026-02-18,20.4,Justa causa,Descumprimento de norma interna,Não se aplica
+E04530,Eduardo Rodrigues Fonseca,C093,Auxiliar de Limpeza,2024-03-11,2026-07-10,28.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04540,Otávio Oliveira Rocha,C093,Controlador de Acesso,2024-12-24,2026-11-07,22.4,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04542,Gilberto Moura Rocha,C093,Controlador de Acesso,2024-04-01,2026-08-04,28.1,Pedido de demissão,Motivo pessoal,Trabalhado
+E04543,Vanessa Nascimento Campos,C093,Controlador de Acesso,2023-07-31,2025-12-14,28.5,Pedido de demissão,Mudança de cidade,Indenizado
+E04547,Adriana Silva Almeida,C093,Controlador de Acesso,2023-06-16,2026-03-13,32.9,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04548,Cristiane Ribeiro Rodrigues,C093,Controlador de Acesso,2023-03-27,2026-11-19,43.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04550,Luciana Martins Dias,C093,Recepcionista,2022-07-31,2026-01-21,41.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04563,Fernanda Ribeiro Rocha,C093,Encarregado,2024-07-06,2026-05-20,22.4,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04567,Patrícia Castro Cavalcanti,C094,Auxiliar de Limpeza,2024-09-30,2025-12-04,14.1,Justa causa,Descumprimento de norma interna,Não se aplica
+E04570,Juliana Nunes Carvalho,C094,Auxiliar de Limpeza,2025-07-05,2026-08-07,13.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04572,José Moura Teixeira,C094,Auxiliar de Limpeza,2023-06-23,2025-12-20,29.9,Sem justa causa,Reestruturação do posto,Indenizado
+E04576,Edson Fonseca Dias,C094,Auxiliar de Limpeza,2024-06-10,2026-07-29,25.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E04581,Juliana Lima Oliveira,C094,Controlador de Acesso,2024-11-10,2026-11-03,23.8,Sem justa causa,Reestruturação do posto,Indenizado
+E04589,Kléber Silva Vieira,C094,Recepcionista,2023-03-04,2026-09-01,42.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04594,Renata Pinto Teixeira,C094,Encarregado,2023-01-26,2026-04-25,38.9,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04605,Rodrigo Mendes Lima,C095,Auxiliar de Limpeza,2024-02-07,2026-02-18,24.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E04608,Cristiane Batista Teixeira,C095,Auxiliar de Limpeza,2023-02-01,2026-10-14,44.4,Sem justa causa,Reestruturação do posto,Indenizado
+E04610,Adriana Rocha Silva,C095,Auxiliar de Limpeza,2025-03-03,2026-09-30,18.9,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04616,Márcia Silva Barbosa,C095,Controlador de Acesso,2024-03-24,2026-02-18,22.9,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04623,Diego Moreira Batista,C095,Jardineiro,2024-06-01,2026-09-19,27.6,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04624,Natália Rocha Rodrigues,C095,Copeira,2024-08-30,2026-03-15,18.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04625,Eduardo Martins Correia,C095,Encarregado,2022-08-08,2026-06-23,46.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04627,Sandra Pereira Mendes,C096,Auxiliar de Limpeza,2025-08-21,2026-02-22,6.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04631,Hugo Nascimento Moura,C096,Auxiliar de Limpeza,2024-08-30,2026-08-10,23.3,Pedido de demissão,Motivo pessoal,Trabalhado
+E04633,Tatiane Cardoso Araújo,C096,Auxiliar de Limpeza,2022-11-13,2026-01-25,38.4,Pedido de demissão,Motivo pessoal,Trabalhado
+E04634,Otávio Ramos Fonseca,C096,Auxiliar de Limpeza,2023-06-29,2026-08-09,37.4,Pedido de demissão,Mudança de cidade,Indenizado
+E04637,Sérgio Costa Santos,C096,Auxiliar de Limpeza,2023-01-04,2025-12-04,35.0,Pedido de demissão,Mudança de cidade,Indenizado
+E04646,Márcio Rocha Santos,C096,Auxiliar de Limpeza,2025-08-09,2026-07-04,10.8,Justa causa,Faltas reiteradas,Não se aplica
+E04649,Tatiane Santos Vieira,C096,Auxiliar de Limpeza,2024-04-22,2026-10-29,30.2,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04650,Gilberto Souza Almeida,C096,Controlador de Acesso,2025-05-12,2026-07-16,14.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04655,Diego Costa Nunes,C096,Controlador de Acesso,2024-03-31,2026-02-18,22.6,Pedido de demissão,Distância do posto,Indenizado
+E04658,Larissa Vieira Monteiro,C096,Recepcionista,2022-06-21,2026-10-26,52.2,Justa causa,Abandono de emprego,Não se aplica
+E04666,Rosângela Nunes Costa,C096,Recepcionista,2023-02-06,2025-12-22,34.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04672,Tatiane Barbosa Carvalho,C096,Copeira,2023-04-18,2026-01-15,33.0,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04676,Natália Moura Costa,C096,Encarregado,2024-09-16,2026-10-09,24.7,Pedido de demissão,Motivo pessoal,Trabalhado
+E04680,Gilberto Souza Ribeiro,C097,Auxiliar de Limpeza,2024-06-11,2026-03-29,21.6,Pedido de demissão,Mudança de cidade,Indenizado
+E04682,Diego Cavalcanti Rodrigues,C097,Auxiliar de Limpeza,2024-04-28,2026-11-02,30.2,Sem justa causa,Reestruturação do posto,Indenizado
+E04684,Hugo Costa Vieira,C097,Auxiliar de Limpeza,2025-08-11,2026-06-01,9.7,Pedido de demissão,Distância do posto,Indenizado
+E04688,Wagner Melo Araújo,C097,Auxiliar de Limpeza,2022-06-25,2026-09-10,50.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04691,Tatiane Cardoso Lima,C097,Auxiliar de Limpeza,2022-10-18,2026-05-01,42.4,Pedido de demissão,Mudança de cidade,Indenizado
+E04692,Márcio Oliveira Dias,C097,Auxiliar de Limpeza,2024-10-31,2026-08-27,21.8,Sem justa causa,Reestruturação do posto,Indenizado
+E04699,Simone Castro Carvalho,C097,Controlador de Acesso,2023-04-05,2026-09-14,41.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E04703,Antônio Santos Pereira,C097,Controlador de Acesso,2025-08-22,2026-07-17,10.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04708,Vanessa Costa Batista,C097,Recepcionista,2025-03-25,2026-08-03,16.3,Pedido de demissão,Mudança de cidade,Trabalhado
+E04710,Wagner Dias Pinto,C097,Recepcionista,2023-01-08,2026-11-09,46.0,Pedido de demissão,Motivo pessoal,Indenizado
+E04711,Aline Pinto Barbosa,C097,Recepcionista,2023-07-18,2026-08-15,36.9,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04714,Larissa Batista Martins,C097,Jardineiro,2025-04-04,2026-04-16,12.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E04719,Rafael Batista Pereira,C098,Auxiliar de Limpeza,2023-11-30,2026-10-15,34.5,Justa causa,Descumprimento de norma interna,Não se aplica
+E04721,Márcio Moreira Correia,C098,Auxiliar de Limpeza,2022-11-24,2026-03-27,40.0,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04725,Rodrigo Melo Oliveira,C098,Auxiliar de Limpeza,2023-03-17,2026-05-10,37.8,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04726,Rafael Nunes Rodrigues,C098,Auxiliar de Limpeza,2022-08-29,2026-04-06,43.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04736,Ana Moura Nunes,C098,Auxiliar de Limpeza,2025-10-01,2026-11-13,13.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04742,Vera Carvalho Cavalcanti,C098,Controlador de Acesso,2022-12-27,2026-08-28,44.0,Pedido de demissão,Motivo pessoal,Trabalhado
+E04746,Gilberto Araújo Vieira,C098,Controlador de Acesso,2024-04-26,2026-07-01,26.1,Justa causa,Faltas reiteradas,Não se aplica
+E04749,Juliana Araújo Nunes,C098,Controlador de Acesso,2024-08-17,2026-04-24,20.2,Justa causa,Abandono de emprego,Não se aplica
+E04764,Juliana Moreira Lima,C098,Encarregado,2025-09-18,2026-04-12,6.8,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04767,Gisele Dias Cardoso,C099,Auxiliar de Limpeza,2024-02-24,2026-04-05,25.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04768,Rosângela Castro Ramos,C099,Auxiliar de Limpeza,2025-03-31,2025-12-08,8.3,Pedido de demissão,Motivo pessoal,Trabalhado
+E04770,Tatiane Campos Vieira,C099,Auxiliar de Limpeza,2025-04-17,2026-01-09,8.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04772,Natália Cardoso Santos,C099,Auxiliar de Limpeza,2025-06-16,2026-08-01,13.5,Pedido de demissão,Distância do posto,Indenizado
+E04779,Ana Moreira Moreira,C099,Auxiliar de Limpeza,2023-01-17,2026-10-19,45.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04783,Simone Costa Ribeiro,C099,Auxiliar de Limpeza,2024-02-22,2026-03-16,24.7,Pedido de demissão,Distância do posto,Trabalhado
+E04785,Priscila Moura Silva,C099,Auxiliar de Limpeza,2024-03-06,2025-12-22,21.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E04786,Bruna Moreira Silva,C099,Auxiliar de Limpeza,2022-06-23,2026-05-04,46.4,Pedido de demissão,Distância do posto,Trabalhado
+E04790,João Freitas Araújo,C099,Auxiliar de Limpeza,2024-12-01,2026-09-23,21.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E04791,Carlos Nunes Melo,C099,Auxiliar de Limpeza,2025-02-11,2026-02-15,12.1,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04807,Vera Batista Gomes,C099,Recepcionista,2023-01-22,2026-05-24,40.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04808,Gilberto Dias Santos,C099,Recepcionista,2023-02-28,2026-08-09,41.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E04813,Edson Correia Monteiro,C099,Recepcionista,2023-11-20,2026-07-06,31.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04816,Marcos Melo Castro,C099,Recepcionista,2025-01-01,2026-04-17,15.5,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E04818,Leandro Almeida Pinto,C099,Técnico de Manutenção,2023-04-26,2026-08-26,40.0,Pedido de demissão,Mudança de cidade,Trabalhado
+E04825,Juliana Araújo Nascimento,C099,Copeira,2023-01-19,2026-11-15,45.9,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04826,Bruna Campos Oliveira,C099,Copeira,2025-09-06,2026-03-22,6.5,Pedido de demissão,Mudança de cidade,Indenizado
+E04839,Juliana Mendes Freitas,C100,Auxiliar de Limpeza,2023-05-25,2026-04-23,35.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04840,Rodrigo Cardoso Pinto,C100,Auxiliar de Limpeza,2024-10-25,2026-03-16,16.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04841,Sandra Rocha Santos,C100,Auxiliar de Limpeza,2024-07-16,2026-06-03,22.6,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04852,Rafael Rocha Lima,C100,Auxiliar de Limpeza,2023-12-27,2026-02-22,25.9,Sem justa causa,Reestruturação do posto,Trabalhado
+E04855,Francisca Batista Dias,C100,Auxiliar de Limpeza,2024-08-10,2026-01-19,17.3,Justa causa,Abandono de emprego,Não se aplica
+E04856,Carlos Melo Teixeira,C100,Auxiliar de Limpeza,2024-10-04,2026-03-08,17.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04859,Vanessa Nascimento Rodrigues,C100,Controlador de Acesso,2024-04-24,2026-01-22,21.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04865,Cristiane Melo Rodrigues,C100,Controlador de Acesso,2023-03-23,2026-05-07,37.5,Sem justa causa,Reestruturação do posto,Trabalhado
+E04868,Vanessa Campos Gomes,C100,Controlador de Acesso,2025-01-30,2026-07-10,17.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04869,Rosângela Almeida Oliveira,C100,Controlador de Acesso,2025-07-11,2026-09-26,14.5,Sem justa causa,Reestruturação do posto,Indenizado
+E04872,Maria Almeida Monteiro,C100,Recepcionista,2023-06-06,2026-03-24,33.6,Sem justa causa,Redução de escopo do contrato,Indenizado
+E04873,Antônio Barbosa Rodrigues,C100,Técnico de Manutenção,2025-06-09,2026-05-25,11.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04875,Rodrigo Moura Barbosa,C100,Técnico de Manutenção,2023-06-15,2026-01-06,30.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E04878,Adriana Melo Ramos,C100,Técnico de Manutenção,2023-10-25,2026-05-25,31.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E04887,Luciana Mendes Lima,C100,Encarregado,2024-03-31,2026-05-22,25.7,Sem justa causa,Reestruturação do posto,Indenizado
+E04888,Hugo Gomes Moura,C100,Encarregado,2024-11-27,2025-12-30,13.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04889,Otávio Costa Gomes,C100,Supervisor,2023-06-11,2026-03-12,33.0,Justa causa,Faltas reiteradas,Não se aplica
+E04899,Maria Gomes Fonseca,C030,Auxiliar de Limpeza,2025-12-21,2026-01-31,1.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04906,Márcio Dias Correia,C001,Encarregado,2025-12-25,2026-11-15,10.7,Sem justa causa,Reestruturação do posto,Trabalhado
+E04911,João Ribeiro Campos,C036,Auxiliar de Limpeza,2025-12-24,2026-05-16,4.7,Pedido de demissão,Mudança de cidade,Indenizado
+E04913,Rosângela Rodrigues Araújo,C075,Jardineiro,2025-12-27,2026-01-10,0.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04917,Maria Dias Moreira,C076,Jardineiro,2026-01-03,2026-05-07,4.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04922,Renata Cavalcanti Ribeiro,C031,Auxiliar de Limpeza,2025-12-22,2026-07-30,7.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E04927,Márcia Rocha Martins,C026,Auxiliar de Limpeza,2026-01-05,2026-08-02,6.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04930,Roberto Ribeiro Melo,C077,Auxiliar de Limpeza,2026-01-03,2026-01-14,0.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04932,Leandro Castro Teixeira,C009,Encarregado,2025-12-24,2026-08-31,8.2,Pedido de demissão,Motivo pessoal,Indenizado
+E04937,Larissa Cavalcanti Moura,C075,Recepcionista,2026-01-01,2026-10-17,9.5,Pedido de demissão,Distância do posto,Indenizado
+E04939,Sérgio Lima Oliveira,C069,Auxiliar de Limpeza,2025-12-15,2026-07-06,6.7,Sem justa causa,Reestruturação do posto,Indenizado
+E04944,Patrícia Moreira Carvalho,C063,Recepcionista,2025-12-11,2026-06-05,5.8,Sem justa causa,Reestruturação do posto,Indenizado
+E04949,Eduardo Araújo Campos,C075,Controlador de Acesso,2026-01-02,2026-01-10,0.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04954,Natália Cardoso Campos,C040,Auxiliar de Limpeza,2025-12-24,2026-09-30,9.2,Pedido de demissão,Motivo pessoal,Trabalhado
+E04957,Sandra Dias Carvalho,C035,Técnico de Manutenção,2025-12-05,2026-03-15,3.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E04960,Sérgio Nunes Freitas,C005,Auxiliar de Limpeza,2026-01-10,2026-03-21,2.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04961,Marcos Costa Pereira,C047,Auxiliar de Limpeza,2026-01-08,2026-04-08,3.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04968,Sérgio Castro Oliveira,C085,Auxiliar de Limpeza,2025-12-14,2026-02-14,2.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04971,Márcio Almeida Carvalho,C063,Auxiliar de Limpeza,2025-12-31,2026-06-06,5.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E04972,Juliana Almeida Fonseca,C054,Controlador de Acesso,2025-12-25,2026-08-07,7.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04985,Luciana Correia Dias,C087,Auxiliar de Limpeza,2025-12-29,2026-01-07,0.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E04989,Camila Cardoso Cavalcanti,C004,Auxiliar de Limpeza,2025-12-26,2026-06-28,6.0,Justa causa,Abandono de emprego,Não se aplica
+E04992,Otávio Almeida Campos,C034,Auxiliar de Limpeza,2025-12-24,2026-08-10,7.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E04993,Camila Martins Almeida,C029,Encarregado,2025-12-17,2026-04-04,3.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05005,Sandra Souza Gomes,C053,Recepcionista,2025-12-18,2026-01-16,1.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05006,Adriana Barbosa Cardoso,C002,Auxiliar de Limpeza,2026-01-11,2026-11-13,10.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05007,Kléber Gomes Gomes,C070,Auxiliar de Limpeza,2026-01-03,2026-05-25,4.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05009,Camila Almeida Souza,C078,Controlador de Acesso,2025-12-09,2026-09-18,9.3,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05012,Roberto Teixeira Monteiro,C029,Auxiliar de Limpeza,2026-02-05,2026-07-18,5.4,Justa causa,Descumprimento de norma interna,Não se aplica
+E05013,Gilberto Rocha Santos,C062,Auxiliar de Limpeza,2026-01-31,2026-06-07,4.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05014,Wagner Mendes Lima,C052,Controlador de Acesso,2026-01-27,2026-11-07,9.3,Pedido de demissão,Distância do posto,Trabalhado
+E05017,Sandra Almeida Castro,C096,Copeira,2026-01-23,2026-05-28,4.1,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05020,Juliana Batista Melo,C096,Auxiliar de Limpeza,2026-02-06,2026-08-17,6.3,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05024,Fernanda Monteiro Oliveira,C068,Encarregado,2026-01-09,2026-11-16,10.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05026,José Martins Costa,C044,Auxiliar de Limpeza,2026-01-13,2026-05-31,4.5,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E05027,Fábio Araújo Pereira,C050,Recepcionista,2026-01-24,2026-05-13,3.6,Pedido de demissão,Distância do posto,Trabalhado
+E05029,Fábio Lima Cardoso,C022,Encarregado,2026-01-15,2026-09-27,8.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E05035,Aline Gomes Castro,C017,Copeira,2026-01-30,2026-05-23,3.7,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05037,Leandro Monteiro Vieira,C036,Recepcionista,2026-02-09,2026-11-15,9.2,Pedido de demissão,Distância do posto,Trabalhado
+E05051,Sandra Ramos Freitas,C002,Auxiliar de Limpeza,2026-01-26,2026-11-13,9.6,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E05055,Aline Costa Santos,C100,Auxiliar de Limpeza,2026-01-25,2026-09-09,7.5,Pedido de demissão,Motivo pessoal,Trabalhado
+E05058,Eduardo Araújo Ramos,C015,Auxiliar de Limpeza,2026-01-22,2026-09-02,7.3,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05073,Camila Pereira Vieira,C047,Controlador de Acesso,2026-01-19,2026-07-07,5.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05077,Gilberto Castro Nascimento,C015,Auxiliar de Limpeza,2026-02-02,2026-02-24,0.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05083,Juliana Oliveira Santos,C058,Auxiliar de Limpeza,2026-01-17,2026-09-27,8.3,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05092,Luciana Nascimento Cardoso,C053,Jardineiro,2026-01-16,2026-09-05,7.6,Justa causa,Descumprimento de norma interna,Não se aplica
+E05099,Priscila Ramos Cavalcanti,C022,Técnico de Manutenção,2026-02-02,2026-08-02,5.9,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05101,Roberto Almeida Moreira,C019,Auxiliar de Limpeza,2026-01-04,2026-05-05,4.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05106,Simone Araújo Moura,C005,Auxiliar de Limpeza,2026-01-12,2026-08-01,6.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05110,Fábio Moura Castro,C071,Controlador de Acesso,2026-01-31,2026-06-12,4.3,Pedido de demissão,Distância do posto,Trabalhado
+E05113,João Ramos Fonseca,C070,Encarregado,2026-01-30,2026-06-16,4.5,Pedido de demissão,Motivo pessoal,Indenizado
+E05115,Tatiane Silva Moura,C068,Auxiliar de Limpeza,2026-01-07,2026-06-09,5.0,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05116,Lucas Martins Vieira,C030,Auxiliar de Limpeza,2026-02-13,2026-08-26,6.4,Pedido de demissão,Motivo pessoal,Indenizado
+E05130,Cristiane Cardoso Correia,C075,Controlador de Acesso,2026-02-07,2026-05-30,3.7,Sem justa causa,Reestruturação do posto,Indenizado
+E05133,Jéssica Melo Ribeiro,C090,Recepcionista,2026-01-12,2026-03-07,1.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05136,Adriana Cavalcanti Vieira,C002,Auxiliar de Limpeza,2026-03-02,2026-07-21,4.6,Pedido de demissão,Distância do posto,Indenizado
+E05138,Renata Gomes Lima,C002,Controlador de Acesso,2026-02-11,2026-09-19,7.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05139,Eduardo Moreira Nunes,C050,Encarregado,2026-03-01,2026-11-01,8.0,Pedido de demissão,Distância do posto,Indenizado
+E05141,Rodrigo Ramos Nascimento,C045,Auxiliar de Limpeza,2026-02-17,2026-06-20,4.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05152,Edson Pereira Ramos,C087,Auxiliar de Limpeza,2026-03-09,2026-10-17,7.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05161,João Martins Cavalcanti,C003,Técnico de Manutenção,2026-02-22,2026-09-01,6.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05169,Márcio Fonseca Pereira,C049,Auxiliar de Limpeza,2026-02-12,2026-08-29,6.5,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E05173,Bruna Vieira Rodrigues,C083,Controlador de Acesso,2026-03-07,2026-08-15,5.3,Pedido de demissão,Distância do posto,Trabalhado
+E05176,Natália Rodrigues Costa,C069,Auxiliar de Limpeza,2026-02-11,2026-07-22,5.3,Justa causa,Faltas reiteradas,Não se aplica
+E05177,Bruna Ribeiro Ribeiro,C082,Controlador de Acesso,2026-02-24,2026-09-29,7.1,Sem justa causa,Reestruturação do posto,Indenizado
+E05182,Leandro Campos Moura,C012,Controlador de Acesso,2026-02-15,2026-10-15,8.0,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E05185,Priscila Nunes Araújo,C019,Recepcionista,2026-02-28,2026-09-04,6.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05192,Luciana Ribeiro Castro,C010,Auxiliar de Limpeza,2026-02-18,2026-08-18,5.9,Pedido de demissão,Distância do posto,Indenizado
+E05197,Rosângela Teixeira Martins,C005,Recepcionista,2026-03-05,2026-10-11,7.2,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05201,Natália Oliveira Ribeiro,C018,Auxiliar de Limpeza,2026-02-23,2026-06-23,3.9,Pedido de demissão,Mudança de cidade,Trabalhado
+E05203,Leandro Souza Freitas,C058,Controlador de Acesso,2026-02-09,2026-05-29,3.6,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05206,Leandro Santos Souza,C005,Controlador de Acesso,2026-02-18,2026-10-22,8.1,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05211,Fernanda Ramos Moreira,C015,Auxiliar de Limpeza,2026-02-15,2026-08-01,5.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05222,Natália Monteiro Rocha,C066,Jardineiro,2026-02-20,2026-08-11,5.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05225,Ana Moura Batista,C042,Auxiliar de Limpeza,2026-02-20,2026-03-05,0.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05229,Tatiane Ribeiro Vieira,C042,Recepcionista,2026-02-08,2026-08-11,6.0,Sem justa causa,Reestruturação do posto,Indenizado
+E05232,Priscila Ribeiro Silva,C015,Controlador de Acesso,2026-02-15,2026-08-28,6.4,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05234,Juliana Barbosa Vieira,C050,Controlador de Acesso,2026-02-19,2026-11-16,8.9,Sem justa causa,Reestruturação do posto,Indenizado
+E05239,Roberto Vieira Pinto,C004,Auxiliar de Limpeza,2026-02-23,2026-10-08,7.5,Justa causa,Abandono de emprego,Não se aplica
+E05240,Sérgio Araújo Batista,C086,Auxiliar de Limpeza,2026-02-27,2026-10-04,7.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05247,Rafael Cavalcanti Martins,C086,Controlador de Acesso,2026-02-20,2026-10-06,7.5,Justa causa,Faltas reiteradas,Não se aplica
+E05263,Roberto Nunes Cavalcanti,C088,Técnico de Manutenção,2026-03-12,2026-10-11,7.0,Pedido de demissão,Distância do posto,Indenizado
+E05266,Sandra Santos Almeida,C005,Técnico de Manutenção,2026-03-17,2026-08-01,4.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05267,Tatiane Martins Silva,C014,Auxiliar de Limpeza,2026-03-27,2026-06-14,2.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05274,Rafael Melo Lima,C008,Recepcionista,2026-03-05,2026-04-22,1.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05275,Natália Teixeira Cavalcanti,C006,Controlador de Acesso,2026-03-25,2026-06-10,2.5,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05276,Tatiane Pereira Ribeiro,C022,Controlador de Acesso,2026-03-09,2026-08-13,5.2,Justa causa,Abandono de emprego,Não se aplica
+E05277,Rafael Nunes Gomes,C005,Auxiliar de Limpeza,2026-04-03,2026-10-05,6.1,Pedido de demissão,Distância do posto,Trabalhado
+E05282,Camila Nunes Costa,C006,Auxiliar de Limpeza,2026-04-01,2026-09-20,5.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05295,Patrícia Martins Almeida,C005,Jardineiro,2026-03-18,2026-08-01,4.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05301,Carlos Rodrigues Moura,C078,Encarregado,2026-03-12,2026-05-12,2.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05305,Fernanda Campos Cardoso,C013,Auxiliar de Limpeza,2026-04-02,2026-08-09,4.2,Sem justa causa,Reestruturação do posto,Trabalhado
+E05307,Márcio Santos Araújo,C049,Auxiliar de Limpeza,2026-03-24,2026-04-27,1.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05309,Hugo Cavalcanti Nascimento,C076,Auxiliar de Limpeza,2026-04-10,2026-10-17,6.2,Sem justa causa,Reestruturação do posto,Indenizado
+E05311,Gisele Santos Rodrigues,C043,Auxiliar de Limpeza,2026-03-27,2026-10-17,6.7,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E05314,Simone Pinto Batista,C093,Auxiliar de Limpeza,2026-03-27,2026-07-26,4.0,Pedido de demissão,Distância do posto,Trabalhado
+E05316,Adriana Cavalcanti Teixeira,C081,Auxiliar de Limpeza,2026-03-08,2026-06-22,3.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05318,Sandra Cardoso Freitas,C013,Auxiliar de Limpeza,2026-03-27,2026-09-10,5.5,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05320,Diego Nascimento Cardoso,C067,Auxiliar de Limpeza,2026-03-11,2026-04-15,1.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05327,Camila Cavalcanti Silva,C078,Auxiliar de Limpeza,2026-03-29,2026-08-09,4.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05330,Natália Rodrigues Martins,C099,Auxiliar de Limpeza,2026-03-26,2026-11-14,7.7,Pedido de demissão,Mudança de cidade,Indenizado
+E05340,Cristiane Moreira Rodrigues,C097,Auxiliar de Limpeza,2026-04-05,2026-07-28,3.7,Sem justa causa,Reestruturação do posto,Indenizado
+E05344,Marcos Rocha Moreira,C013,Auxiliar de Limpeza,2026-03-16,2026-04-01,0.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05345,Vera Santos Souza,C002,Encarregado,2026-04-04,2026-10-31,6.9,Pedido de demissão,Distância do posto,Indenizado
+E05347,Adriana Castro Santos,C067,Auxiliar de Limpeza,2026-03-19,2026-10-22,7.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05355,Fernanda Nascimento Martins,C009,Técnico de Manutenção,2026-03-26,2026-07-20,3.8,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05356,Marcos Martins Freitas,C089,Controlador de Acesso,2026-03-23,2026-07-10,3.6,Justa causa,Faltas reiteradas,Não se aplica
+E05357,Francisca Lima Campos,C053,Auxiliar de Limpeza,2026-03-29,2026-11-10,7.4,Pedido de demissão,Mudança de cidade,Trabalhado
+E05362,Fábio Barbosa Rodrigues,C076,Encarregado,2026-03-09,2026-07-19,4.3,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05364,Leandro Araújo Lima,C036,Recepcionista,2026-03-27,2026-08-19,4.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05373,Daniela Silva Dias,C068,Recepcionista,2026-03-24,2026-08-08,4.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05375,Luciana Santos Pereira,C087,Controlador de Acesso,2026-04-12,2026-04-14,0.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05380,Francisca Carvalho Castro,C092,Jardineiro,2026-04-23,2026-09-07,4.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05383,Fábio Vieira Almeida,C040,Auxiliar de Limpeza,2026-04-09,2026-07-21,3.4,Sem justa causa,Reestruturação do posto,Indenizado
+E05393,Paulo Pereira Nascimento,C054,Encarregado,2026-04-10,2026-08-19,4.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05395,Wagner Gomes Martins,C053,Auxiliar de Limpeza,2026-04-08,2026-06-19,2.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05396,Paulo Moreira Pereira,C069,Auxiliar de Limpeza,2026-04-20,2026-09-24,5.2,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05399,Isabela Nunes Nascimento,C081,Técnico de Manutenção,2026-04-28,2026-11-20,6.8,Justa causa,Abandono de emprego,Não se aplica
+E05404,João Moura Rocha,C077,Auxiliar de Limpeza,2026-04-13,2026-05-22,1.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05421,Fábio Araújo Batista,C031,Recepcionista,2026-04-13,2026-11-14,7.1,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E05422,Diego Freitas Barbosa,C084,Auxiliar de Limpeza,2026-05-01,2026-11-09,6.3,Sem justa causa,Reestruturação do posto,Indenizado
+E05426,Edson Melo Costa,C049,Auxiliar de Limpeza,2026-05-06,2026-05-28,0.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05434,Tatiane Souza Vieira,C098,Encarregado,2026-04-21,2026-05-16,0.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05442,Gilberto Castro Melo,C041,Auxiliar de Limpeza,2026-04-17,2026-07-15,2.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05448,Juliana Costa Correia,C068,Auxiliar de Limpeza,2026-05-12,2026-07-30,2.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05457,Renata Pinto Fonseca,C099,Auxiliar de Limpeza,2026-04-10,2026-09-10,5.0,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05463,Fábio Freitas Correia,C077,Técnico de Manutenção,2026-04-20,2026-11-10,6.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05472,Bruna Gomes Costa,C092,Encarregado,2026-04-22,2026-05-29,1.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05474,Luiz Ribeiro Cardoso,C014,Técnico de Manutenção,2026-04-24,2026-07-25,3.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05476,Adriana Silva Almeida,C081,Técnico de Manutenção,2026-04-15,2026-10-02,5.6,Sem justa causa,Reestruturação do posto,Trabalhado
+E05477,Rosângela Souza Vieira,C029,Auxiliar de Limpeza,2026-04-22,2026-07-24,3.1,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05484,Vera Teixeira Nunes,C029,Controlador de Acesso,2026-05-12,2026-05-06,-0.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05489,Fernanda Fonseca Correia,C058,Jardineiro,2026-05-05,2026-09-11,4.2,Sem justa causa,Desempenho abaixo do esperado,Trabalhado
+E05492,Jéssica Ramos Souza,C078,Técnico de Manutenção,2026-04-15,2026-08-14,4.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05493,Simone Teixeira Campos,C013,Auxiliar de Limpeza,2026-04-08,2026-11-19,7.4,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05512,Luciana Costa Mendes,C005,Técnico de Manutenção,2026-05-29,2026-09-27,4.0,Sem justa causa,Redução de escopo do contrato,Indenizado
+E05513,Rosângela Castro Rodrigues,C078,Auxiliar de Limpeza,2026-06-04,2026-06-28,0.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05515,Roberto Moura Mendes,C070,Recepcionista,2026-06-02,2026-06-19,0.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05535,Larissa Araújo Rocha,C036,Auxiliar de Limpeza,2026-05-23,2026-09-27,4.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05545,Leandro Fonseca Barbosa,C072,Técnico de Manutenção,2026-05-15,2026-11-20,6.2,Sem justa causa,Reestruturação do posto,Indenizado
+E05550,Rafael Costa Souza,C019,Auxiliar de Limpeza,2026-05-15,2026-06-26,1.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05551,Daniela Martins Freitas,C046,Técnico de Manutenção,2026-05-14,2026-11-05,5.7,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E05552,Diego Oliveira Rocha,C005,Auxiliar de Limpeza,2026-05-19,2026-08-01,2.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05558,Márcio Nunes Pereira,C090,Auxiliar de Limpeza,2026-06-06,2026-11-19,5.5,Sem justa causa,Desempenho abaixo do esperado,Indenizado
+E05563,Vanessa Dias Pereira,C021,Auxiliar de Limpeza,2026-06-07,2026-07-20,1.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05577,Juliana Fonseca Rocha,C054,Controlador de Acesso,2026-05-07,2026-09-28,4.7,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05583,Vanessa Lima Rodrigues,C099,Auxiliar de Limpeza,2026-05-15,2026-11-06,5.7,Pedido de demissão,Motivo pessoal,Indenizado
+E05590,Rosângela Araújo Fonseca,C044,Auxiliar de Limpeza,2026-06-03,2026-07-06,1.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05592,Renata Monteiro Silva,C006,Auxiliar de Limpeza,2026-05-21,2026-09-09,3.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05600,João Almeida Rocha,C087,Controlador de Acesso,2026-05-30,2026-06-22,0.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05601,Luiz Almeida Nascimento,C050,Controlador de Acesso,2026-06-03,2026-09-20,3.6,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E05608,Diego Campos Pereira,C052,Jardineiro,2026-05-14,2026-07-21,2.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05619,Paulo Melo Pinto,C040,Auxiliar de Limpeza,2026-05-22,2026-06-20,1.0,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05639,Kléber Freitas Oliveira,C069,Auxiliar de Limpeza,2026-06-10,2026-10-25,4.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05640,Sandra Rodrigues Pinto,C085,Encarregado,2026-06-18,2026-09-12,2.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05655,Jéssica Costa Melo,C062,Auxiliar de Limpeza,2026-06-16,2026-10-30,4.5,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05661,Juliana Moreira Rodrigues,C071,Auxiliar de Limpeza,2026-07-03,2026-09-17,2.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05664,Aline Monteiro Batista,C082,Copeira,2026-06-11,2026-09-17,3.2,Pedido de demissão,Proposta em outra empresa,Indenizado
+E05673,Márcia Barbosa Moura,C026,Auxiliar de Limpeza,2026-07-08,2026-08-16,1.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05694,Gisele Rodrigues Correia,C058,Auxiliar de Limpeza,2026-06-05,2026-07-01,0.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05709,Francisca Cavalcanti Teixeira,C088,Auxiliar de Limpeza,2026-06-10,2026-08-21,2.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05729,Rosângela Ribeiro Martins,C048,Auxiliar de Limpeza,2026-06-11,2026-09-30,3.6,Pedido de demissão,Proposta em outra empresa,Trabalhado
+E05734,Hugo Carvalho Souza,C086,Auxiliar de Limpeza,2026-06-29,2026-09-03,2.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05741,João Teixeira Nascimento,C078,Recepcionista,2026-06-19,2026-11-20,5.1,Pedido de demissão,Distância do posto,Indenizado
+E05752,João Lima Moura,C088,Auxiliar de Limpeza,2026-07-25,2026-09-13,1.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05754,Gilberto Melo Ribeiro,C069,Auxiliar de Limpeza,2026-08-03,2026-11-19,3.5,Justa causa,Abandono de emprego,Não se aplica
+E05757,Bruna Fonseca Santos,C044,Auxiliar de Limpeza,2026-07-19,2026-08-16,0.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05790,Ana Pereira Batista,C078,Auxiliar de Limpeza,2026-08-03,2026-11-03,3.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05791,Natália Silva Nascimento,C065,Auxiliar de Limpeza,2026-07-14,2026-09-27,2.5,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05795,Adriana Dias Cardoso,C002,Auxiliar de Limpeza,2026-08-04,2026-10-25,2.7,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05798,Kléber Teixeira Monteiro,C058,Auxiliar de Limpeza,2026-07-07,2026-10-27,3.7,Pedido de demissão,Mudança de cidade,Indenizado
+E05817,Carlos Almeida Moura,C001,Auxiliar de Limpeza,2026-07-27,2026-10-15,2.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05831,Vera Mendes Mendes,C025,Controlador de Acesso,2026-07-14,2026-08-11,0.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05854,Paulo Oliveira Castro,C014,Encarregado,2026-07-06,2026-11-17,4.4,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05865,Priscila Mendes Silva,C029,Auxiliar de Limpeza,2026-07-31,2026-09-28,1.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05870,Patrícia Vieira Silva,C040,Recepcionista,2026-08-26,2026-09-19,0.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05880,Otávio Barbosa Lima,C066,Jardineiro,2026-08-18,2026-09-21,1.1,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05899,Simone Moreira Melo,C062,Auxiliar de Limpeza,2026-08-11,2026-09-11,1.0,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05911,Otávio Campos Lima,C022,Controlador de Acesso,2026-08-20,2026-11-07,2.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05918,Márcia Pinto Almeida,C013,Controlador de Acesso,2026-08-24,2026-09-12,0.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05919,Lucas Mendes Pereira,C010,Auxiliar de Limpeza,2026-08-08,2026-11-02,2.8,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05921,Eduardo Gomes Moura,C041,Auxiliar de Limpeza,2026-09-02,2026-09-29,0.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05930,Marcos Fonseca Nunes,C035,Auxiliar de Limpeza,2026-08-16,2026-09-12,0.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05947,Edson Dias Dias,C059,Controlador de Acesso,2026-08-24,2026-09-12,0.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E05954,Renata Nunes Lima,C096,Auxiliar de Limpeza,2026-08-26,2026-11-18,2.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05990,Luiz Vieira Pereira,C003,Técnico de Manutenção,2026-09-07,2026-11-13,2.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E05998,Otávio Cardoso Cavalcanti,C033,Técnico de Manutenção,2026-09-07,2026-10-20,1.4,Sem justa causa,Fim de contrato de experiência,Indenizado
+E06005,Kléber Santos Almeida,C006,Auxiliar de Limpeza,2026-09-25,2026-11-02,1.2,Sem justa causa,Fim de contrato de experiência,Indenizado
+E06006,Sérgio Monteiro Souza,C005,Controlador de Acesso,2026-10-04,2026-08-01,-2.1,Sem justa causa,Redução de escopo do contrato,Indenizado
+E06036,Priscila Costa Araújo,C035,Auxiliar de Limpeza,2026-09-22,2026-10-31,1.3,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E06045,Leandro Santos Nunes,C052,Auxiliar de Limpeza,2026-09-19,2026-11-12,1.8,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E06046,Maria Castro Lima,C013,Auxiliar de Limpeza,2026-09-14,2026-10-06,0.7,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E06063,Carlos Ribeiro Freitas,C029,Auxiliar de Limpeza,2026-09-26,2026-11-14,1.6,Sem justa causa,Fim de contrato de experiência,Indenizado
+E06074,Priscila Melo Rodrigues,C054,Auxiliar de Limpeza,2026-10-02,2026-10-08,0.2,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E06081,Sérgio Martins Silva,C085,Encarregado,2026-09-17,2026-11-14,1.9,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E06092,Natália Batista Nunes,C097,Auxiliar de Limpeza,2026-09-23,2026-10-11,0.6,Sem justa causa,Fim de contrato de experiência,Trabalhado
+E06135,Ana Fonseca Monteiro,C073,Recepcionista,2026-10-23,2026-11-19,0.9,Sem justa causa,Fim de contrato de experiência,Indenizado
+E06196,Sandra Rodrigues Correia,C005,Auxiliar de Limpeza,2026-10-14,2026-08-01,-2.4,Sem justa causa,Redução de escopo do contrato,Trabalhado
+E06218,Ana Santos Nunes,C070,Auxiliar de Limpeza,2026-10-30,2026-11-07,0.3,Sem justa causa,Fim de contrato de experiência,Indenizado
+E06244,Priscila Teixeira Costa,C005,Copeira,2026-11-20,2026-08-01,-3.6,Sem justa causa,Redução de escopo do contrato,Trabalhado

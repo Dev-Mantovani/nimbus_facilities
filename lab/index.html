@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratório Analista Operacional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a lab bench for a data-literate manager, precise and calm
+   IDEA a station timetable: every tool call is a departure with a hanging number and a time
+   PICTURE the agent's call timeline, large, beside the question and the answer
+   COLOUR white ground, black ink, signal red for numbers (MCP), grey for text (RAG); always light, as asked
+   TYPE Archivo 800 wide for display and numerals, Archivo for text
+   LAYOUT laptop: question+answer left, timeline right; phone: question, timeline, answer */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5f5f5f,#a6a6a6);--rule:light-dark(#d9d9d9,#2c2c2c);--soft:light-dark(#f4f4f4,#181818);--red:light-dark(#e4002b,#ff4d5e);--redsoft:light-dark(#fde6ea,#3a1218)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-top:8px solid var(--ink)}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;font-weight:800;font-stretch:112%;margin:0 0 8px;text-wrap:balance}
+h2{font-size:22px;font-weight:800;font-stretch:112%;margin:0 0 10px;letter-spacing:-.01em}
+h3{font-size:17px;margin:18px 0 6px}
+.sub{color:var(--mut);margin:0;max-width:70ch}
+.figs{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:14px}
+.figs b{font-stretch:112%;font-size:22px;display:block;line-height:1.1;white-space:nowrap}
+.figs span{color:var(--mut);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;border-bottom:1px solid var(--rule);margin-top:18px}
+nav a{color:var(--mut);text-decoration:none;padding:10px 0;border-bottom:3px solid transparent;font-weight:600}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--red)}
+nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.view{display:none}.view.on{display:block}
+.figs{display:none}
+#nav .sep{color:var(--mut);align-self:center;padding:0 2px}
+[hidden]{display:none!important}
+.pa-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}
+.pa-mes{font-size:13px;color:var(--mut);display:flex;gap:8px;align-items:center}.pa-mes select{min-height:36px}
+.pa-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:6px solid var(--ink);border-bottom:1px solid var(--rule)}
+.pa-kpis div{padding:12px 14px;border-left:1px solid var(--rule)}.pa-kpis div:first-child{border-left:0}
+.pa-kpis span{display:block;font-size:12px;color:var(--mut)}
+.pa-kpis b{display:block;font-size:26px;font-weight:800;font-stretch:112%;line-height:1.15;white-space:nowrap}
+.pa-kpis em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
+.pa-kpis b.bad{color:var(--red)}.pa-kpis b.good{color:#0b6e4f}
+.pa-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;margin-top:22px}
+.pa-h{font-size:14px;margin:0 0 8px;border-top:1.5px solid var(--ink);padding-top:8px}
+.pa-graf{position:relative}.pa-graf svg{width:100%;height:240px;display:block;overflow:visible}
+.pa-graf .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:6px 8px;line-height:1.35;white-space:nowrap;transform:translate(-50%,-110%);display:none}
+.pa-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mut);margin-top:6px}
+.pa-leg i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px}
+.pa-leg .lb{background:var(--ink)}.pa-leg .lm{height:0;border-top:2px dashed var(--red);vertical-align:3px}.pa-leg .li{background:#d9d9d9}
+table.pa-t{width:100%;border-collapse:collapse;font-size:13px}
+table.pa-t th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;border-bottom:1.5px solid var(--ink);padding:4px 6px 4px 0}
+table.pa-t td{border-bottom:1px solid var(--rule);padding:6px 6px 6px 0;vertical-align:top}
+table.pa-t .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.pa-t button{all:unset;cursor:pointer;font-weight:700;text-decoration:underline}
+@media(max-width:900px){.pa-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pa-kpis div:nth-child(odd){border-left:0}.pa-grid{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:900px){.grid,.grid.tl-min{grid-template-columns:minmax(0,1fr)}}
+label{font-weight:600;font-size:14px;display:block;margin-bottom:4px}
+textarea,input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ink);border-radius:0;padding:10px 12px;width:100%}
+textarea{min-height:92px;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.go{background:var(--ink);color:var(--bg)}
+button:hover{background:var(--soft)}button.go:hover{background:var(--red);border-color:var(--red);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{min-height:36px;font-weight:500;font-size:14px;padding:4px 12px;border-color:var(--rule);text-align:left}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+.answer{border-top:3px solid var(--ink);margin-top:22px;padding-top:12px}
+.answer h3:first-child{margin-top:4px}
+.pn-h{font-size:13px;font-weight:700;color:var(--mut);margin:22px 0 8px;letter-spacing:.01em}
+.pn-res{background:#111;color:#fff;padding:18px 20px;font-size:18px;line-height:1.5}
+.pn-res p{margin:0}
+.pn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px}
+.pn-card{border:1.5px solid var(--rule);padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.pn-card b.tt{font-size:16px;line-height:1.3}
+.dos{border:1.5px solid var(--ink);border-top:6px solid var(--ink);background:#fff;margin-bottom:14px}
+.dos-hd{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:14px 16px 10px}
+.dos-id{font-size:34px;font-weight:800;font-stretch:112%;line-height:1;font-variant-numeric:tabular-nums}
+.dos-hd b{display:block;font-size:18px;line-height:1.2}
+.dos-hd small{display:block;color:var(--mut);font-size:13px}
+.st{font-size:13px;font-weight:700;padding:4px 10px;color:#fff;white-space:nowrap}
+.st.crit{background:var(--red)}.st.aten{background:#8a5a00}.st.ok{background:#0b6e4f}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.kpis div{padding:10px 16px;border-left:1px solid var(--rule)}.kpis div:first-child{border-left:0}
+.kpis span{display:block;font-size:12px;color:var(--mut)}
+.kpis b{display:block;font-size:22px;font-weight:800;font-stretch:112%;line-height:1.15;white-space:nowrap}
+.kpis em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
+.kpis b.bad{color:var(--red)}.kpis b.warn{color:#8a5a00}.kpis b.good{color:#0b6e4f}
+.conta{width:100%;border-collapse:collapse;font-size:12.5px;margin:0 0 14px}
+.conta td{padding:3px 0;border-bottom:1px solid #eee}.conta td+td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.conta tr.tot td{font-weight:800;border-top:1.5px solid var(--ink);border-bottom:0}.conta tr.tot+tr td{border-top:0}
+.conta .neg{color:var(--red)}.conta .pos{color:#0b6e4f}
+.dos-bd{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:16px;padding:12px 16px}
+.dos h5{margin:0 0 6px;font-size:13px;color:var(--mut)}
+.dos ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.dos li{display:grid;gap:3px;padding-bottom:8px;border-bottom:1px dashed var(--rule)}
+.dos li:last-child{border-bottom:0}
+.dos li .fx{font-size:12px;color:var(--mut)}
+.dos li>.area{justify-self:start}
+.ctag{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--ink);padding:1px 7px;margin:0 4px 2px 0}
+.sub{margin:4px 0 0;padding-left:16px;font-size:14px}
+.dos-sp svg{width:100%;height:70px;display:block}.dos-sp p{margin:4px 0 0;font-size:12px;color:var(--mut)}
+.dos-ac{padding:10px 16px;background:var(--soft)}
+.conj{display:inline-block;font-size:12px;font-weight:700;color:var(--mut);border:1px dashed var(--mut);padding:0 6px;margin-left:6px;white-space:nowrap}
+.kpis .mt{color:var(--ink);background:#fff2b3;padding:0 4px;font-weight:800;display:inline-block}
+.kpis span.l2{margin-top:4px;font-size:12.5px}
+.conta tr.meta td{background:#fff2b3;font-weight:800;border-top:1.5px solid var(--ink)}
+.conta tr.dif td{font-size:12px;color:var(--mut);border-bottom:0}
+.conta tr.sub td{font-size:11.5px;color:var(--mut);padding:1px 0;border-bottom:0}.conta tr.sub td:first-child{padding-left:14px}
+.conta tr.mo td{border-bottom:0}
+details.dos-det>summary,details.pn-sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+details.dos-det>summary::-webkit-details-marker,details.pn-sec>summary::-webkit-details-marker{display:none}
+details.dos-det>summary{padding:8px 16px;font-size:13px;font-weight:700;border-top:1px solid var(--rule)}
+details.dos-det>summary::before,details.pn-sec>summary::before{content:"+";display:inline-grid;place-items:center;width:18px;height:18px;border:1.5px solid var(--ink);font-weight:800;font-size:13px;line-height:1}
+details.dos-det[open]>summary::before,details.pn-sec[open]>summary::before{content:"−"}
+details.pn-sec>summary.pn-h{margin:22px 0 8px}
+details.pn-sec>summary .cnt{font-weight:400}
+.grid.tl-min{grid-template-columns:minmax(0,1fr) 230px}
+#tlbox>summary{cursor:pointer;list-style:none}#tlbox>summary::-webkit-details-marker{display:none}
+#tlbox>summary h2{display:inline}#tlbox>summary .tli{display:block;font-size:13px;color:var(--mut);margin-top:4px}
+#tlbox>summary .tlb{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;text-decoration:underline}
+#tlbox[open]>summary .tlb{display:none}
+.dos-ac div{font-size:15px;margin-top:4px}
+.dos-ft{display:flex;flex-wrap:wrap;gap:8px 18px;padding:10px 16px;font-size:14px}
+.dos-ft a,.dos-ft button{color:var(--ink);font-weight:700;font-size:14px}
+.dos-ft button{min-height:32px;padding:0 10px}
+.oc td.st-c{font-weight:700}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis div:first-child{grid-column:1/-1;border-bottom:1px solid var(--rule)}.kpis div:nth-child(2){border-left:0}.dos-bd{grid-template-columns:minmax(0,1fr)}.dos-hd{grid-template-columns:auto minmax(0,1fr)}.dos-hd .st{grid-column:1/-1;justify-self:start}}
+.area{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#fff;padding:2px 8px;align-self:flex-start}
+.area svg{width:13px;height:13px}
+.pn-card.ar{border-top-width:4px}
+.areas{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px}
+.pn-steps2{display:grid;gap:8px}
+.pn-steps2 div{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:10px;align-items:start;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.pn-steps2 b{font-size:24px;font-weight:800;font-stretch:112%;line-height:1}
+.pn-card .tx{font-size:15px}
+.pn-card .src{margin-top:auto;font-size:12px;color:var(--mut);background:var(--soft);padding:2px 8px;align-self:flex-start}
+.pn-big{font-size:26px;font-weight:800;font-stretch:112%;line-height:1;white-space:nowrap}
+.pn-big.up{color:var(--red)}
+.grau{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700}
+.grau i{display:inline-block;width:18px;height:8px;background:var(--rule)}
+.grau.forte i,.grau.media i:nth-child(-n+2),.grau.fraca i:first-child{background:var(--red)}
+.pn-steps{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.pn-steps li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:10px;align-items:start;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.pn-steps b{font-size:24px;font-weight:800;font-stretch:112%;line-height:1}
+.pn-falta{background:var(--soft);padding:12px 16px;font-size:15px;color:#333}
+.ct{border:1.5px solid var(--ink);padding:14px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;background:#fff}
+.ct svg.ic{width:52px;height:52px}
+.ct .nm{font-weight:800;font-stretch:112%;font-size:16px;line-height:1.2}
+.ct .lc{font-size:13px;color:var(--mut)}
+.ct .sp{grid-column:1/-1;height:64px;margin-top:6px}
+.ct .sp svg{width:100%;height:100%;display:block}
+.ct .ft{grid-column:1/-1;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.answer ul{padding-left:20px;margin:6px 0}.answer p{margin:6px 0}
+.status{font-weight:600;color:var(--red)}
+.tl{border-top:3px solid var(--ink);position:sticky;top:12px}
+@media(max-width:900px){.tl{position:static}}
+.tl ol{list-style:none;margin:10px 0 0;padding:0;max-height:calc(100vh - 120px);overflow:auto}
+.stop{display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.stop .n{font-size:38px;font-weight:800;font-stretch:112%;line-height:.9;font-variant-numeric:tabular-nums;text-align:right}
+.stop.num .n{color:var(--red)}
+.stop .t{font-weight:700;overflow-wrap:anywhere}
+.stop .a{color:var(--mut);font-size:14px;overflow-wrap:anywhere}
+.stop .s{font-size:13px;color:var(--mut);white-space:nowrap;text-align:right}
+.stop.sub{margin-left:2.4rem;grid-template-columns:2.2rem minmax(0,1fr) auto;padding:8px 0}
+.stop.sub .n{font-size:22px}
+.stop.del .n{color:var(--ink)}
+.who{display:inline-block;font-size:12px;font-weight:700;color:#fff;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.modes{display:inline-flex;border:1.5px solid var(--ink);margin-bottom:14px}
+.modes button{border:0;min-height:40px}
+.modes button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(11.5em,1fr));gap:10px;margin:4px 0 14px}
+.card{border:1.5px solid var(--rule);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.card h4{margin:0;font-size:15px;line-height:1.25;display:flex;align-items:center;gap:8px}
+.card h4 i{width:12px;height:12px;display:inline-block;flex:none}
+.card p{margin:0;font-size:14px;color:var(--mut)}
+.card code{font-size:12px}
+.card summary{padding:0;font-size:13px}
+.card button{min-height:36px;font-size:13px;font-weight:600;margin-top:auto;align-self:flex-start;padding:0 12px}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:500;margin-top:10px}
+.chk input{width:20px;height:20px}
+.stop details{grid-column:2/4}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;margin-left:6px;vertical-align:2px;background:var(--soft);color:var(--mut)}
+.num .tag{background:var(--redsoft);color:var(--red)}
+.empty{color:var(--mut);padding:18px 0}
+summary{cursor:pointer;font-size:14px;color:var(--mut);padding:4px 0}
+pre{background:var(--soft);padding:12px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;margin:6px 0 0;white-space:pre}
+.tools{display:grid;gap:6px}
+.tools button{text-align:left;font-weight:500;padding:10px 14px;min-height:44px;border-color:var(--rule);display:block;width:100%}
+.tools button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--red)}
+.tools b{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.tools small{color:var(--mut);font-size:13px;line-height:1.4;display:block}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:10px}
+.hit{padding:14px 0;border-bottom:1px solid var(--rule)}
+.bar{height:8px;background:var(--soft);margin:6px 0}.bar i{display:block;height:100%;background:var(--ink)}
+.hit .src{font-size:14px;font-weight:700;overflow-wrap:anywhere}.hit .sc{float:right;font-size:13px;color:var(--mut)}
+.hit p{white-space:pre-wrap;margin:6px 0 0;font-size:15px}
+mark{background:var(--redsoft);color:inherit;padding:0 2px}
+.fig{position:relative;min-height:340px;margin-top:8px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Archivo,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600}
+td.r,th.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.orig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0}
+.orig>div{border:1.5px solid var(--red);padding:14px 16px}.orig b{display:block;font-stretch:112%}
+.orig .meta{font-size:13px;color:var(--mut);margin:4px 0 8px;line-height:1.5}
+.orig .tb{display:flex;flex-wrap:wrap;gap:6px}.orig .tb button{font-size:12.5px;padding:4px 8px}
+.orig .tb button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.origv{border:1.5px solid var(--ink);padding:12px 14px;margin:8px 0}.origv code{font-size:13px;word-break:break-all}
+@media(max-width:700px){.orig{grid-template-columns:1fr}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:14px 0}
+.flow div{border:1.5px solid var(--ink);padding:12px 14px}
+.flow div.rag{border-color:var(--mut)}.flow div.mcp{border-color:var(--red)}
+.flow b{display:block;font-stretch:112%}.flow span{font-size:14px;color:var(--mut)}
+@media(max-width:700px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
+.dv-st{padding:12px 16px;background:var(--soft);font-size:15px;margin:10px 0 16px}
+.dv-st.ok{background:#e8f5ec}.dv-st.err{background:var(--redsoft)}
+.folders{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:10px;margin-bottom:16px}
+.folder{border:1.5px solid var(--ink);padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.folder svg{width:30px;height:24px}
+.folder b{font-size:15px}.folder span{font-size:13px;color:var(--mut)}
+.folder a{font-size:14px;color:var(--ink);font-weight:600}
+.log{list-style:none;padding:0;margin:10px 0;font-size:14px;max-height:260px;overflow:auto}
+.log li{padding:4px 0;border-bottom:1px solid var(--rule)}
+.log li.e{color:var(--red)}
+.files{list-style:none;padding:0;margin:0}
+.files li{padding:8px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.files a{color:var(--ink);font-weight:600}
+.files span{color:var(--mut);font-size:13px;white-space:nowrap}
+.tag.dr{background:#e7f1fb;color:#1f5fbf}
+.ok-b{color:#167a3a;font-weight:700}.no-b{color:var(--red);font-weight:700}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stop{grid-template-columns:2.4rem minmax(0,1fr) auto}.stop .n{font-size:28px}}
+@media(prefers-reduced-motion:no-preference){.stop.new{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(-6px)}}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Laboratório do Analista Operacional</h1>
+  <p class="sub">Um agente que cruza números da operação com as regras dos contratos. A empresa, a Nimbus Facilities, é fictícia, e todos os dados foram gerados para estudo.</p>
+  <div class="figs" id="figs"></div>
+  <nav id="nav" aria-label="Seções">
+    <a href="#agente">Agente</a><a href="#painel">Painel</a><a href="#drive">Google Drive</a><span class="sep" aria-hidden="true">|</span><a href="#ferramentas">Ferramentas (MCP)</a><a href="#busca">Busca (RAG)</a><a href="#base">Base gerencial</a><a href="#como-funciona">Como funciona</a>
+  </nav>
+</div></header>
+
+<main class="band" style="padding-top:8px"><div class="wrap">
+
+<section class="view" id="v-painel">
+  <div class="pa-top"><div><h2 style="margin:6px 0 2px">Painel da carteira</h2>
+    <p class="sub" style="margin:0">Os números que a diretoria olha primeiro. Clique em um contrato para perguntar ao agente.</p></div>
+    <label class="pa-mes">Mês <select id="pa-mes"></select></label></div>
+  <div class="pa-kpis" id="pa-kpis"></div>
+  <div class="pa-grid">
+    <div><h3 class="pa-h">Lucro real e meta de lucro, mês a mês</h3><div id="pa-graf" class="pa-graf"></div>
+      <div class="pa-leg"><span><i class="lb"></i>Lucro real</span><span><i class="lm"></i>Meta de lucro</span><span><i class="li"></i>Mês incompleto</span></div></div>
+    <div><h3 class="pa-h" id="pa-conta-h">Conta da carteira</h3><div id="pa-conta"></div></div>
+  </div>
+  <div class="pa-grid">
+    <div><h3 class="pa-h">Mais longe da meta de lucro</h3><div class="scroll" id="pa-piores"></div></div>
+    <div><h3 class="pa-h">Capital preso em estoque</h3><div class="scroll" id="pa-estoque"></div></div>
+  </div>
+  <p class="note">Lucro real = faturamento real − impostos (ISS + PIS/COFINS) − mão de obra − materiais − despesas da sede. Dados 100% fictícios.</p>
+</section>
+
+<section class="view" id="v-agente">
+  <div class="grid">
+    <div>
+      <div id="mesa" hidden>
+        <p class="sub" style="margin-bottom:10px">O gerente não toca nos dados: ele divide a pergunta, delega para os especialistas e junta as respostas. Cada especialista só enxerga as próprias ferramentas.</p>
+        <div class="team" id="team"></div>
+      </div>
+      <label for="q">Pergunta</label>
+      <textarea id="q">Quais contratos tiveram maior aumento de custo com materiais nos últimos 3 meses e o que explica esse aumento?</textarea>
+      <div class="chips" id="chips"></div>
+      <div class="row">
+        <button class="go" id="askMesa">Perguntar ao Gestor</button>
+        <button id="stopb" disabled>Parar</button>
+        <button id="demo" hidden>Ver exemplo gravado</button>
+      </div>
+      <div class="row" id="saveRow" hidden><button id="pdfb">Baixar PDF</button><button id="save" hidden>Salvar no Drive (PDF)</button><span class="note" id="saveMsg"></span></div>
+      <input type="checkbox" id="rapido" checked hidden>
+      <div class="answer" id="ans"></div>
+    </div>
+    <aside class="tl" aria-label="Linha do tempo das chamadas"><details id="tlbox" open>
+      <summary><h2 style="margin-top:10px">Linha do tempo das chamadas</h2><span class="tli" id="tlinfo"></span><span class="tlb">Abrir a linha do tempo</span></summary>
+      <div class="legend"><span><i style="background:var(--red)"></i>número: ferramenta sobre a base</span><span><i style="background:var(--mut)"></i>texto: busca nos documentos</span></div>
+      <ol id="tl"></ol>
+    </details></aside>
+  </div>
+</section>
+
+<section class="view" id="v-ferramentas">
+  <h2 style="margin-top:6px">De onde vêm os dados</h2>
+  <p class="sub">As ferramentas não leem planilha solta: o ETL busca os dados em três origens. Escolha uma tabela para ver a chamada e uma amostra real. As APIs rodam na sua máquina (veja o README); os links abaixo abrem a documentação interativa quando elas estão no ar.</p>
+  <div class="orig" id="orig"></div>
+  <div id="origv" class="origv" hidden></div>
+<hr style="border:0;border-top:1px solid var(--line,#ddd);margin:22px 0 6px">
+  <div class="grid">
+    <div>
+      <h2>Ferramentas do agente</h2>
+      <p class="sub" style="margin-bottom:12px">São as mesmas funções que o servidor MCP expõe. O Claude só enxerga o nome, a descrição e os parâmetros de cada uma. Rode à mão e veja o texto exato que ele recebe.</p>
+      <div class="tools" id="tools"></div>
+    </div>
+    <div>
+      <h2 id="ftitle">Parâmetros</h2>
+      <form class="form" id="fform"></form>
+      <div class="row"><button class="go" id="frun" type="button">Rodar ferramenta</button></div>
+      <pre id="fout" aria-live="polite"></pre>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-busca">
+  <div class="grid">
+    <div>
+      <h2>Busca nos documentos</h2>
+      <p class="sub">810 pedaços de 100 contratos, da política de compras e do manual. A busca é TF-IDF: palavras raras e compartilhadas com a pergunta valem mais. Os termos em destaque são os que casaram.</p>
+      <div class="form" style="margin-top:14px">
+        <div style="grid-column:1/-1"><label for="sq">Pergunta</label><input id="sq" value="O que acontece com materiais fora do anexo do contrato?"></div>
+        <div><label for="sc">Filtrar por contrato</label><select id="sc"><option value="">Todos os documentos</option></select></div>
+        <div><label for="sk">Trechos</label><select id="sk"><option>3</option><option selected>4</option><option>6</option><option>8</option></select></div>
+      </div>
+      <div class="chips" id="schips"></div>
+    </div>
+    <div id="hits" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="view" id="v-base">
+  <h2 id="btitle">Custo realizado contra o orçamento, por mês</h2>
+  <div class="form" style="max-width:720px">
+    <div><label for="bc">Contrato</label><select id="bc"><option value="">Carteira inteira</option></select></div>
+    <div><label for="bk">Categoria</label><select id="bk"><option value="">Todas</option></select></div>
+  </div>
+  <div class="legend" style="margin-top:12px"><span><i style="background:var(--ink)"></i>realizado</span><span><i style="background:var(--red);height:3px"></i>orçamento</span><span><i style="background:var(--rule)"></i>mês incompleto</span></div>
+  <div class="fig"><svg id="chart" role="img" aria-label="Custo mensal contra orçamento"></svg></div>
+  <h3>O que tem na base</h3>
+  <div class="scroll"><table><thead><tr><th>Tabela</th><th>Uma linha por</th><th class="r">Linhas</th></tr></thead><tbody id="tabs"></tbody></table></div>
+</section>
+
+<section class="view" id="v-drive">
+  <h2>O Drive da Nimbus</h2>
+  <p class="sub">O conector do Google Drive funciona como uma ferramenta MCP: o agente busca e lê contratos no seu Drive, e os relatórios podem ser salvos lá. As chamadas ao Drive não gastam o seu uso do Claude.</p>
+  <div class="dv-st" id="dvst">Procurando a pasta da Nimbus no seu Drive…</div>
+  <div class="folders" id="folders"></div>
+  <div class="grid">
+    <div>
+      <h3>Completar o Drive</h3>
+      <p class="note">Envia os contratos das histórias e de cada segmento, e quatro planilhas da base gerencial. O que já existir no Drive é pulado.</p>
+      <div class="row"><button class="go" id="dvctr" disabled>Enviar contratos</button><button id="dvdados" disabled>Enviar planilhas de dados</button><button id="dvmk" hidden>Criar a estrutura de pastas</button></div>
+      <ul class="log" id="dvlog"></ul>
+    </div>
+    <div>
+      <h3>Relatórios salvos pelo agente</h3>
+      <ul class="files" id="dvrel"><li><span>Nenhum ainda. Salve uma resposta na aba Agente.</span></li></ul>
+      <h3>Contratos no Drive</h3>
+      <ul class="files" id="dvctrl"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-como-funciona">
+  <h2>Como as peças se ligam</h2>
+  <p class="sub">Números e regras chegam ao agente por caminhos diferentes. O Claude só conversa com as ferramentas, nunca com a planilha crua.</p>
+  <div class="flow">
+    <div class="mcp"><b>API do ERP</b><span>Suprimentos e PCM. Acesso por chave.</span></div>
+    <div class="mcp"><b>API do Sistema de RH</b><span>RH e Departamento Pessoal. Acesso por chave.</span></div>
+    <div class="mcp"><b>Servidor de arquivos</b><span>Corporativo, Comercial e Contratos, Operação e Controladoria. Acesso por login.</span></div>
+    <div class="mcp"><b>Base gerencial (ETL)</b><span>Junta as três origens por contrato e mês, com as regras aplicadas uma vez</span></div>
+    <div class="mcp"><b>Ferramentas (MCP)</b><span>Cada área do Gestor consulta só as suas</span></div>
+    <div class="rag"><b>Documentos</b><span>Contratos, políticas e manuais, vindos das três origens</span></div>
+    <div class="rag"><b>Pedaços + índice</b><span>Um pedaço por cláusula, com o título na frente</span></div>
+    <div class="rag"><b>buscar_documentos</b><span>Os trechos mais parecidos com a pergunta</span></div>
+    <div style="grid-column:span 2"><b>Gestor e equipe (Claude)</b><span>Delega aos especialistas, cruza e escreve o relatório</span></div>
+    <div style="grid-column:span 2"><b>Relatório</b><span>Fatos com fonte (ERP, Sistema de RH ou servidor de arquivos), hipóteses com evidência</span></div>
+  </div>
+  <h3>As histórias escondidas nos dados</h3>
+  <p class="sub">O gerador plantou seis acontecimentos. Pergunte ao agente antes de abrir o gabarito.</p>
+  <details><summary>Abrir o gabarito</summary><div class="scroll"><table><thead><tr><th>Contrato</th><th>O que aconteceu</th></tr></thead><tbody id="hist"></tbody></table></div></details>
+  <h3>Avaliação automática</h3>
+  <p class="sub">Confere se as ferramentas e a busca enxergam as histórias do gabarito. Roda no navegador e não gasta o seu uso do Claude.</p>
+  <div class="row"><button class="go" id="evb">Rodar avaliação</button></div>
+  <div class="scroll"><table id="evt" hidden><thead><tr><th>Teste</th><th>Camada</th><th class="r">Resultado</th></tr></thead><tbody></tbody></table></div>
+  <p class="note" id="evr"></p>
+  <h3>Rodar localmente</h3>
+  <p class="sub">O kit completo em Python (gerador, ERP, sistema de RH e servidor de arquivos em FastAPI, ETL, RAG com embeddings e servidor MCP para o Claude Desktop) está no repositório do projeto. Este laboratório usa a mesma base, exportada para o navegador.</p>
+</section>
+
+</div></main>
+<footer class="band"><div class="wrap">Dados 100% fictícios, gerados com semente fixa. Nimbus Facilities, clientes, fornecedores e pessoas foram inventados.</div></footer>
+
+<script src="ferramentas.js?v=20261201f"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const norm = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const N = window.Nimbus;
+const PARADA = new Set("de do da dos das com que para por no na nos nas um uma os as ao se em ou the qual quais o a e".split(" "));
+const NUMERO = new Set(["consumo_vs_anexo", "visao_geral", "ranking_variacao", "explicar_variacao", "resumo_contrato", "encontrar_contrato", "ranking_lucro", "resultado_contrato", "beneficios_contrato", "estoque_contrato"]);
+const PERGUNTAS = [
+  "Quais contratos tiveram maior aumento de custo com materiais nos últimos 3 meses e o que explica esse aumento?",
+  "Quais contratos deram lucro em outubro e quais deram prejuízo? Por quê?",
+  "Como está a operação no último mês? Onde devo olhar primeiro?",
+  "Por que o SLA da Indústria Pioneiro caiu?",
+  "Uniformes e EPIs estão acima do orçamento. Por quê?",
+  "O Hospital Vida pode repassar ao cliente o desinfetante novo que está comprando?",
+  "Quais contratos têm estoque parado ou acima do limite? Quanto capital está preso?",
+  "Quanto pesam VR, VA e VT no custo de mão de obra da Indústria Pioneiro, por cargo?",
+  "O quadro do Shopping Aurora subiu. Existe termo aditivo para isso? O que está custando?",
+  "Quais contratos têm pendências de RH hoje: férias vencidas, ASO ou reciclagem vencidos?",
+  "A provisão de rescisão do Edifício Corporativo Atlântico cobre o que foi pago de verdade?",
+  "Quais títulos estão em aberto ou atrasados e quanto somam?"];
+const SUGESTOES = [
+  "Por que mais da metade dos contratos não bate a meta de lucro? É problema de operação ou de formação de preço?",
+  "Por que o SLA da Indústria Pioneiro caiu?",
+  "O quadro do Shopping Aurora subiu. Existe termo aditivo para isso? O que está custando?"];
+const BUSCAS = ["Qual o limite de reajuste aceito de fornecedor?", "Qual a glosa se o SLA ficar abaixo da meta?", "Quantos postos o Shopping Aurora prevê?"];
+const HIST = [["C001 Shopping Aurora", "Ala nova em set/2026: +14 auxiliares de limpeza e um pouco mais de químicos por pessoa."],
+  ["C002 Hospital Vida", "Desde ago/2026 compra desinfetante hospitalar de alto nível (P040), fora do Anexo I do contrato."],
+  ["Fornecedor Brilho Sul", "Reajustou o papel toalha em 15% em ago/2026, acima do limite de 8% da política."],
+  ["C004 Colégio Horizonte", "Desde set/2026 cerca de 45% das notas chegam sem solicitação de compra."],
+  ["C005 Ed. Corporativo Atlântico", "Devolveu dois andares: 24 desligamentos em 01/08/2026 e custo menor."],
+  ["C003 Indústria Pioneiro", "Absenteísmo triplica a partir de jul/2026 e o SLA cai abaixo da meta."],
+  ["C001 Shopping Aurora (lucro)", "Meta de lucro de só 3%. Os 14 auxiliares novos entraram sem termo aditivo: o faturamento ficou igual, o lucro real foi de cerca de 5% para -3,7% e o contrato não bate a meta desde set/2026."],
+  ["C003 Indústria Pioneiro (lucro)", "Glosa escalonada (modelo B) no teto de 5% desde jul/2026 e cobertura de faltas com adicional de 100% derrubam o lucro real de 11,5% para 5,3%, abaixo da meta de 7%."],
+  ["C005 Ed. Corporativo Atlântico (lucro)", "O faturamento não foi revisto depois da devolução dos andares: o lucro real salta de 11% para cerca de 34%, muito acima da meta de 8%."],
+  ["Benefícios por contrato", "VR, VA e VT mudam por contrato e cargo: VR da convenção da regional, maior para liderança em parte dos contratos, VA mensal só em alguns, coparticipação, 12x36 com 15 dias e indústrias com fretado no lugar do VT."],
+  ["C005 Ed. Corporativo Atlântico (estoque)", "Os equipamentos dos andares devolvidos voltaram ao almoxarifado em 01/08/2026 e estão parados há mais de 60 dias: cerca de R$ 55,7 mil, que a política manda remanejar."],
+  ["Todos", "Novembro de 2026 vai só até o dia 20. Quem não corta o mês vê uma queda falsa."]];
+const EXEMPLO = {
+  chamadas: [["ranking_variacao", { categoria: "Materiais de limpeza", meses: 3 }], ["explicar_variacao", { contrato_id: "C001" }],
+    ["explicar_variacao", { contrato_id: "C002" }], ["explicar_variacao", { contrato_id: "C019" }],
+    ["buscar_documentos", { pergunta: "ampliação de postos termo aditivo", contrato_id: "C001" }],
+    ["buscar_documentos", { pergunta: "materiais não listados no Anexo I repasse aprovação", contrato_id: "C002" }],
+    ["buscar_documentos", { pergunta: "reajuste de tabela de fornecedor acima de 8%" }]],
+  texto: `## Resumo
+Três contratos concentram a alta, com causas diferentes: o Shopping Aurora cresceu (mais pessoas), o Hospital Vida passou a comprar um item fora do contrato e o Hospital Portal tem alta difusa. Os três carregam o reajuste do papel toalha, acima do limite da política.
+## Fatos
+- **Shopping Aurora (C001):** R$ 22.031 → R$ 27.595 por mês (+25,3%). Ativos médios 130 → 138, com 18 admitidos em set/26. Custo por ativo +18%. 31,6% acima do orçamento. *ranking_variacao, explicar_variacao*
+- **Hospital Vida (C002):** R$ 33.209 → R$ 37.970 por mês (+14,3%) com quadro estável. O item P040, desinfetante hospitalar de alto nível, é novo: R$ 4.262 por mês, todo da Sanitas Hospitalar. *explicar_variacao*
+- **Hospital Portal (C019):** R$ 21.873 → R$ 24.381 por mês (+11,5%), quadro estável, 5 compras fora do homologado e R$ 942 pagos acima da tabela. *explicar_variacao*
+- **Papel toalha (P008):** preço médio de R$ 65,91 para R$ 75,44 no Aurora (+14,5%), com efeito preço nos três contratos. *explicar_variacao*
+- **Regras:** ampliar postos exige termo aditivo (C001, cláusula 3); item fora do Anexo I só é repassado com aprovação prévia do cliente (C002, cláusula 5); reajuste de fornecedor acima de 8% exige renegociação (política de compras, item 5). *buscar_documentos*
+## Hipóteses
+- **Aurora: ampliação sem aditivo (forte).** O salto do quadro em setembro explica a maior parte pelo efeito quantidade. Sem termo aditivo, a Nimbus absorve postos que o contrato não prevê.
+- **Vida: compra fora do anexo (forte), sem aprovação (média).** Quase 90% da alta vem do P040; não há registro de aprovação na base.
+- **Papel toalha: reajuste aceito fora da política (forte).** Cerca de 15%, acima do limite de 8%.
+- **Portal: consumo maior sem causa estrutural (fraca).** Soma de pequenos efeitos; acompanhar mais um mês.
+## Próximos passos
+- Conferir se há termo aditivo para os novos postos do Aurora.
+- Pedir ao gestor do Hospital Vida a aprovação do P040 para viabilizar o repasse.
+- Renegociar ou recotar o papel toalha da Brilho Sul.
+## O que falta para confirmar
+Termos aditivos, aprovações de clientes e a justificativa do reajuste do fornecedor não estão na base.` };
+
+/* ---------- markdown mínimo, sempre sobre texto escapado ---------- */
+function md(t) {
+  const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/`(.+?)`/g, "<code>$1</code>");
+  const out = []; let lista = false, tab = [];
+  const fechaTab = () => { if (!tab.length) return; const rows = tab.filter(r => !/^\|?\s*:?-{2,}/.test(r)).map(r => r.replace(/^\||\|$/g, "").split("|"));
+    out.push('<div class="scroll"><table><thead><tr>' + rows[0].map(c => `<th>${inl(c.trim())}</th>`).join("") + "</tr></thead><tbody>" +
+      rows.slice(1).map(r => "<tr>" + r.map(c => `<td>${inl(c.trim())}</td>`).join("") + "</tr>").join("") + "</tbody></table></div>"); tab = []; };
+  for (const l of t.split("\n")) {
+    if (/^\s*\|/.test(l)) { tab.push(l.trim()); continue; } fechaTab();
+    const b = l.match(/^\s*[-•*]\s+(.*)/);
+    if (b) { if (!lista) { out.push("<ul>"); lista = true; } out.push(`<li>${inl(b[1])}</li>`); continue; }
+    if (lista) { out.push("</ul>"); lista = false; }
+    const h = l.match(/^#{1,4}\s+(.*)/);
+    if (h) out.push(`<h3>${inl(h[1])}</h3>`); else if (l.trim()) out.push(`<p>${inl(l)}</p>`);
+  }
+  fechaTab(); if (lista) out.push("</ul>");
+  return out.join("");
+}
+
+/* ---------- painel visual da resposta ---------- */
+const ICONES = {
+  Shopping: '<path d="M14 20h24l-2 24H16z"/><path d="M20 20v-4a6 6 0 0 1 12 0v4"/>',
+  Hospital: '<rect x="10" y="10" width="32" height="32" rx="4"/><path d="M26 17v18M17 26h18" stroke-width="5"/>',
+  Escola: '<path d="M6 20l20-9 20 9-20 9z"/><path d="M14 24v9c6 5 18 5 24 0v-9"/>',
+  "Indústria": '<path d="M8 42V24l10 6v-6l10 6v-6l10 6V10h6v32z"/>',
+  Corporativo: '<rect x="14" y="8" width="24" height="36"/><path d="M20 15h4M28 15h4M20 22h4M28 22h4M20 29h4M28 29h4M24 44v-7h4v7"/>',
+  "Órgão Público": '<path d="M8 18l18-10 18 10z"/><path d="M12 22v16M20 22v16M32 22v16M40 22v16M8 42h36"/>',
+  "Condomínio": '<path d="M8 26l18-16 18 16"/><path d="M14 22v20h24V22"/><path d="M23 42v-9h6v9"/>',
+  "Logística": '<rect x="6" y="16" width="24" height="18"/><path d="M30 22h8l6 6v6H30z"/><circle cx="14" cy="38" r="4"/><circle cx="36" cy="38" r="4"/>' };
+/* área de cada fato: a tag que o Claude escreve, ou palavras-chave como reserva */
+const AREAS = {
+  RH: { cor: "#2b59c3", ico: '<circle cx="8" cy="5" r="3"/><path d="M2 15c0-3.5 2.7-6 6-6s6 2.5 6 6z"/>',
+    k: /ausenc|falta|atestado|absente|cobertura|quadro|ativos|admiss|admit|deslig|rescis(?!ao do contrato)|salari|mao de obra|encargo|insalubr|pericul|pessoal|funcionari|volante|hora extra|\bva\b|\bvt\b|\bvr\b|vale|beneficio|fretado|cesta basica|12x36/ },
+  Suprimentos: { cor: "#e4002b", ico: '<path d="M2 5l6-3 6 3v7l-6 3-6-3z"/><path d="M2 5l6 3 6-3M8 8v7" fill="none" stroke="#fff" stroke-width="1.2"/>',
+    k: /produto|material|materia|fornecedor|compra|preco|nota fiscal|notas|solicitac|item|p0\d\d|papel|desinfet|quimic|uniforme|epi|homologad|tabela|estoque|almoxarifado|equipamento|lavadora|enceradeira/ },
+  "Operação": { cor: "#8a5a00", ico: '<circle cx="8" cy="8" r="6.5"/><path d="M8 4v4.5l3 2" fill="none" stroke="#fff" stroke-width="1.6"/>',
+    k: /sla|chamado|prazo|atendimento|satisfac|servico|posto descoberto|operac/ },
+  Financeiro: { cor: "#0b6e4f", ico: '<rect x="1.5" y="3.5" width="13" height="9" rx="1"/><circle cx="8" cy="8" r="2.2" fill="#fff"/>',
+    k: /margem|receita|lucro|prejuizo|glosa|resultado|orcamento|custo|faturamento|imposto|\biss\b|sede|r\$/ },
+  Contratos: { cor: "#5f5f5f", ico: '<path d="M3 1.5h7l3 3V15H3z"/><path d="M5 8h6M5 11h6" stroke="#fff" stroke-width="1.2"/>',
+    k: /clausula|contrato preve|aditivo|anexo|reajuste|rescisao do contrato|repasse|politica|regra/ } };
+const ORDEM_AREA = ["Contratos", "Operação", "RH", "Suprimentos", "Financeiro"];
+function areaDe(txt) {
+  const tag = txt.match(/^\s*\[(rh|suprimentos|operacao|operação|financeiro|contratos)\]\s*/i);
+  if (tag) { const n = norm(tag[1]); return [Object.keys(AREAS).find(a => norm(a) === n), txt.slice(tag[0].length)]; }
+  const t = norm(txt);
+  return [ORDEM_AREA.find(a => AREAS[a].k.test(t)) || null, txt];
+}
+const chipArea = a => a ? `<span class="area" style="background:${AREAS[a].cor}"><svg viewBox="0 0 16 16" fill="#fff" aria-hidden="true">${AREAS[a].ico}</svg>${esc(a)}</span>` : "";
+const cardArea = a => a ? ` ar" style="border-top-color:${AREAS[a].cor}` : "";
+
+/* indicadores de um contrato para o dossiê: conta do contrato (faturamento, custos, lucro e meta), SLA, quadro e compras do último mês completo */
+function kpisContrato(ci) {
+  const D = N.base, M = D.meta.meses, c = D.contratos[ci];
+  const idx = M.map((_, i) => i).filter(i => M[i] !== D.meta.incompleto), rec = idx.slice(-3), ant = idx.slice(-6, -3), im = rec.at(-1);
+  const real = M.map(() => 0), prev = M.map(() => 0);
+  for (const r of D.custos) if (r[0] === ci) real[r[1]] += r[5];
+  for (const r of D.orcamento) if (r[0] === ci) prev[r[1]] += r[3];
+  const soma = l => l.reduce((s, i) => s + real[i], 0);
+  const f = (D.financeiro || []).find(r => r[0] === ci && r[1] === im), ind = D.indicadores.find(r => r[0] === ci && r[1] === im);
+  const at = D.quadro.filter(r => r[0] === ci && r[1] === im).reduce((s, r) => s + r[2], 0);
+  const k = { c, im, real, prev, rec, compras: (soma(rec) / soma(ant) - 1) * 100, comprasMes: soma(rec) / 3,
+    f, lucro: f && f[5] ? f[10] / f[5] * 100 : null, plan: c[13], bateu: f ? f[10] >= f[11] : null,
+    mesesBateu: D.financeiro.filter(r => r[0] === ci && idx.includes(r[1]) && r[10] >= r[11]).length, mesesTot: idx.length,
+    sla: ind ? ind[3] : null, meta: c[7], ativos: at, prev_q: c[6] };
+  const crit = (k.lucro != null && (k.lucro < 0 || k.lucro < k.plan - 3)) || (k.sla != null && k.sla < k.meta - 5);
+  const aten = k.bateu === false || (k.sla != null && k.sla < k.meta) || at > k.prev_q * 1.03 || k.compras > 10;
+  k.status = crit ? ["crit", "Crítico"] : aten ? ["aten", "Atenção"] : ["ok", "Em linha"];
+  return k;
+}
+const pct1 = v => (v > 0 ? "+" : "") + v.toFixed(1).replace(".", ",") + "%";
+const mil = v => "R$ " + (v / 1000).toFixed(1).replace(".", ",") + " mil";
+function sparkContrato(k) {
+  const M = N.base.meta.meses, mx = Math.max(...k.real, ...k.prev) * 1.1 || 1, w = 100 / M.length;
+  return `<svg viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Compras mensais de materiais">` +
+    k.real.map((x, i) => `<rect x="${i * w + w * .15}" y="${40 - x / mx * 40}" width="${w * .7}" height="${x / mx * 40}" fill="${M[i] === N.base.meta.incompleto ? "#d9d9d9" : k.rec.includes(i) ? "#e4002b" : "#111"}"/>`).join("") +
+    `<polyline fill="none" stroke="#5f5f5f" stroke-width="1" stroke-dasharray="2 1.5" vector-effect="non-scaling-stroke" points="${k.prev.map((x, i) => `${(i + .5) * w},${40 - x / mx * 40}`).join(" ")}"/></svg>`;
+}
+const ESPEC = ["suprimentos", "contratos", "controladoria", "pessoas", "assistente", "gerente"];
+function separaFonte(t) {
+  let m = t.match(/\s*\*([^*]+)\*\s*\.?\s*$/);
+  if (m) return [t.slice(0, m.index).trim(), m[1]];
+  m = t.match(/\s*\(([^()]+)\)\s*\.?\s*$/);
+  if (m && m[1].split(/[,\s]+/).filter(Boolean).every(w => ESPEC.includes(norm(w)))) return [t.slice(0, m.index).trim(), m[1].split(/,\s*/).map(w => w[0].toUpperCase() + w.slice(1)).join(", ")];
+  return [t, ""];
+}
+/* o código do contrato no começo da frase ajuda a agrupar, mas na tela ele já está no cabeçalho do dossiê */
+const reEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const maiusc = x => x ? x[0].toUpperCase() + x.slice(1) : x;
+function tiraCodigo(x, id) {
+  const cli = N.base.contratos.find(c => c[0] === id)?.[1] || "";
+  return maiusc(x.replace(new RegExp(`^\\s*${id}\\b(\\s*\\([^)]{0,40}\\))?(\\s*[—–-]?\\s*${reEsc(cli)})?\\s*[:—–-]?\\s*`, "i"), "").trim());
+}
+const reCodigos = /^\s*((?:C\d{3}(?:\s*,\s*|\s+e\s+)?)+)\s*:\s*/;
+const chipCt = id => { const c = N.base.contratos.find(x => x[0] === id); return `<span class="ctag">${esc(id)}${c ? " · " + esc(c[1]) : ""}</span>`; };
+
+/* linhas da conta do contrato (ou da carteira): [rótulo, valor, classe] */
+function linhasConta(f, issTxt, transpTxt, bateu) {
+  return [["Faturamento contratado", f[2], ""], ["+ Reajuste", f[3], f[3] ? "pos" : ""], ["− Glosa", f[4], f[4] ? "neg" : ""],
+    ["Faturamento real", f[5], "tot"], [`− Impostos (${issTxt} + PIS/COFINS)`, f[15], ""],
+    ["− Mão de obra", f[7], "mo"], ["Salários e encargos", f[12], "sub"], ["VR (vale-refeição)", f[13], "sub"], ["VA (vale-alimentação)", f[18], "sub"],
+    [transpTxt, f[14], "sub"], ["Cobertura de faltas", f[8], "sub"], ["Horas extras", f[24], "sub"], ["Provisão de rescisão", f[25], "sub"],
+    ["− Materiais", f[9], "mo"], ["Materiais de limpeza", f[19], "sub"], ["Uniformes", f[20], "sub"], ["EPIs", f[21], "sub"],
+    ["Ferramentas e utensílios", f[22], "sub"], ["Outros (copa, manutenção, jardinagem)", f[23], "sub"], ["Lucro do contrato", f[16], "tot"], ["− Despesas da sede (4,5%)", f[17], ""],
+    ["Meta de lucro", f[11], "meta"], ["Lucro real", f[10], "tot " + (bateu ? "pos" : "neg")],
+    [bateu ? "Sobrou sobre a meta" : "Faltou para a meta", Math.abs(f[10] - f[11]), "dif"]];
+}
+const tabelaConta = (linhas, fmt = mil) => `<table class="conta">${linhas.map(([l, v, cl]) => `<tr class="${cl.includes("tot") ? "tot" : cl}"><td>${esc(l)}</td><td class="${cl.replace(/tot|meta|dif|sub|mo/, "").trim()}">${esc(fmt(v))}</td></tr>`).join("")}</table>`;
+const mi = v => "R$ " + (v / 1e6).toFixed(2).replace(".", ",") + " mi";
+const brl = v => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function painelCarteira() {
+  const D = N.base; if (!D) return;
+  const M = D.meta.meses, mes = $("pa-mes").value || M.filter(m => m !== D.meta.incompleto).at(-1), im = M.indexOf(mes);
+  const doMes = D.financeiro.filter(r => r[1] === im), ant = D.financeiro.filter(r => r[1] === im - 1);
+  const soma = (l, k) => l.reduce((t, r) => t + r[k], 0);
+  const f = Array.from({ length: 26 }, (_, k) => k < 2 ? 0 : soma(doMes, k));
+  const fatAnt = soma(ant, 5), bateram = doMes.filter(r => r[10] >= r[11]).length, preju = doMes.filter(r => r[10] < 0).length;
+  const lucroPct = f[10] / f[5] * 100, bateuCart = f[10] >= f[11];
+  const est = N.estoque_contrato({ mes }), cap = (est.match(/Capital preso: (R\$ [\d.,]+)/) || [])[1];
+  const tot = (est.match(/Carteira: (R\$ [\d.,]+)/) || [])[1];
+  const v1 = x => x.toFixed(1).replace(".", ",");
+  $("pa-kpis").innerHTML = [
+    ["Faturamento real", mi(f[5]), fatAnt ? `${(f[5] / fatAnt - 1) * 100 >= 0 ? "+" : ""}${v1((f[5] / fatAnt - 1) * 100)}% sobre o mês anterior` : "", ""],
+    ["Lucro real", mi(f[10]), `${v1(lucroPct)}% do faturamento · meta ${mi(f[11])}`, bateuCart ? "good" : "bad"],
+    ["Bateram a meta", `${bateram} de ${doMes.length}`, `${preju} com prejuízo`, bateram >= doMes.length * .8 ? "good" : "bad"],
+    ["Glosas no mês", mil(f[4]), `${doMes.filter(r => r[4] > 0).length} contratos com glosa`, f[4] ? "bad" : "good"],
+    ["Capital preso em estoque", cap ? mil(+cap.replace(/[R$\s.]/g, "").replace(",", ".")) : "—", tot ? `de ${mi(+tot.replace(/[R$\s.]/g, "").replace(",", "."))} em estoque · parado há mais de 60 dias ou acima de 1,5 mês` : "detalhe só nos últimos 4 meses", cap ? "bad" : ""]]
+    .map(([l, v, sub, cl]) => `<div><span>${esc(l)}</span><b class="${cl}">${esc(v)}</b><em>${esc(sub)}</em></div>`).join("");
+  $("pa-conta-h").textContent = `Conta da carteira em ${mes}`;
+  $("pa-conta").innerHTML = tabelaConta(linhasConta(f, "ISS", "Transporte (VT e fretado)", bateuCart), mi);
+
+  // gráfico: lucro real (barras) e meta (linha tracejada), mesmo eixo em R$
+  const serie = M.map((m, i) => { const l = D.financeiro.filter(r => r[1] === i); return { m, i, lucro: soma(l, 10), meta: soma(l, 11), inc: m === D.meta.incompleto }; });
+  const W = 640, H = 240, pl = 46, pb = 22, pt = 8, mx = Math.max(...serie.map(x => Math.max(x.lucro, x.meta))) * 1.1, bw = (W - pl) / serie.length;
+  const y = v => pt + (H - pt - pb) * (1 - v / mx), ticks = [0, .25, .5, .75, 1].map(t => t * mx);
+  const ym = x => y(x.meta), pts = serie.map((x, i) => `${pl + bw * (i + .5)},${ym(x)}`).join(" ");
+  $("pa-graf").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Lucro real e meta de lucro da carteira por mês">
+    ${ticks.map(t => `<line x1="${pl}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="#e6e6e6"/><text x="${pl - 6}" y="${y(t) + 4}" text-anchor="end" font-size="11" fill="#5f5f5f">${(t / 1e6).toFixed(1).replace(".", ",")} mi</text>`).join("")}
+    ${serie.map((x, i) => { const h = Math.max(0, y(0) - y(x.lucro)), sel = x.i === im;
+      return `<rect x="${pl + bw * i + bw * .18}" y="${y(x.lucro)}" width="${bw * .64}" height="${h}" rx="3" fill="${x.inc ? "#d9d9d9" : sel ? "#111" : "#6b6b6b"}" data-i="${i}"/>
+        <text x="${pl + bw * (i + .5)}" y="${H - 6}" text-anchor="middle" font-size="11" fill="${sel ? "#111" : "#5f5f5f"}" font-weight="${sel ? 700 : 400}">${x.m.slice(5)}/${x.m.slice(2, 4)}</text>
+        <rect x="${pl + bw * i}" y="${pt}" width="${bw}" height="${H - pt - pb}" fill="transparent" data-i="${i}" class="hit"/>`; }).join("")}
+    <polyline points="${pts}" fill="none" stroke="#e4002b" stroke-width="2" stroke-dasharray="5 4"/>
+    ${serie.map((x, i) => `<circle cx="${pl + bw * (i + .5)}" cy="${ym(x)}" r="3.5" fill="#fff" stroke="#e4002b" stroke-width="2"/>`).join("")}
+  </svg><div class="tip"></div>`;
+  const tip = $("pa-graf").querySelector(".tip"), svg = $("pa-graf").querySelector("svg");
+  svg.onmousemove = e => { const t = e.target.closest("[data-i]"); if (!t) { tip.style.display = "none"; return; }
+    const x = serie[+t.dataset.i], r = svg.getBoundingClientRect(), bx = (pl + bw * (+t.dataset.i + .5)) / W * r.width;
+    tip.innerHTML = `<b>${x.m}${x.inc ? " (incompleto)" : ""}</b><br>Lucro real ${esc(mi(x.lucro))}<br>Meta ${esc(mi(x.meta))}<br>${x.lucro >= x.meta ? "Bateu" : "Não bateu"}`;
+    tip.style.left = bx + "px"; tip.style.top = (y(Math.max(x.lucro, x.meta)) / H * r.height) + "px"; tip.style.display = "block"; };
+  svg.onmouseleave = () => tip.style.display = "none";
+  svg.onclick = e => { const t = e.target.closest("[data-i]"); if (t && !serie[+t.dataset.i].inc) { $("pa-mes").value = serie[+t.dataset.i].m; painelCarteira(); } };
+
+  // mais longe da meta
+  const ok = D.meta.meses.map((m, i) => i).filter(i => i <= im && M[i] !== D.meta.incompleto), nb = {};
+  for (const r of D.financeiro) if (ok.includes(r[1]) && r[10] >= r[11]) nb[r[0]] = (nb[r[0]] || 0) + 1;
+  const piores = doMes.filter(r => r[10] < r[11]).sort((a, b) => (a[10] - a[11]) - (b[10] - b[11])).slice(0, 6);
+  $("pa-piores").innerHTML = `<table class="pa-t"><thead><tr><th>Contrato</th><th class="r">Lucro real</th><th class="r">Meta</th><th class="r">Faltou</th><th class="r">Meses que bateu</th></tr></thead><tbody>` +
+    piores.map(r => { const c = D.contratos[r[0]]; return `<tr><td><button data-q="Por que o contrato ${esc(c[0])} ${esc(c[1])} não bateu a meta de lucro em ${mes}?">${esc(c[0])}</button> ${esc(c[1])}</td>
+      <td class="r" style="color:${r[10] < 0 ? "var(--red)" : "inherit"}">${v1(r[10] / r[5] * 100)}%</td><td class="r">${v1(c[13])}%</td><td class="r">${esc(mil(r[11] - r[10]))}</td><td class="r">${nb[r[0]] || 0} de ${ok.length}</td></tr>`; }).join("") + `</tbody></table>`;
+
+  // capital preso: equipamentos parados e materiais acima do limite
+  const linhasEst = [];
+  const fimMes = new Date(Date.UTC(+mes.slice(0, 4), +mes.slice(5, 7), 0));
+  const diasP = r => Math.round((fimMes - new Date(r[6] + "T00:00:00Z")) / 864e5);
+  for (const r of (D.estoque_itens || []).filter(r => r[1] === im && r[5] === 2 && diasP(r) > 60).sort((a, b) => b[3] * b[4] - a[3] * a[4]))
+    linhasEst.push([D.contratos[r[0]][0], `${r[3]} ${D.estoque_cadastro[r[2]][0].toLowerCase()} parado há ${Math.round((fimMes - new Date(r[6] + "T00:00:00Z")) / 864e5)} dias`, brl(r[3] * r[4])]);
+  const blocoM = (est.split("Materiais acima de 1,5 mês")[1] || "").split("\n\n")[0];
+  for (const l of blocoM.split("\n").slice(2)) { const c = l.split(/\s{2,}/); if (/^C\d{3}$/.test(c[0])) linhasEst.push([c[0], `Materiais para ${c[7]} meses de consumo`, c[8]]); }
+  const num = v => +v.replace(/[R$\s.]/g, "").replace(",", ".");
+  linhasEst.sort((a, b) => num(b[2]) - num(a[2]));
+  const mais = linhasEst.length - 8;
+  $("pa-estoque").innerHTML = linhasEst.length ? `<table class="pa-t"><thead><tr><th>Contrato</th><th>O que está preso</th><th class="r">Valor</th></tr></thead><tbody>` +
+    linhasEst.slice(0, 8).map(([id, o, v]) => { const c = D.contratos.find(x => x[0] === id); return `<tr><td><button data-q="O que fazer com o estoque parado do contrato ${esc(id)} ${esc(c[1])}?">${esc(id)}</button> ${esc(c[1])}</td><td>${esc(o)}</td><td class="r">${esc(v.replace(/,\d\d$/, ""))}</td></tr>`; }).join("") + `</tbody></table>` + (mais > 0 ? `<p class="note">Mais ${mais} na ferramenta estoque_contrato.</p>` : "")
+    : '<p class="note">Detalhe de estoque por item só nos últimos 4 meses.</p>';
+  document.querySelectorAll("#v-painel [data-q]").forEach(b => b.onclick = () => { $("q").value = b.dataset.q; location.hash = "#agente"; window.scrollTo(0, 0); $("q").focus(); });
+}
+
+function estoqueLinha(k) {
+  const D = N.base, ci = D.contratos.indexOf(k.c);
+  if (!D.estoque_total) return "";
+  if (k.c[21] !== "Sim") return `<h5 style="margin-top:12px">Estoque no contrato</h5><p>Sem almoxarifado no local.</p>`;
+  const e = D.estoque_total.filter(r => r[0] === ci && r[1] === k.im), tot = e.reduce((t, r) => t + r[3], 0);
+  const par = (D.estoque_itens || []).filter(r => r[0] === ci && r[1] === k.im && r[5] === 2).reduce((t, r) => t + r[3] * r[4], 0);
+  return `<h5 style="margin-top:12px">Estoque no contrato</h5><p><strong style="color:var(--ink)">${esc(mil(tot))}</strong> em ${esc(D.meta.meses[k.im])}${par ? ` · <strong style="color:var(--red)">${esc(mil(par))} em equipamento parado</strong>` : ""}. Ativo: não entra no lucro.</p>`;
+}
+function dossie(id, achados, acoes, conjuntas = [], aberto = true) {
+  const D = N.base, ci = D.contratos.findIndex(c => c[0] === id), k = kpisContrato(ci), c = k.c, mes = D.meta.meses[k.im];
+  const cls = (v, bom, ruim) => v == null ? "" : v <= ruim ? "bad" : v < bom ? "warn" : "good";
+  const f = k.f, v1 = x => String(x).replace(".", ",");
+  const kp = [
+    [`Lucro real em ${mes}`, f ? mil(f[10]) : "—", f ? `${v1(k.lucro.toFixed(1))}% do faturamento` : "", k.bateu == null ? "" : k.bateu ? "good" : "bad",
+      f ? `<b class="${k.bateu ? "good" : "bad"}">${esc(mil(f[10]))}</b><span class="l2">Meta <span class="mt">${esc(mil(f[11]))}</span> (${esc(v1(k.plan))}%)</span>` : ""],
+    ["Bateu a meta?", k.bateu == null ? "—" : k.bateu ? "✓ Sim" : "✗ Não", f ? `${k.bateu ? "sobrou" : "faltou"} ${mil(Math.abs(f[10] - f[11]))} · ${k.mesesBateu} de ${k.mesesTot} meses no ano` : "", k.bateu == null ? "" : k.bateu ? "good" : "bad"],
+    ["Postos ativos", String(k.ativos), `${k.prev_q} previstos · ticket ${f && f[6] ? mil(f[5] / f[6]) : "—"}`, k.ativos > k.prev_q * 1.03 ? "warn" : "good"]];
+  const conta = f ? linhasConta(f, `ISS ${String(c[23]).replace(".", ",")}%`, c[18] === "Fretado" ? "Transporte (fretado)" : "Transporte (VT)", k.bateu) : [];
+  const url = DRIVE.ctr?.[id];
+  return `<article class="dos"><div class="dos-hd"><span class="dos-id">${esc(id)}</span><div><b>${esc(c[1])}</b><small>${esc(`${c[2]} · ${c[3]}/${c[4]} · gestor ${c[5]} · glosa modelo ${c[10]}`)}</small></div><span class="st ${k.status[0]}">${k.status[1]}</span></div>
+    <div class="kpis">${kp.map(([l, v, sub, cl, html]) => `<div><span>${esc(l)}</span>${html || `<b class="${cl}">${esc(v)}</b>`}<em>${esc(sub)}</em></div>`).join("")}</div>
+    <div class="dos-bd"><div><h5>Achados</h5>${achados.length ? `<ul>${achados.join("")}</ul>` : '<p class="note">Sem fatos específicos deste contrato na resposta.</p>'}</div>
+      <div class="dos-sp">${conta.length ? `<h5>Conta do contrato em ${esc(mes)}</h5>${tabelaConta(conta)}` : ""}<h5>Compras de materiais: ${esc(pct1(k.compras))} em 3 meses</h5>${sparkContrato(k)}<p>Vermelho: últimos 3 meses. Tracejado: orçamento.</p>${estoqueLinha(k)}</div></div>
+    ${acoes.length || conjuntas.length ? `<div class="dos-ac"><h5>Ação recomendada</h5>${acoes.map(a => `<div>${a}</div>`).join("")}${conjuntas.map(([h, outros]) => `<div>${h}<span class="conj">conjunta com ${esc(outros.join(", "))}</span></div>`).join("")}</div>` : ""}
+    <div class="dos-ft">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Abrir contrato no Drive</a>` : ""}<button type="button" data-conf="${esc(id)}">Conferir números na aba Ferramentas</button></div></article>`;
+}
+function painel(t) {
+  const D = N.base, valido = id => D?.contratos.some(c => c[0] === id);
+  const todos = [...new Set((t.match(/\bC\d{3}\b/g) || []))].filter(valido);
+  const nucleo = t.split(/^#{1,4}\s+/m).filter(b => /^(fatos|hip[oó]teses|pr[oó]ximos passos)/i.test(b)).join("\n");
+  const emNucleo = new Set(nucleo.match(/\bC\d{3}\b/g) || []);
+  const foco = todos.filter(id => emNucleo.has(id)).slice(0, 4), resto = todos.filter(id => !foco.includes(id) && emNucleo.has(id)).slice(0, 8);
+  const secs = []; let cur = { h: "", l: [] };
+  for (const l of t.split("\n")) { const h = l.match(/^#{1,4}\s+(.*)/); if (h) { secs.push(cur); cur = { h: h[1].trim(), l: [] }; } else cur.l.push(l); }
+  secs.push(cur);
+  const inl = x => esc(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  // tabelas em markdown viram tabela de verdade, fora dos itens
+  const tabelaMd = linhas => { const rs = linhas.filter(x => !/^\s*\|?\s*:?-{2,}/.test(x)).map(x => x.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim()));
+    return `<div class="scroll"><table class="pa-t">${rs.map((r, i) => `<tr>${r.map(c => i ? `<td${/^[R$+\-−\d]/.test(c) && /\d/.test(c) ? ' class="r"' : ""}>${inl(c)}</td>` : `<th>${inl(c)}</th>`).join("")}</tr>`).join("")}</table></div>`; };
+  const tabelasDe = l => { const out = []; let cur = []; for (const x of l) { if (/^\s*\|.*\|\s*$/.test(x)) cur.push(x); else if (cur.length) { out.push(cur); cur = []; } } if (cur.length) out.push(cur); return out.filter(t => t.length > 2); };
+  const arvore = l => { const o = []; for (const x of l) { if (/^\s*\|.*\|\s*$/.test(x)) { if (o.length) (o.at(-1).tab = o.at(-1).tab || []).push(x); continue; } const m = x.match(/^(\s*)(?:[-•*]|\d+[.)])\s+(.*)/); if (!m) continue;
+    if (m[1].length >= 2 && o.length) o.at(-1).f.push(m[2]); else o.push({ t: m[2], f: [] }); } return o; };
+  const corpo = l => l.filter(x => !/^\s*(?:[-•*]|\d+[.)])\s+/.test(x) && !/^\s*\|.*\|\s*$/.test(x)).join(" ").trim();
+  const idsDe = x => [...new Set(x.match(/\bC\d{3}\b/g) || [])].filter(valido);
+  const porCt = Object.fromEntries(foco.map(id => [id, { a: [], p: [], j: [] }]));
+  let resumo = "", gerais = [], hip = "", passos = "", falta = "", extra = "";
+  for (const sc of secs) {
+    const k = norm(sc.h), its = arvore(sc.l), txt = corpo(sc.l);
+    // tabela sem item antes dela (solta na seção) vira um card próprio
+    const ini = sc.l.findIndex(x => /^\s*(?:[-•*]|\d+[.)])\s+/.test(x)), tabs = tabelasDe(ini < 0 ? sc.l : sc.l.slice(0, ini));
+    if (tabs.length) gerais.push(`<div class="pn-card" style="grid-column:1/-1">${tabs.map(tabelaMd).join("")}</div>`);
+    if (!sc.h) { if (secs.some(x => x.h) && sc === secs[0]) continue;   // texto de abertura do agente ("vou começar...") não entra no relatório
+      if (sc.l.join("").trim()) extra += md(sc.l.join("\n")); continue; }
+    if (k.startsWith("resumo")) resumo = `<div class="pn-res"><p>${inl(txt || its.map(i => i.t).join(" "))}</p></div>`;
+    else if (k.startsWith("fatos")) {
+      for (const it of its) {
+        const [area, x] = areaDe(it.t), [corp, fonte] = separaFonte(x), ids = idsDe(it.t + " " + it.f.join(" "));
+        const m = corp.match(/^\*\*(.+?)\*\*:?\s*(.*)$/);
+        let tt = m ? m[1].replace(/:$/, "") : "", rest = m ? m[2] : corp;
+        const dono = ids.length === 1 && porCt[ids[0]] ? ids[0] : null;
+        if (dono) { if (tt) tt = tiraCodigo(tt, dono); else rest = tiraCodigo(rest, dono); }
+        const sub = (it.f.length ? `<ul class="sub">${it.f.map(f => `<li>${inl(f)}</li>`).join("")}</ul>` : "") + (it.tab && it.tab.length > 2 ? tabelaMd(it.tab) : "");
+        if (ids.length === 1 && porCt[ids[0]]) porCt[ids[0]].a.push(`<li>${chipArea(area)}<span>${tt ? `<strong>${inl(tt)}:</strong> ` : ""}${inl(rest)}</span>${sub}${fonte ? `<span class="fx">fonte: ${esc(fonte)}</span>` : ""}</li>`);
+        else { const big = rest.match(/[+−-]\s?\d+(?:,\d+)?%/);
+          rest = rest.replace(/^carteira\s*:\s*/i, "");
+          const cm = !tt && rest.match(reCodigos), cods = cm ? cm[1].match(/C\d{3}/g).filter(valido) : [];
+          if (cods.length) rest = rest.slice(cm[0].length);
+          rest = maiusc(rest);
+          gerais.push(`<div class="pn-card${cardArea(area)}">${chipArea(area)}${cods.length ? `<div>${cods.map(chipCt).join("")}</div>` : ""}${tt ? `<b class="tt">${inl(tt)}</b>` : ""}${big ? `<span class="pn-big ${big[0].startsWith("+") ? "up" : ""}">${esc(big[0].replace(/\s/g, ""))}</span>` : ""}<span class="tx">${inl(rest)}</span>${sub}${fonte ? `<span class="src">fonte: ${esc(fonte)}</span>` : ""}</div>`); }
+      }
+      if (txt) gerais.push(`<div class="pn-card"><span class="tx">${inl(txt)}</span></div>`);
+    } else if (k.startsWith("hipotese")) {
+      hip = `<div class="pn-h">Hipóteses</div><div class="pn-grid">` + its.map(i => areaDe(i.t)).map(([area, i]) => {
+        const g = norm(i).match(/\b(forte|media|fraca)\b/), gr = g ? g[1] : "";
+        const cm = i.match(reCodigos), cods = cm ? cm[1].match(/C\d{3}/g).filter(valido) : [];
+        if (cods.length) i = maiusc(i.slice(cm[0].length));
+        return `<div class="pn-card${cardArea(area)}">${chipArea(area)}${cods.length ? `<div>${cods.map(chipCt).join("")}</div>` : ""}${gr ? `<span class="grau ${gr}"><i></i><i></i><i></i>${gr === "media" ? "média" : gr}</span>` : ""}<span class="tx">${inl(i)}</span></div>`;
+      }).join("") + `</div>` + (txt ? `<p>${inl(txt)}</p>` : "");
+    } else if (k.startsWith("proximos")) {
+      const lista = its.length ? its.map(i => i.t) : [txt];
+      passos = `<div class="pn-h">Próximos passos</div><div class="pn-steps2">` + lista.map((i, n) => { const [a, x] = areaDe(i), h = `${chipArea(a)} ${inl(x)}`;
+        const ids = idsDe(i); ids.forEach(id => { if (!porCt[id]) return; if (ids.length === 1) porCt[id].p.push(`${chipArea(a)} ${inl(tiraCodigo(x, id))}`); else { const cm = x.match(reCodigos); porCt[id].j.push([`${chipArea(a)} ${inl(maiusc(cm ? x.slice(cm[0].length) : x))}`, ids.filter(y => y !== id)]); } });
+        return `<div><b>${n + 1}</b><span>${h}</span></div>`; }).join("") + `</div>`;
+    } else if (k.startsWith("o que falta")) falta = `<details class="pn-sec"><summary class="pn-h">O que falta para confirmar <span class="cnt">(${its.length || 1})</span></summary><div class="pn-falta">${its.length ? `<ul style="margin:0;padding-left:18px">${its.map(i => `<li>${inl(i.t)}</li>`).join("")}</ul>` : inl(txt)}</div></details>`;
+    else extra += `<div class="pn-h">${inl(sc.h)}</div>` + md(sc.l.join("\n"));
+  }
+  let out = resumo;
+  if (foco.length) out += `<div class="pn-h">Contratos em foco</div>` + foco.map((id, n) => dossie(id, porCt[id].a, porCt[id].p, porCt[id].j, n === 0)).join("");
+  const sec = (titulo, n, html, aberto) => `<details class="pn-sec"${aberto ? " open" : ""}><summary class="pn-h">${titulo}${n ? ` <span class="cnt">(${n})</span>` : ""}</summary>${html}</details>`;
+  if (resto.length) out += sec("Outros contratos citados", resto.length, `<div class="scroll"><table class="oc"><thead><tr><th>Contrato</th><th class="r">Compras 3m</th><th class="r">Lucro real</th><th>Meta</th><th class="r">SLA</th><th>Situação</th></tr></thead><tbody>` +
+    resto.map(id => { const k = kpisContrato(D.contratos.findIndex(c => c[0] === id));
+      return `<tr><td><strong>${esc(id)}</strong> ${esc(k.c[1])}</td><td class="r">${pct1(k.compras)}</td><td class="r">${k.lucro == null ? "—" : k.lucro.toFixed(1).replace(".", ",") + "%"}</td><td>${k.bateu == null ? "—" : k.bateu ? "✓ bateu" : "✗ não bateu"}</td><td class="r">${k.sla ?? "—"}%</td><td class="st-c" style="color:${k.status[0] === "crit" ? "var(--red)" : k.status[0] === "aten" ? "#8a5a00" : "#0b6e4f"}">${k.status[1]}</td></tr>`; }).join("") + `</tbody></table></div>`, false);
+  if (gerais.length) out += foco.length ? sec("Visão da carteira e demais fatos", gerais.length, `<div class="pn-grid">${gerais.join("")}</div>`, false)
+    : `<div class="pn-h">Fatos</div><div class="pn-grid">${gerais.join("")}</div>`;
+  return out + hip + passos + falta + extra;
+}
+
+/* ---------- linha do tempo ---------- */
+let t0 = 0, passo = 0;
+function limparTL() { $("tl").innerHTML = '<li class="empty">Nenhuma chamada ainda.</li>'; passo = 0; t0 = performance.now(); abrirTL(true); $("tlinfo").textContent = ""; }
+/* durante a pergunta a linha do tempo fica aberta; no fim ela recolhe e a resposta ganha a largura */
+function abrirTL(sim) { const b = $("tlbox"); if (b) b.open = sim; }
+document.addEventListener("toggle", e => { if (e.target.id === "tlbox") e.target.closest(".grid").classList.toggle("tl-min", !e.target.open); }, true);
+function fecharTL() { if (!passo) return; const sg = (performance.now() - t0) / 1000; $("tlinfo").textContent = `${passo} ${passo > 1 ? "chamadas" : "chamada"}` + (sg >= 1 ? ` em ${sg.toFixed(0)} s` : ""); abrirTL(false); }
+function addStop(nome, args, res, erro, o = {}) {
+  if (!passo) $("tl").innerHTML = "";
+  passo++;
+  const li = document.createElement("li");
+  li.className = "stop new " + (o.del ? "del" : NUMERO.has(nome) ? "num" : "txt") + (o.ag && !o.del ? " sub" : "");
+  const a = Object.entries(args || {}).filter(([, v]) => v !== "" && v != null).map(([k, v]) => `${k}=${typeof v === "string" ? '"' + v + '"' : v}`).join(", ");
+  li.innerHTML = `<div class="n">${passo}</div><div><div class="t"></div><div class="a"></div></div><div class="s"></div><details><summary>Ver o que voltou</summary><pre></pre></details>`;
+  li.querySelector(".t").textContent = nome;
+  if (o.ag) li.querySelector(".t").insertAdjacentHTML("afterbegin", `<span class="who" style="background:${AGENTES[o.ag].cor}">${esc(AGENTES[o.ag].curto)}</span>`);
+  if (!o.del) li.querySelector(".t").insertAdjacentHTML("beforeend", (nome.includes("drive") ? `<span class="tag dr">drive</span>` : `<span class="tag">${NUMERO.has(nome) ? "número" : "texto"}</span>`));
+  li.querySelector(".a").textContent = a || "sem parâmetros";
+  li.querySelector(".s").textContent = "+" + ((performance.now() - t0) / 1000).toFixed(1).replace(".", ",") + " s";
+  li.querySelector("pre").textContent = erro ? "Erro: " + erro : res;
+  if (o.del) li.querySelector("summary").textContent = "Ver a resposta do especialista";
+  const ol = $("tl"); ol.appendChild(li); ol.scrollTop = ol.scrollHeight;
+  return li;
+}
+function rodar(nome, args) { const f = N.FERRAMENTAS.find(x => x.name === nome); return f.fn(args || {}); }
+
+/* ---------- agente ---------- */
+let sample = null, ctl = null;
+const REGRAS = `Você é o Analista Operacional IA da Nimbus Facilities, empresa FICTÍCIA de facilities com 100 contratos (dados de estudo). Responda em português do Brasil usando as ferramentas.
+Regras:
+1. Números vêm só das ferramentas. Nunca estime o que elas podem calcular.
+2. Cliente citado pelo nome: use encontrar_contrato para achar o contrato_id.
+3. Antes de chamar algo de "fora do previsto", leia o contrato com buscar_documentos e o contrato_id. Cruze número com regra.
+4. Você tem poucas rodadas de ferramentas: faça em paralelo, na mesma rodada, as chamadas que não dependem uma da outra. Depois de um ranking, abra os 3 primeiros contratos de uma vez; na rodada seguinte, leia os contratos e a política juntos.
+5. "Materiais" sem categoria = categoria "Todas"; diga qual categoria usou.
+6. Cada fato sobre um contrato começa pelo código dele (ex.: C001: ...), um contrato por fato; a página usa o código para montar a ficha do contrato e o retira da frase. Fato que vale para vários contratos começa com "Carteira:" e lista os códigos no texto.
+A área é o ASSUNTO do item, não a ferramenta ou o especialista que trouxe o número: ativos, admissões e mão de obra são [RH] mesmo vindo de Suprimentos; compra sem solicitação ou fora do homologado é [Suprimentos]; aprovação do cliente, aditivo e repasse são [Contratos].
+Próximos passos: cada um começa pela área e pelo código do contrato (ex.: [Contratos] C001: ...). Ação que vale para vários contratos lista todos os códigos (ex.: [Suprimentos] C001, C002 e C019: ...). Ação da carteira inteira começa com "Carteira:".
+Resultado na língua da diretoria: faturamento real, impostos, custo de mão de obra (salários e encargos, VR, VA, transporte, cobertura), custo de materiais, despesas da sede, lucro real (R$ e % do faturamento) e se o contrato bateu a meta de lucro dele (quanto sobrou ou faltou em R$). Informe o último mês completo e a média do período comparado, deixando claro qual é qual. Não use as palavras receita e margem.
+Áreas: [Suprimentos] compras, materiais, preços, fornecedores, custo de materiais, estoque e almoxarifado; [RH] pessoas, quadro, ausências, salários, benefícios (VR, VA, VT, fretado) e cobertura de faltas; [Operação] SLA, chamados e atendimento; [Financeiro] faturamento, reajuste, glosa, impostos, despesas da sede, lucro real e meta de lucro; [Contratos] cláusulas, anexos, aditivos e políticas.
+Formato em markdown, conciso: ## Resumo (2-3 frases) / ## Fatos (cada fato começa com a área entre colchetes: [RH], [Suprimentos], [Operação], [Financeiro] ou [Contratos]; depois número, período e fonte entre asteriscos) / ## Hipóteses (evidência e grau: forte, média ou fraca) / ## Próximos passos / ## O que falta para confirmar. Use as mesmas tags de área no início de cada hipótese e de cada próximo passo.`;
+const ERROS = { not_granted: "O uso do Claude por esta página não foi permitido. O exemplo gravado e as outras abas continuam funcionando.",
+  sampling_disabled: "O Claude não está disponível para esta conta.", rate_limited: "Muitas perguntas seguidas ou limite de uso atingido. Tente de novo em alguns minutos.",
+  tools_unavailable: "Este aplicativo ainda não deixa o Claude usar as ferramentas da página. Use o exemplo gravado.",
+  session_expired: "Sua sessão expirou. Entre de novo no Claude.", refused: "O Claude não respondeu a esta pergunta. Tente reformular.",
+  empty_completion: "O Claude não produziu resposta. Tente uma pergunta mais curta." };
+/* ---------- mesa de agentes ---------- */
+const AGENTES = {
+  gerente: { nome: "Gerente de Operações", curto: "Gerente", cor: "#111", ferr: [],
+    papel: "Recebe a pergunta da diretoria, divide em tarefas, delega para os especialistas certos e escreve o relatório final separando fatos de hipóteses. Não consulta dados diretamente." },
+  suprimentos: { nome: "Especialista de Suprimentos (PCM)", curto: "Suprimentos", cor: "#e4002b", ferr: ["ranking_variacao", "explicar_variacao", "consumo_vs_anexo", "estoque_contrato", "inventario_contrato", "visao_geral", "encontrar_contrato"],
+    papel: "Analisa custos de materiais, preços, fornecedores, compras fora da política, o estoque dos almoxarifados e o inventário mensal: quem subiu, quanto, se foi efeito preço, efeito quantidade ou item novo, onde há capital parado e onde a contagem diverge do sistema." },
+  contratos: { nome: "Especialista de Contratos", curto: "Contratos", cor: "#5f5f5f", ferr: ["buscar_documentos", "consumo_vs_anexo", "aditivos_contrato", "encontrar_contrato", "buscar_no_drive", "ler_documento_drive"],
+    papel: "Lê contratos, política de compras e manual operacional e diz o que cada cláusula permite: postos, anexo de materiais, repasse, reajuste, SLA e alçadas. Confere o quadro previsto na cláusula 3 contra o ativo e diz se existe termo aditivo para a diferença." },
+  controladoria: { nome: "Controladoria", curto: "Controladoria", cor: "#0b6e4f", ferr: ["ranking_lucro", "decomposicao_carteira", "resultado_contrato", "contas_a_receber", "encontrar_contrato"],
+    papel: "Acompanha a conta de cada contrato: faturamento real (contratado + reajuste − glosa), impostos, custos de mão de obra e materiais, despesas da sede, lucro real e meta de lucro. Diz quem bateu a meta, quem dá prejuízo e o que derrubou o lucro, e acompanha os títulos a receber. Quando o SLA de um contrato está abaixo da meta, quantifica o efeito em reais no mês: glosa, cobertura de faltas, horas extras e impacto no lucro contra a meta." },
+  pessoas: { nome: "Analista de Pessoas", curto: "Pessoas", cor: "#2b59c3", ferr: ["resumo_contrato", "beneficios_contrato", "ponto_contrato", "movimentacao_contrato", "pendencias_rh", "chamados_contrato", "encontrar_contrato"],
+    papel: "Acompanha quadro de ativos, ficha de presença e absenteísmo, admissões, desligamentos, turnover e custo de rescisão, benefícios por cargo (VR, VA, VT, fretado), pendências de RH (férias vencidas, ASO e reciclagem vencidos, vagas em aberto) e os chamados que formam o SLA." },
+  assistente: { nome: "Assistente", curto: "Assistente", cor: "#8a5a00", ferr: ["encontrar_contrato"],
+    papel: "Acha contratos pelo nome, resume textos e redige e-mails e comunicados para gestores de clientes, sem fazer análise de números." },
+};
+let modo = "um", fila = Promise.resolve();
+const emFila = fn => { const p = fila.then(fn, fn); fila = p.catch(() => {}); return p; };   // um especialista por vez
+function mudarModo(m) { modo = m; }
+
+function origens(O) {
+  const box = $("orig"), vis = $("origv");
+  const ger = [["erp", O.erp], ["rh", O.rh], ["servidor", O.servidor]];
+  box.innerHTML = ger.map(([k, o]) => `<div><b>${esc(o.nome)}</b>
+    <div class="meta">${esc(o.areas.join(" · "))}<br>Acesso: ${esc(o.acesso)}<br>Documentação interativa (local): <a href="${esc(o.docs)}" target="_blank" rel="noopener">${esc(o.docs)}</a>
+    <br>${Object.values(o.documentos).reduce((a, b) => a + b, 0)} documentos e ${o.tabelas.length} tabelas</div>
+    <div class="tb">${o.tabelas.map((t, i) => `<button data-o="${k}" data-i="${i}" aria-pressed="false">${esc(t.tabela)}</button>`).join("")}</div></div>`).join("");
+  box.onclick = e => {
+    const b = e.target.closest("button[data-o]"); if (!b) return;
+    const o = O[b.dataset.o], t = o.tabelas[b.dataset.i];
+    box.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+    const chamada = b.dataset.o !== "servidor" ? `GET ${o.docs.replace("/docs", "")}${t.rota}   ·   ${o.acesso}` : `GET ${o.docs.replace("/docs", "")}/arquivo/${t.arquivo}   ·   ${o.acesso}`;
+    vis.hidden = false;
+    vis.innerHTML = `<b>${esc(t.tabela)}</b> · ${esc(t.nome_area)} · ${t.linhas.toLocaleString("pt-BR")} linhas<br><code>${esc(chamada)}</code>
+      <div class="scroll" style="margin-top:8px"><table><thead><tr>${t.colunas.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${t.amostra.map(l => `<tr>${l.map(v => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+      <p class="note">Amostra das primeiras linhas. Dados fictícios.</p>`;
+  };
+}
+function papelOpenBot(k) {
+  const a = AGENTES[k];
+  return `${a.nome}\n\nEm que este agente deve ajudar?\nVocê é o ${a.nome} da Nimbus Facilities, empresa fictícia de facilities com 100 contratos. ${a.papel} Responda em português do Brasil, com números e fonte de cada dado, separando fatos de hipóteses. Nunca invente números: se não tiver o dado, diga o que falta.`;
+}
+const REGRAS_GERENTE = `Você é o Gerente de Operações da Nimbus Facilities, empresa FICTÍCIA de facilities com 100 contratos (dados de estudo). Você coordena uma mesa de especialistas e responde em português do Brasil.
+Sua equipe (use a ferramenta consultar_especialista):
+- suprimentos: ${AGENTES.suprimentos.papel}
+- contratos: ${AGENTES.contratos.papel}
+- controladoria: ${AGENTES.controladoria.papel}
+- pessoas: ${AGENTES.pessoas.papel}
+- assistente: ${AGENTES.assistente.papel}
+Regras:
+1. Você não tem acesso aos dados: todo número vem de um especialista.
+2. Delegue tarefas específicas e curtas (cite contrato_id ou nome do cliente quando souber). No máximo 5 delegações no total; comece pela mais importante e use as respostas para decidir a próxima.
+3. Para dizer que algo está "fora do previsto", peça a confirmação ao especialista de contratos.
+4. Delegue em paralelo, na mesma rodada, as tarefas que não dependem uma da outra (ex.: suprimentos e contratos ao mesmo tempo).
+5. "Materiais" sem categoria = todas as categorias; peça isso ao especialista de suprimentos.
+6. Cada fato sobre um contrato começa pelo código dele (ex.: C001: ...), um contrato por fato, e termina com o especialista entre asteriscos (ex.: *Suprimentos*); a página usa o código para montar a ficha do contrato e o retira da frase. Fato que vale para vários contratos começa com "Carteira:" e lista os códigos no texto.
+7d. Ao citar a fonte de um fato, diga também de onde o dado vem, conforme a linha Fonte da ferramenta: ERP (API) para Suprimentos e PCM; Sistema de RH (API) para RH e Departamento Pessoal; servidor de arquivos para Comercial e Contratos, Operação e Controladoria.
+7c. Sempre que o % de chamados no prazo (SLA) de um contrato ficar abaixo da meta dele, peça à controladoria o efeito em reais daquele contrato no mês: glosa da cláusula 6 (valor e % do faturamento), cobertura de faltas, horas extras e o impacto no lucro real contra a meta. Cite o efeito em R$ ao lado do SLA; não conclua sobre SLA sem esse valor.
+7b. Sempre que o quadro de um contrato subir ou cair, peça ao especialista de contratos o aditivos_contrato daquele contrato: mudança de quadro sem termo aditivo é não conformidade comercial e muda a conclusão.
+7. Para cada contrato em foco, peça ao especialista de contratos as cláusulas DAQUELE contrato que tratam do assunto, pelo código: materiais = Anexo I e cláusula 5; SLA e glosa = cláusula 6; estoque e almoxarifado = cláusula 8 e manual operacional (seção Estoque no contrato); salários e benefícios = Anexo II; postos = cláusula 3. Não aceite só a política geral. Ele tem buscar_documentos com os 100 contratos e consumo_vs_anexo para a tolerância de 10%.
+8. Ao delegar, passe ao especialista os números que outro especialista já trouxe e que ajudam a tarefa (ex.: diga ao de pessoas que os ativos do C001 subiram em setembro). Antes de escrever uma hipótese como "fraca por falta de dado", confira se algum especialista já trouxe esse dado.
+A área é o ASSUNTO do item, não a ferramenta ou o especialista que trouxe o número: ativos, admissões e mão de obra são [RH] mesmo vindo de Suprimentos; compra sem solicitação ou fora do homologado é [Suprimentos]; aprovação do cliente, aditivo e repasse são [Contratos].
+Próximos passos: cada um começa pela área e pelo código do contrato (ex.: [Contratos] C001: ...). Ação que vale para vários contratos lista todos os códigos (ex.: [Suprimentos] C001, C002 e C019: ...). Ação da carteira inteira começa com "Carteira:".
+Resultado na língua da diretoria: faturamento real, impostos, custo de mão de obra (salários e encargos, VR, VA, transporte, cobertura), custo de materiais, despesas da sede, lucro real (R$ e % do faturamento) e se o contrato bateu a meta de lucro dele (quanto sobrou ou faltou em R$). Informe o último mês completo e a média do período comparado, deixando claro qual é qual. Não use as palavras receita e margem.
+Áreas: [Suprimentos] compras, materiais, preços, fornecedores, custo de materiais, estoque e almoxarifado; [RH] pessoas, quadro, ausências, salários, benefícios (VR, VA, VT, fretado) e cobertura de faltas; [Operação] SLA, chamados e atendimento; [Financeiro] faturamento, reajuste, glosa, impostos, despesas da sede, lucro real e meta de lucro; [Contratos] cláusulas, anexos, aditivos e políticas.
+Formato em markdown, conciso: ## Resumo / ## Fatos (cada fato começa com a área entre colchetes: [RH], [Suprimentos], [Operação], [Financeiro] ou [Contratos]) / ## Hipóteses (evidência e grau: forte, média ou fraca) / ## Próximos passos / ## O que falta para confirmar. Use as mesmas tags de área no início de cada hipótese e de cada próximo passo.`;
+
+async function perguntarMesa(q) {
+  const tier = $("rapido").checked ? "quick" : "default";
+  const delegar = {
+    name: "consultar_especialista",
+    description: "Delega uma tarefa a um especialista da mesa e devolve a resposta dele em texto. agente: suprimentos, contratos, controladoria, pessoas ou assistente.",
+    inputSchema: { type: "object", properties: { agente: { type: "string", enum: ["suprimentos", "contratos", "controladoria", "pessoas", "assistente"] },
+      tarefa: { type: "string", description: "O que o especialista deve responder, com contrato e período se souber" } }, required: ["agente", "tarefa"] },
+    execute: async (input, ctx) => {
+      const k = String(input.agente || ""), a = AGENTES[k];
+      if (!a || k === "gerente") throw new Error("Especialista inexistente. Use suprimentos, contratos, controladoria, pessoas ou assistente.");
+      const li = addStop("delega para " + a.nome, { tarefa: input.tarefa }, "Aguardando a resposta…", null, { ag: "gerente", del: true });
+      const tools = todasFerr().filter(f => a.ferr.includes(f.name)).map(f => embrulhar(f, k));
+      const prompt = `Você é o ${a.nome} da Nimbus Facilities, empresa FICTÍCIA de facilities (dados de estudo). ${a.papel}
+Responda à tarefa do gerente em português do Brasil, em no máximo 12 linhas, usando suas ferramentas. Se buscar_no_drive não achar um contrato, use buscar_documentos com o contrato_id, que tem os 100 contratos. Faça em paralelo as chamadas que não dependem uma da outra e cite o código de cada contrato (ex.: C001). Dê números com período e a fonte (ferramenta). Não invente: se suas ferramentas não cobrem algo, diga o que faltou.
+
+Tarefa do gerente: ${input.tarefa}`;
+      try {
+        const r = await emFila(() => sample(prompt, { tools, signal: ctl.signal, modelTier: tier }));
+        li.querySelector("pre").textContent = r.text;
+        return r.text.slice(0, 8000);
+      } catch (e) {
+        li.querySelector("pre").textContent = "Erro: " + (e.message || e.code);
+        if (e.code === "cancelled") throw e;
+        throw new Error(`O especialista não respondeu (${e.code}). Siga com o que tem.`);
+      }
+    } };
+  await sample(REGRAS_GERENTE + "\n\nPergunta da diretoria: " + q, { tools: [delegar], signal: ctl.signal, onText: ({ text }) => { ultima = { q, text }; $("ans").innerHTML = painel(text); } });
+}
+
+async function perguntar(m) {
+  const q = $("q").value.trim(); if (!q || !sample) return;
+  mudarModo(m || "um");
+  try { localStorage.setItem("nimbus-q", q); } catch (e) {}
+  ctl = new AbortController(); limparTL();
+  $("askMesa").disabled = true; $("stopb").disabled = false;
+  $("ans").innerHTML = modo === "mesa" ? '<p class="status">O gerente está dividindo o trabalho… a mesa leva de 1 a 3 minutos. Acompanhe na linha do tempo.</p>'
+    : '<p class="status">Pensando… a primeira chamada costuma levar alguns segundos.</p>';
+  const tools = todasFerr().map(f => embrulhar(f));
+  try {
+    if (modo === "mesa") await perguntarMesa(q);
+    else await sample(REGRAS + (DRIVE.raiz ? REGRA_DRIVE : "") + "\n\nPergunta: " + q, { tools, signal: ctl.signal, onText: ({ text }) => { ultima = { q, text }; $("ans").innerHTML = painel(text); } });
+  } catch (e) {
+    if (e.code !== "cancelled") $("ans").innerHTML = (e.text ? painel(e.text) : "") + `<p class="status">${esc(ERROS[e.code] || "A conexão com o Claude falhou. Tente de novo.")}</p>`;
+    else if (!e.text) $("ans").innerHTML = '<p class="note">Interrompido.</p>';
+  } finally { $("askMesa").disabled = false; $("stopb").disabled = true; mostrarSalvar(); fecharTL(); }
+}
+function exemplo() {
+  limparTL(); $("q").value = PERGUNTAS[0];
+  EXEMPLO.chamadas.forEach(([n, a]) => addStop(n, a, rodar(n, a)));
+  $("tl").scrollTop = 0;
+  $("ans").innerHTML = '<p class="note">Exemplo gravado: resposta do Claude em 26/11/2026 com estas mesmas chamadas.</p>' + painel(EXEMPLO.texto);
+  ultima = { q: PERGUNTAS[0], text: EXEMPLO.texto }; mostrarSalvar(); fecharTL();
+}
+
+/* ---------- Google Drive (conector MCP do viewer) ---------- */
+const SRV = "Google Drive", RAIZ_NOME = "Nimbus Facilities (fictícia)";
+const PASTAS = ["00 - Corporativo", "01 - Comercial e Contratos", "02 - RH e Departamento Pessoal",
+  "03 - Suprimentos e PCM", "04 - Operação", "05 - Controladoria", "Relatórios do agente"];
+const P_CONTRATOS = "01 - Comercial e Contratos";   // os contratos em texto vivem no Comercial
+let mcp = null, ultima = null;
+const DRIVE = { raiz: null, url: null, pastas: {} };
+const REGRA_DRIVE = `\nDrive: os contratos e políticas também estão no Google Drive da empresa. Para citar um contrato, tente buscar_no_drive e ler_documento_drive e inclua o link. O Drive tem só parte dos contratos: se não achar lá, use buscar_documentos com o contrato_id, que tem os 100 contratos. Nunca diga que um contrato não existe sem tentar buscar_documentos.`;
+const ERR_DRIVE = { needs_reauth: "A conexão com o Google Drive expirou. Reconecte o Drive em Configurações › Conectores do Claude.",
+  server_not_connected: "O Google Drive não está conectado. Adicione o conector em Configurações › Conectores do Claude.",
+  not_in_manifest: "O acesso ao Drive não foi permitido para esta página.", approval_required: "O Drive precisa da sua aprovação. Clique de novo para aprovar.",
+  blocked_by_policy: "A sua organização bloqueia o Drive aqui.", selection_required: "Há mais de um Google Drive conectado. Escolha um no aviso do Claude." };
+const msgDrive = e => ERR_DRIVE[e?.code] || (e?.code === "tool_error" ? "O Drive recusou: " + (e.message || "erro") : "Não foi possível falar com o Drive agora. Tente de novo.");
+const linkOk = u => typeof u === "string" && u.startsWith("https://") ? u : null;
+async function drive(tool, input) { return (await mcp.callTool(SRV, tool, input, { cache: false })).payload || {}; }
+const dorme = ms => new Promise(r => setTimeout(r, ms));
+const limite = e => /exhaust|quota|rate limit|too many|429|RESOURCE/i.test(String(e?.message || e?.code || ""));
+/* O Drive limita chamadas por minuto: se recusar, espera e tenta de novo em vez de parar o envio. */
+async function driveCalmo(tool, input, tentativas = 5) {
+  for (let i = 0; ; i++) {
+    try { return await drive(tool, input); }
+    catch (e) {
+      if (i >= tentativas - 1 || !limite(e)) throw e;
+      const espera = 3000 * Math.pow(2, i);
+      log(`O Drive pediu para esperar. Nova tentativa em ${Math.round(espera / 1000)}s...`);
+      await dorme(espera);
+    }
+  }
+}
+const aspas = t => String(t).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+async function acharPastas() {
+  const r = await drive("search_files", { query: `title = '${aspas(RAIZ_NOME)}' and mimeType = 'application/vnd.google-apps.folder' and trashed = false`, excludeContentSnippets: true, pageSize: 5 });
+  const raiz = (r.files || [])[0];
+  if (!raiz) return false;
+  DRIVE.raiz = raiz.id; DRIVE.url = linkOk(raiz.viewUrl);
+  const f = await drive("search_files", { query: `parentId = '${raiz.id}' and mimeType = 'application/vnd.google-apps.folder' and trashed = false`, excludeContentSnippets: true, pageSize: 20 });
+  for (const x of f.files || []) DRIVE.pastas[x.title] = { id: x.id, url: linkOk(x.viewUrl) };
+  return true;
+}
+async function listar(pasta, ul, vazio) {
+  const p = DRIVE.pastas[pasta]; if (!p) return [];
+  const r = await drive("search_files", { query: `parentId = '${p.id}' and trashed = false`, excludeContentSnippets: true, pageSize: 100, orderBy: "modifiedTime desc" });
+  const fs = r.files || [];
+  if (pasta === "Contratos") { DRIVE.ctr = {}; for (const x of fs) { const u = linkOk(x.viewUrl), m = String(x.title).match(/^C\d{3}/); if (u && m) DRIVE.ctr[m[0]] = u; } }
+  if (ul) $(ul).innerHTML = fs.length ? fs.map(x => { const u = linkOk(x.viewUrl);
+    return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : esc(x.title)}<span>${esc((x.modifiedTime || "").slice(0, 10).split("-").reverse().join("/"))}</span></li>`; }).join("")
+    : `<li><span>${esc(vazio)}</span></li>`;
+  return fs;
+}
+const ICONE_PASTA = '<svg viewBox="0 0 30 24" aria-hidden="true"><path d="M1 4h10l3 3h15v16H1z" fill="#111"/></svg>';
+function desenharPastas(cont) {
+  $("folders").innerHTML = PASTAS.map(n => { const p = DRIVE.pastas[n];
+    return `<div class="folder">${ICONE_PASTA}<b>${esc(n)}</b><span>${p ? (cont[n] ?? "…") + " arquivo(s)" : "não encontrada"}</span>${p?.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">Abrir no Drive</a>` : ""}</div>`; }).join("");
+}
+async function atualizarDrive() {
+  if (!mcp) { $("dvst").textContent = "O Drive só funciona com esta página aberta dentro do Claude."; return; }
+  try {
+    const ok = await acharPastas();
+    if (!ok) { $("dvst").textContent = `Não achei a pasta "${RAIZ_NOME}" no seu Drive.`; $("dvmk").hidden = false; return; }
+    $("dvst").className = "dv-st ok"; $("dvst").innerHTML = `Conectado à pasta <b>${esc(RAIZ_NOME)}</b>` + (DRIVE.url ? ` · <a href="${esc(DRIVE.url)}" target="_blank" rel="noopener">abrir no Drive</a>` : "");
+    $("dvmk").hidden = PASTAS.every(n => DRIVE.pastas[n]);
+    desenharPastas({});
+    const cont = {};
+    for (const n of PASTAS) cont[n] = (await listar(n, n === P_CONTRATOS ? "dvctrl" : n === "Relatórios do agente" ? "dvrel" : null,
+      n === P_CONTRATOS ? "Nenhum documento ainda." : "Nenhum ainda. Salve uma resposta na aba Agente.")).length;
+    desenharPastas(cont);
+    $("dvctr").disabled = !DRIVE.pastas[P_CONTRATOS]; $("dvdados").disabled = PASTAS.some(n => !DRIVE.pastas[n]);
+    mostrarSalvar();
+  } catch (e) { $("dvst").className = "dv-st err"; $("dvst").textContent = msgDrive(e); }
+}
+function log(t, erro) { const li = document.createElement("li"); li.textContent = t; if (erro) li.className = "e"; $("dvlog").prepend(li); }
+async function criarEstrutura() {
+  $("dvmk").disabled = true;
+  try {
+    if (!DRIVE.raiz) { const r = await drive("create_file", { title: RAIZ_NOME, contentMimeType: "application/vnd.google-apps.folder" }); DRIVE.raiz = r.id; log("Pasta criada: " + RAIZ_NOME); }
+    for (const n of PASTAS) if (!DRIVE.pastas[n]) { await drive("create_file", { title: n, contentMimeType: "application/vnd.google-apps.folder", parentId: DRIVE.raiz }); log("Pasta criada: " + n); }
+  } catch (e) { log(msgDrive(e), true); }
+  $("dvmk").disabled = false; atualizarDrive();
+}
+const CTR_ENVIAR = ["C001", "C002", "C003", "C004", "C005", "C006", "C010", "C011", "C019", "C036", "C076", "C078"];
+function textoContrato(id) {
+  const c = N.base.contratos.find(x => x[0] === id), partes = N.docs.filter(d => d.c === id).map(d => d.t.replace(/^\[[^\]]*\]\n/, ""));
+  return `# Contrato de prestação de serviços ${id} — ${c[1]}\n\nDocumento fictício, criado para fins de estudo.\n\n` + partes.join("\n\n") + "\n";
+}
+async function enviarContratos() {
+  $("dvctr").disabled = true;
+  try {
+    // substitui o que já existe: a versão no Drive precisa ser a mesma da base
+    const atuais = await listar(P_CONTRATOS);
+    for (const id of CTR_ENVIAR) {
+      const c = N.base.contratos.find(x => x[0] === id);
+      const velho = atuais.find(f => String(f.title).slice(0, 4) === id);
+      if (velho) await driveCalmo("trash_file", { fileId: velho.id });
+      await driveCalmo("create_file", { title: `${id} — ${c[1]}`, parentId: DRIVE.pastas[P_CONTRATOS].id, contentMimeType: "text/markdown", textContent: textoContrato(id) });
+      log(`${velho ? "Substituído" : "Enviado"}: ${id} — ${c[1]}`);
+      await dorme(600);
+    }
+  } catch (e) { log(msgDrive(e), true); }
+  atualizarDrive();
+}
+const num = v => typeof v === "number" ? `"${String(Math.round(v * 100) / 100).replace(".", ",")}"` : `"${String(v).replace(/"/g, '""')}"`;
+const csv = (cab, linhas) => [cab.join(","), ...linhas.map(l => l.map(num).join(","))].join("\n");
+function planilhas() {
+  const D = N.base, M = D.meta.meses, R = {}, ORC = {};
+  for (const r of D.custos) { const k = r[0] + "|" + r[1] + "|" + D.produtos[r[2]][2]; R[k] = (R[k] || 0) + r[5]; }
+  for (const r of D.orcamento) { const k = r[0] + "|" + r[1] + "|" + r[2]; ORC[k] = (ORC[k] || 0) + r[3]; }
+  const chaves = [...new Set([...Object.keys(R), ...Object.keys(ORC)])].map(k => k.split("|").map(Number)).sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
+  const custo = chaves.map(([c, m, k]) => [D.contratos[c][0], D.contratos[c][1], M[m], D.categorias[k], R[[c, m, k].join("|")] || 0, ORC[[c, m, k].join("|")] || 0]);
+  const oc = Object.fromEntries(D.ocorrencias.map(r => [r[0] + "|" + r[1], r])), ind = Object.fromEntries(D.indicadores.map(r => [r[0] + "|" + r[1], r]));
+  const quadro = D.quadro.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(r => { const o = oc[r[0] + "|" + r[1]] || [], i = ind[r[0] + "|" + r[1]] || [];
+    return [D.contratos[r[0]][0], D.contratos[r[0]][1], M[r[1]], r[2], r[3], r[4], o[2] ?? 0, o[3] ?? 0, o[4] ?? 0, i[3] ?? "", i[4] ?? ""]; });
+  const PONTO = D.ponto || [], zMv = D.movimentacao || [], zPe = D.pendencias_rh || [], zCh = D.chamados || [],
+        zIv = D.inventario || [], zRc = D.receber || [], zAd = D.aditivos || [], zTc = D.tipos_chamado || [], zSr = D.situacoes_receber || [];
+  const linhaCt = i => [D.contratos[i][0], D.contratos[i][1]];
+  return [
+    ["Contratos", csv(["contrato_id", "cliente", "segmento", "cidade", "uf", "gestor", "postos_previstos", "meta_sla_pct", "indice_reajuste", "faturamento_contratado_rs", "modelo_glosa", "fator_encargos", "adicional_cobertura_pct", "meta_lucro_pct", "mes_reajuste",
+      "politica_vr", "vr_dia_base_rs", "coparticipacao_vr_pct", "transporte", "conducoes_por_trajeto", "portaria_12x36", "almoxarifado_local", "va_mensal_rs", "iss_pct"], D.contratos), "01 - Comercial e Contratos"],
+    ["Termos aditivos", csv(["contrato_id", "cliente", "numero", "data", "tipo", "impacto_pct", "impacto_rs"],
+      zAd.map(r => [...linhaCt(r[0]), r[1], r[2], r[3], r[4], r[5]])), "01 - Comercial e Contratos"],
+    ["Benefícios por cargo", csv(["contrato_id", "cliente", "cargo", "vr_dia_rs", "dias_mes", "vr_empresa_mes_rs", "vt_dia_rs", "desconto_6pct_rs", "transporte_empresa_mes_rs", "beneficios_empresa_mes_rs", "va_mensal_rs"],
+      D.beneficios.map(r => [...linhaCt(r[0]), ...r.slice(1, 9), r[9]])), "02 - RH e Departamento Pessoal"],
+    ["Quadro e ocorrências por mês", csv(["contrato_id", "cliente", "mes", "ativos", "admitidos", "desligados", "faltas", "atestados", "atrasos", "pct_no_prazo", "satisfacao_1a5"], quadro), "02 - RH e Departamento Pessoal"],
+    ["Ficha de presença por mês", csv(["contrato_id", "cliente", "mes", "colaboradores", "faltas", "atestados", "atrasos", "horas_extras", "valor_horas_extras_rs", "ausencias_por_posto"],
+      PONTO.map(r => [...linhaCt(r[0]), M[r[1]], r[2], r[3], r[4], r[5], r[6], r[7], r[8]])), "02 - RH e Departamento Pessoal"],
+    ["Movimentação e turnover", csv(["contrato_id", "cliente", "mes", "quadro_inicial", "admitidos", "desligados", "quadro_final", "turnover_pct", "rescisoes", "custo_rescisao_rs"],
+      zMv.map(r => [...linhaCt(r[0]), M[r[1]], r[2], r[3], r[4], r[5], r[6], r[7], r[8]])), "02 - RH e Departamento Pessoal"],
+    ["Pendências de RH", csv(["contrato_id", "cliente", "ferias_vencidas", "aso_vencido", "treinamento_vencido", "vagas_abertas"],
+      zPe.map(r => [...linhaCt(r[0]), r[1], r[2], r[3], r[4]])), "02 - RH e Departamento Pessoal"],
+    ["Custo mensal por categoria", csv(["contrato_id", "cliente", "mes", "categoria", "realizado_rs", "orcamento_rs"], custo), "03 - Suprimentos e PCM"],
+    ["Estoque por contrato e mês", csv(["contrato_id", "cliente", "mes", "categoria", "valor_rs"], D.estoque_total.map(r => [...linhaCt(r[0]), M[r[1]], r[2], r[3]])), "03 - Suprimentos e PCM"],
+    ["Inventário do almoxarifado", csv(["contrato_id", "cliente", "mes", "categoria", "saldo_sistema_rs", "saldo_contado_rs", "divergencia_pct"],
+      zIv.map(r => [...linhaCt(r[0]), M[r[1]], r[2], r[3], r[4], r[5]])), "03 - Suprimentos e PCM"],
+    ["Chamados por tipo", csv(["contrato_id", "cliente", "mes", "tipo", "chamados", "no_prazo"],
+      zCh.map(r => [...linhaCt(r[0]), M[r[1]], zTc[r[2]] || "", r[3], r[4]])), "04 - Operação"],
+    ["Conta mensal do contrato", csv(["contrato_id", "cliente", "mes", "faturamento_contratado_rs", "reajuste_rs", "glosa_rs", "faturamento_real_rs", "postos_ativos", "ticket_medio_real_rs",
+      "custo_mao_de_obra_rs", "salarios_encargos_rs", "vr_rs", "va_rs", "transporte_rs", "cobertura_faltas_rs", "horas_extras_rs", "provisao_rescisao_rs",
+      "custo_materiais_rs", "mat_limpeza_rs", "mat_uniformes_rs", "mat_epis_rs", "mat_ferramentas_rs", "mat_outros_rs",
+      "impostos_rs", "lucro_contrato_rs", "despesas_sede_rs", "lucro_real_rs", "lucro_pct", "meta_lucro_rs", "bateu_meta"],
+      D.financeiro.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(r => [...linhaCt(r[0]), M[r[1]], r[2], r[3], r[4], r[5], r[6],
+        r[6] ? +(r[5] / r[6]).toFixed(2) : 0, r[7], r[12], r[13], r[18], r[14], r[8], r[24], r[25],
+        r[9], r[19], r[20], r[21], r[22], r[23], r[15], r[16], r[17], r[10],
+        r[5] ? +(r[10] / r[5] * 100).toFixed(2) : 0, r[11], r[10] >= r[11] ? "Sim" : "Não"])), "05 - Controladoria"],
+    ["Contas a receber", csv(["contrato_id", "cliente", "mes_competencia", "valor_rs", "dias_atraso", "situacao"],
+      zRc.map(r => [...linhaCt(r[0]), M[r[1]], r[2], r[3], zSr[r[4]] || ""])), "05 - Controladoria"]];
+}
+async function enviarDados() {
+  $("dvdados").disabled = true;
+  try {
+    const cache = {};
+    for (const [t, conteudo, pasta] of planilhas()) {
+      const p = DRIVE.pastas[pasta];
+      if (!p) { log(`Pasta "${pasta}" não existe. Clique em Criar a estrutura de pastas.`, true); continue; }
+      cache[pasta] = cache[pasta] || await listar(pasta);
+      const velho = cache[pasta].find(f => f.title === t);
+      if (velho) await driveCalmo("trash_file", { fileId: velho.id });
+      await driveCalmo("create_file", { title: t, parentId: p.id, contentMimeType: "text/csv", textContent: conteudo });
+      log(`${velho ? "Substituída" : "Enviada"}: ${t} → ${pasta}`);
+      await dorme(900);
+    }
+  } catch (e) { log(msgDrive(e), true); }
+  atualizarDrive();
+}
+function mostrarSalvar() {
+  const drv = !!(ultima && mcp && DRIVE.pastas["Relatórios do agente"]);
+  $("saveRow").hidden = !ultima || (!drv && !dl); $("save").hidden = !drv; $("pdfb").hidden = !dl;
+  $("saveMsg").textContent = ""; $("save").disabled = false; $("pdfb").disabled = false;
+}
+/* ---------- PDF no mesmo layout da resposta (html2canvas + jsPDF, carregados só quando pedidos) ---------- */
+let dl = null;
+const LIBS_PDF = ["https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"];
+const carregarScript = src => new Promise((ok, erro) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => erro(new Error("Não consegui carregar " + src)); document.head.appendChild(s); });
+async function gerarPDF(escala = 1.5, qualidade = .82) {
+  if (!window.html2canvas) await carregarScript(LIBS_PDF[0]);
+  if (!window.jspdf) await carregarScript(LIBS_PDF[1]);
+  const d = new Date(), quando = d.toLocaleDateString("pt-BR") + " " + d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  // cópia da resposta com largura fixa, seções abertas e um cabeçalho de relatório
+  const box = document.createElement("div");
+  box.style.cssText = "position:fixed;left:-12000px;top:0;width:1000px;background:#fff;color:#111;padding:36px 40px;font-size:16px";
+  box.innerHTML = `<div style="border-top:6px solid #111;padding-top:12px;margin-bottom:18px">
+    <div style="font-size:13px;color:#5f5f5f">Nimbus Facilities · Analista Operacional IA · ${esc(quando)} · ${modo === "mesa" ? "mesa de agentes" : "um agente"}</div>
+    <div style="font-size:26px;font-weight:800;line-height:1.2;margin-top:6px">${esc(ultima.q)}</div></div>` + painel(ultima.text) +
+    `<p style="font-size:12px;color:#5f5f5f;margin-top:24px;border-top:1px solid #d9d9d9;padding-top:8px">Dados 100% fictícios, gerados para estudo. Números conferíveis na aba Ferramentas do laboratório.</p>`;
+  box.querySelectorAll("details").forEach(x => x.open = true);
+  box.querySelectorAll(".dos-ft").forEach(x => x.remove());
+  document.body.appendChild(box);
+  try {
+    // pontos de quebra: o PDF nunca corta um card ou um bloco ao meio
+    const topo = box.getBoundingClientRect().top;
+    const blocos = [...box.querySelectorAll(".pn-res, .pn-h, .dos-hd, .kpis, .dos-bd > div, .dos-ac, .pn-card, .pn-steps2 > div, .pn-falta, .scroll")]
+      .map(e => { const r = e.getBoundingClientRect(); return [r.top - topo, r.bottom - topo, e.matches(".pn-h, .dos-hd")]; });
+    const canvas = await html2canvas(box, { scale: escala, backgroundColor: "#ffffff", useCORS: true, logging: false, windowWidth: 1080 });
+    const { jsPDF } = window.jspdf, pdf = new jsPDF({ unit: "pt", format: "a4", compress: true });
+    const PW = pdf.internal.pageSize.getWidth(), PH = pdf.internal.pageSize.getHeight(), mg = 24;
+    const pxPorPt = canvas.width / (PW - 2 * mg), alturaPg = Math.floor((PH - 2 * mg) * pxPorPt / escala);   // em px de layout
+    const H = canvas.height / escala;
+    let y = 0, pg = 0;
+    while (y < H - 2) {
+      let fim = Math.min(H, y + alturaPg);
+      if (fim < H) {   // recua até o começo do bloco que seria cortado, sem deixar um título sozinho no fim da página
+        const limite = fim;
+        const corta = blocos.filter(([a, b]) => a < fim && b > fim && a > y + 40).map(([a]) => a);
+        if (corta.length) fim = Math.min(...corta) - 6;
+        // se recuar deixaria a página mais da metade vazia, corta o bloco numa linha sem texto
+        if (fim - y < alturaPg * .55) { fim = linhaLimpa(canvas, escala, limite, y); }
+        for (let i = 0; i < 3; i++) {
+          const tit = blocos.find(([a, b, t]) => t && b <= fim + 8 && b > fim - 90 && a > y + 40);
+          if (!tit) break;
+          fim = tit[0] - 6;
+        }
+      }
+      const fatia = document.createElement("canvas");
+      fatia.width = canvas.width; fatia.height = Math.ceil((fim - y) * escala);
+      fatia.getContext("2d").drawImage(canvas, 0, y * escala, canvas.width, fatia.height, 0, 0, canvas.width, fatia.height);
+      if (pg) pdf.addPage();
+      pdf.addImage(fatia.toDataURL("image/jpeg", qualidade), "JPEG", mg, mg, PW - 2 * mg, fatia.height / pxPorPt);
+      pdf.setFontSize(8); pdf.setTextColor(120); pdf.text(`${pg + 1}`, PW - mg, PH - 10, { align: "right" });
+      y = fim; pg++;
+    }
+    const nome = `Relatório Nimbus - ${ultima.q.slice(0, 60).replace(/[\\/:*?"<>|\r\n\t]/g, " ").trim()} - ${quando.replace(/[/:]/g, "-")}.pdf`;
+    return { blob: pdf.output("blob"), nome, quando };
+  } finally { box.remove(); }
+}
+/* procura, subindo a partir de "ate", uma linha do desenho sem texto (só fundo claro), para cortar a página ali */
+function linhaLimpa(canvas, escala, ate, desde) {
+  const ctx = canvas.getContext("2d"), x0 = Math.floor(canvas.width * .06), w = Math.floor(canvas.width * .88);
+  for (let yy = Math.floor(ate); yy > desde + 200; yy -= 2) {
+    const d = ctx.getImageData(x0, Math.floor(yy * escala), w, 1).data;
+    let ok = true;
+    for (let i = 0; i < d.length; i += 4) if (d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11 < 170) { ok = false; break; }
+    if (ok) return yy;
+  }
+  return ate;
+}
+async function baixarPDF() {
+  if (!ultima || !dl) return;
+  $("pdfb").disabled = true; $("saveMsg").textContent = "Montando o PDF…";
+  try { const { blob, nome } = await gerarPDF(); await dl.save({ filename: nome, data: blob }); $("saveMsg").textContent = "PDF salvo."; }
+  catch (e) { $("saveMsg").textContent = e?.code === "declined" ? "Download cancelado." : e?.code ? "Este ambiente não permite baixar arquivos." : e.message; }
+  finally { $("pdfb").disabled = false; }
+}
+const paraBase64 = blob => new Promise((ok, erro) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(",")[1]); r.onerror = erro; r.readAsDataURL(blob); });
+async function salvarRelatorio() {
+  if (!ultima) return;
+  $("save").disabled = true; $("saveMsg").textContent = "Salvando…";
+  const d = new Date(), quando = d.toLocaleDateString("pt-BR") + " " + d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  const titulo = `Relatório — ${ultima.q.slice(0, 70)} — ${quando}`.replace(/[\r\n\t]/g, " ");
+  try {
+    $("saveMsg").textContent = "Montando o PDF…";
+    const { blob } = await gerarPDF(1.25, .7);   // já sai menor: o Drive limita o tamanho da chamada
+    $("saveMsg").textContent = "Enviando o PDF para o Drive…";
+    // o conector tem limite de tamanho na chamada: vai baixando a qualidade até caber
+    const TETO = 780000;   // caracteres de base64 (~585 KB de PDF)
+    let b64 = await paraBase64(blob);
+    for (const [e, q] of [[1.0, .6], [0.85, .5], [0.7, .45]]) {
+      if (b64.length <= TETO) break;
+      $("saveMsg").textContent = "O PDF ficou grande. Reduzindo para caber no Drive…";
+      b64 = await paraBase64((await gerarPDF(e, q)).blob);
+    }
+    if (b64.length > TETO) throw new Error("PDF grande demais para o Drive mesmo reduzido. Use Baixar PDF.");
+    const mb = (b64.length * 0.75 / 1048576).toFixed(1);
+    const r = await driveCalmo("create_file", { title: titulo + ".pdf", parentId: DRIVE.pastas["Relatórios do agente"].id, contentMimeType: "application/pdf",
+      base64Content: b64, disableConversionToGoogleType: true });
+    const u = linkOk(r.viewUrl);
+    $("saveMsg").innerHTML = `PDF salvo no Drive (${mb} MB)` + (u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener">abrir</a>` : "");
+    listar("Relatórios do agente", "dvrel", "Nenhum ainda.");
+  } catch (e) {
+    $("saveMsg").textContent = (limite(e) ? "O Drive está limitando as chamadas. Espere um minuto e tente de novo. " : "")
+      + msgDrive(e) + (e?.message ? ` (${String(e.message).slice(0, 120)})` : "") + " Use Baixar PDF enquanto isso.";
+    $("save").disabled = false;
+  }
+}
+const PARADA_DRIVE = new Set("qual quais como onde quando para pelo pela com sem que dos das nos nas uma por mais menos sobre esse essa este esta pode".split(" "));
+const FERR_DRIVE = [
+  { name: "buscar_no_drive", description: "Busca documentos no Google Drive da Nimbus (contratos, políticas, manuais, relatórios salvos) por palavras-chave. Devolve título, id e um trecho de cada arquivo. Use ler_documento_drive para ler um arquivo inteiro.",
+    inputSchema: { type: "object", properties: { termos: { type: "string", description: "2 a 4 palavras-chave, ex.: 'Hospital Vida anexo materiais'" } }, required: ["termos"] },
+    fn: async ({ termos = "" }) => {
+      const ws = norm(termos).split(/[^a-z0-9]+/).filter(w => w.length > 2 && !PARADA_DRIVE.has(w)).slice(0, 4);
+      if (!ws.length) throw new Error("Informe palavras-chave.");
+      const base = `'${DRIVE.raiz}' in ancestors and trashed = false and mimeType != 'application/vnd.google-apps.folder'`;
+      let r = await drive("search_files", { query: `${base} and (${ws.map(w => `fullText contains '${aspas(w)}'`).join(" and ")})`, snippetVerbosity: "BRIEF", pageSize: 5 });
+      if (!(r.files || []).length) r = await drive("search_files", { query: `${base} and (${ws.map(w => `fullText contains '${aspas(w)}'`).join(" or ")})`, snippetVerbosity: "BRIEF", pageSize: 5 });
+      const fs = r.files || [];
+      if (!fs.length) return "Nenhum arquivo encontrado no Drive para: " + ws.join(", ");
+      return fs.map(f => `[${f.title}] id=${f.id} link=${f.viewUrl}\n${String(f.contentSnippet || "").slice(0, 500)}`).join("\n\n");
+    } },
+  { name: "ler_documento_drive", description: "Lê o conteúdo de um arquivo do Google Drive da Nimbus pelo id devolvido por buscar_no_drive.",
+    inputSchema: { type: "object", properties: { file_id: { type: "string" } }, required: ["file_id"] },
+    fn: async ({ file_id = "" }) => {
+      const r = await drive("read_file_content", { fileId: String(file_id) });
+      return `[${r.title}] link=${r.viewUrl}\n\n${String(r.fileContent || "").slice(0, 7000)}`;
+    } }];
+const todasFerr = () => [...N.FERRAMENTAS, ...(DRIVE.raiz ? FERR_DRIVE : [])];
+function embrulhar(f, ag) {
+  return { name: f.name, description: f.description, inputSchema: f.inputSchema,
+    execute: async input => {
+      try { const r = await f.fn(input || {}); addStop(f.name, input, r, null, ag ? { ag } : {}); return r; }
+      catch (e) { const m = e?.code ? msgDrive(e) : e.message; addStop(f.name, input, null, m, ag ? { ag } : {}); throw new Error(m); } } };
+}
+
+/* ---------- avaliação automática (sem LLM) ---------- */
+function avaliar() {
+  const casos = [], ok = (nome, cam, cond) => casos.push([nome, cam, !!cond]);
+  const rk = N.ranking_variacao({}), altas = rk.split("Maiores quedas")[0], quedas = rk.split("Maiores quedas")[1];
+  const top = altas.split("\n").filter(l => /^C\d{3}/.test(l)).slice(0, 3).map(l => l.slice(0, 4));
+  ok("Os 3 maiores aumentos são C001, C002 e C019", "ferramentas", top.join() === "C001,C002,C019");
+  ok("O ranking exclui o mês incompleto", "ferramentas", rk.includes("excluído por estar incompleto"));
+  ok("Shopping Aurora: quadro sobe em set/2026", "ferramentas", /2026-09: 14\d \(\+1\d\)/.test(N.explicar_variacao({ contrato_id: "C001" })));
+  const e2 = N.explicar_variacao({ contrato_id: "C002" });
+  ok("Hospital Vida: P040 aparece como item novo", "ferramentas", /P040.*ITEM NOVO/.test(e2));
+  ok("Papel toalha com efeito preço positivo", "ferramentas", ((e2.split("\n").find(l => l.startsWith("P008")) || "").split(/\s{2,}/)[7] || "").startsWith("R$ ") && !(e2.split("\n").find(l => l.startsWith("P008")) || "").split(/\s{2,}/)[7].startsWith("R$ -"));
+  ok("Colégio Horizonte: compras sem solicitação", "ferramentas", Number((N.explicar_variacao({ contrato_id: "C004" }).match(/recente: (\d+) itens sem/) || [])[1]) > 10);
+  ok("Ed. Corporativo Atlântico entre as maiores quedas", "ferramentas", (quedas || "").includes("C005"));
+  ok("Indústria Pioneiro: SLA abaixo de 85% em out/2026", "ferramentas", /2026-10\s+\d+\s+\d+\s+\d+\s+\d+\s+(7\d|8[0-4])\./.test(N.resumo_contrato({ contrato_id: "C003" })));
+  const rm = N.ranking_lucro({}), cid = t => (t.split("\n").find(l => /^C\d{3}/.test(l)) || "").slice(0, 4);
+  ok("Shopping Aurora entre os piores lucros, com prejuízo e sem bater a meta", "ferramentas", /^C001[^\n]*R\$ -[^\n]*Não/m.test(rm.split("Maiores distâncias")[0]));
+  ok("Indústria Pioneiro entre as maiores quedas de lucro", "ferramentas", rm.split("Maiores quedas de lucro")[1].includes("C003"));
+  ok("Ed. Corporativo Atlântico é o melhor lucro", "ferramentas", cid(rm.split("Melhores lucros:")[1]) === "C005");
+  ok("Ed. Corporativo Atlântico: equipamentos parados há mais de 60 dias", "ferramentas", /C005[^\n]*Lavadora[^\n]*\s(9\d|[6-8]\d|1\d\d)\s*$/m.test(N.estoque_contrato({}).split("Equipamentos parados")[1] || ""));
+  ok("Hospital Vida: P040 fora do Anexo I (cláusula 5)", "ferramentas", /P040[^\n]*FORA DO ANEXO/.test(N.consumo_vs_anexo({ contrato_id: "C002" })));
+  for (const [q, c, arq, sec] of [["Qual o índice de reajuste do contrato do Hospital Vida?", null, "C002.md", "Cláusula 4"],
+    ["O que acontece com materiais fora do anexo?", "C002", "C002.md", "Cláusula 5"], ["Quantos postos de auxiliar de limpeza o Shopping Aurora prevê?", null, "C001.md", "Cláusula 3"],
+    ["Compra sem solicitação é permitida?", null, "politica_de_compras.md", "Solicitação"], ["Qual o limite de reajuste aceito de fornecedor?", null, "politica_de_compras.md", "Reajuste"],
+    ["Qual a taxa de referência de absenteísmo?", null, "manual_operacional.md", "Absenteísmo"], ["Qual a glosa se o SLA ficar abaixo da meta?", "C003", "C003.md", "Nível de serviço"]])
+    ok(q, "busca", N.buscar(q, 4, c).some(t => t.f.endsWith(arq) && t.s.includes(sec)));
+  $("evt").hidden = false;
+  $("evt").querySelector("tbody").innerHTML = casos.map(([n, c, v]) => `<tr><td>${esc(n)}</td><td>${c}</td><td class="r ${v ? "ok-b" : "no-b"}">${v ? "OK" : "FALHOU"}</td></tr>`).join("");
+  const por = c => casos.filter(x => x[1] === c), nota = c => `${por(c).filter(x => x[2]).length}/${por(c).length}`;
+  $("evr").textContent = `Ferramentas ${nota("ferramentas")} · Busca ${nota("busca")}. A busca por palavras (TF-IDF) costuma errar a pergunta sobre o limite de reajuste: as cláusulas de reajuste dos 100 contratos repetem a palavra e abafam a política. É um erro esperado e instrutivo.`;
+}
+
+/* ---------- ferramentas à mão ---------- */
+let fsel = null;
+function campos(f) {
+  const p = f.inputSchema.properties || {};
+  $("fform").innerHTML = Object.keys(p).map(k => {
+    const id = "f_" + k;
+    if (k === "contrato_id") return `<div><label for="${id}">${k}</label><select id="${id}">${N.base.contratos.map(c => `<option value="${esc(c[0])}">${esc(c[0] + " " + c[1])}</option>`).join("")}</select></div>`;
+    if (k === "categoria") return `<div><label for="${id}">${k}</label><select id="${id}">${N.base.categorias.map(c => `<option${c === "Materiais de limpeza" ? " selected" : ""}>${esc(c)}</option>`).join("")}</select></div>`;
+    const val = k === "meses" ? "3" : k === "nome" ? "hospital" : k === "pergunta" ? "reajuste de fornecedor" : "";
+    return `<div><label for="${id}">${k}</label><input id="${id}" value="${val}" placeholder="${esc(p[k].description || "")}"></div>`;
+  }).join("") || '<p class="note">Sem parâmetros.</p>';
+}
+function selFerr(i) {
+  fsel = N.FERRAMENTAS[i];
+  document.querySelectorAll("#tools button").forEach((b, j) => b.setAttribute("aria-pressed", String(i === j)));
+  $("ftitle").textContent = fsel.name; campos(fsel); rodarFerr();
+}
+function rodarFerr() {
+  const args = {};
+  for (const k of Object.keys(fsel.inputSchema.properties || {})) { const v = $("f_" + k).value; if (v !== "") args[k] = k === "meses" ? Number(v) : v; }
+  try { $("fout").textContent = fsel.fn(args); } catch (e) { $("fout").textContent = "Erro: " + e.message; }
+}
+
+/* ---------- busca ---------- */
+function buscar() {
+  const q = $("sq").value, hits = N.buscar(q, Number($("sk").value), $("sc").value || null), top = hits[0]?.nota || 1;
+  $("hits").innerHTML = hits.map(h => {
+    const set = new Set(h.termos.filter(w => !PARADA.has(w)));
+    const corpo = h.t.replace(/[\p{L}\p{N}]+|[^\p{L}\p{N}]+/gu, part => set.has(norm(part)) ? `<mark>${esc(part)}</mark>` : esc(part));
+    return `<div class="hit"><span class="sc">${h.nota.toFixed(3).replace(".", ",")}</span><div class="src">${esc(h.f.replace("documentos/", ""))} › ${esc(h.s)}</div><div class="bar"><i style="width:${Math.max(2, h.nota / top * 100)}%"></i></div><p>${corpo}</p></div>`;
+  }).join("") || '<p class="empty">Nada encontrado.</p>';
+}
+
+/* ---------- base ---------- */
+const chart = $("chart");
+function desenhar() {
+  const D = N.base; if (!D) return;
+  const c = $("bc").value === "" ? null : D.contratos.findIndex(x => x[0] === $("bc").value), k = $("bk").value === "" ? null : Number($("bk").value);
+  const real = D.meta.meses.map(() => 0), prev = D.meta.meses.map(() => 0);
+  for (const r of D.custos) if ((c == null || r[0] === c) && (k == null || D.produtos[r[2]][2] === k)) real[r[1]] += r[5];
+  for (const r of D.orcamento) if ((c == null || r[0] === c) && (k == null || r[2] === k)) prev[r[1]] += r[3];
+  $("btitle").textContent = (c == null ? "Carteira inteira" : D.contratos[c][1]) + (k == null ? "" : " · " + D.categorias[k]) + ": realizado contra orçamento";
+  const W = chart.clientWidth, H = chart.clientHeight; if (W < 60 || H < 60) return;
+  const m = { l: W < 520 ? 52 : 76, r: 12, t: 16, b: 30 };
+  const max = Math.max(...real, ...prev) * 1.08 || 1, n = real.length, bw = (W - m.l - m.r) / n;
+  const y = v => m.t + (H - m.t - m.b) * (1 - v / max), fmt = v => v >= 1e6 ? (v / 1e6).toFixed(1).replace(".", ",") + " mi" : v >= 1e3 ? Math.round(v / 1e3) + " mil" : Math.round(v);
+  const raw = max / 4, mag = 10 ** Math.floor(Math.log10(raw)), step = [1, 2, 2.5, 5, 10].map(x => x * mag).find(x => x >= raw);
+  const ticks = []; for (let v = 0; v <= max; v += step) ticks.push(v);
+  let s = ticks.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">R$ ${fmt(v)}</text>`).join("");
+  s += real.map((v, i) => `<rect x="${m.l + i * bw + bw * .18}" y="${y(v)}" width="${bw * .64}" height="${y(0) - y(v)}" fill="${D.meta.meses[i] === D.meta.incompleto ? "var(--rule)" : "var(--ink)"}"><title>${D.meta.meses[i]}: ${N.brl(v)}</title></rect>`).join("");
+  s += `<polyline fill="none" stroke="var(--red)" stroke-width="3" points="${prev.map((v, i) => `${m.l + (i + .5) * bw},${y(v)}`).join(" ")}"/>`;
+  s += D.meta.meses.map((mm, i) => (W < 520 && i % 2) ? "" : `<text x="${m.l + (i + .5) * bw}" y="${H - 8}" text-anchor="middle">${mm.slice(5)}/${mm.slice(2, 4)}</text>`).join("");
+  chart.innerHTML = s;
+}
+const ro = new ResizeObserver(desenhar); ro.observe(chart);
+
+/* ---------- navegação ---------- */
+const VIEWS = ["agente", "painel", "ferramentas", "busca", "base", "drive", "como-funciona"];
+function rota() {
+  const livres = VIEWS;
+  const v = livres.includes(location.hash.slice(1)) ? location.hash.slice(1) : "agente";
+  VIEWS.forEach(x => $("v-" + x).classList.toggle("on", x === v));
+  document.querySelectorAll("#nav a").forEach(a => { if (a.getAttribute("href") === "#" + v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  if (v === "base") requestAnimationFrame(desenhar);
+  if (v === "painel" && N.base) requestAnimationFrame(painelCarteira);
+}
+window.addEventListener("hashchange", rota);
+
+/* ---------- início ---------- */
+async function iniciar() {
+  rota(); limparTL();
+  $("chips").innerHTML = SUGESTOES.map((p, i) => `<button data-i="${i}">${esc(p)}</button>`).join("");
+  $("chips").onclick = e => { const b = e.target.closest("button"); if (b) $("q").value = SUGESTOES[b.dataset.i]; };
+  $("q").value = SUGESTOES[0];
+  $("schips").innerHTML = BUSCAS.map((p, i) => `<button data-i="${i}">${esc(p)}</button>`).join("");
+  $("schips").onclick = e => { const b = e.target.closest("button"); if (b) { $("sq").value = BUSCAS[b.dataset.i]; buscar(); } };
+  $("hist").innerHTML = HIST.map(h => `<tr><td style="white-space:nowrap">${esc(h[0])}</td><td>${esc(h[1])}</td></tr>`).join("");
+  try { const q = localStorage.getItem("nimbus-q"); if (q) $("q").value = q; } catch (e) {}
+  $("ans").innerHTML = '<p class="note">Carregando a base…</p>';
+  try { origens(await fetch("origens.json?v=20261201e").then(r => r.json())); } catch (e) { $("orig").innerHTML = '<p class="note">Não foi possível carregar a lista de origens.</p>'; }
+  const [base, docs] = await Promise.all([fetch("base.json?v=20261201e").then(r => r.json()), fetch("docs.json?v=20261201e").then(r => r.json())]);
+  N.carregar(base, docs);
+  const at = base.quadro.filter(r => base.meta.meses[r[1]] === "2026-10").reduce((s, r) => s + r[2], 0);
+  const tot = base.custos.reduce((s, r) => s + r[5], 0);
+  $("figs").innerHTML = [["100", "contratos"], [at.toLocaleString("pt-BR"), "ativos em out/2026"], ["R$ " + (tot / 1e6).toFixed(1).replace(".", ",") + " mi", "em notas, dez/25 a nov/26"], ["810", "pedaços de documentos"]]
+    .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  $("tools").innerHTML = N.FERRAMENTAS.map((f, i) => `<button data-i="${i}" aria-pressed="false"><b>${f.name}</b><small>${esc(f.description)}</small></button>`).join("");
+  $("tools").onclick = e => { const b = e.target.closest("button"); if (b) selFerr(Number(b.dataset.i)); };
+  $("frun").onclick = rodarFerr; $("fform").onsubmit = e => { e.preventDefault(); rodarFerr(); };
+  const opts = base.contratos.map(c => `<option value="${esc(c[0])}">${esc(c[0] + " " + c[1])}</option>`).join("");
+  $("sc").insertAdjacentHTML("beforeend", opts); $("bc").insertAdjacentHTML("beforeend", opts);
+  $("bk").insertAdjacentHTML("beforeend", base.categorias.map((c, i) => `<option value="${i}">${esc(c)}</option>`).join(""));
+  ["sq", "sc", "sk"].forEach(id => $(id).addEventListener(id === "sq" ? "input" : "change", buscar));
+  ["bc", "bk"].forEach(id => $(id).addEventListener("change", desenhar));
+  $("tabs").innerHTML = [["fato_custos", "contrato × mês × produto × fornecedor", base.custos.length], ["fato_quadro", "contrato × mês (ativos, admitidos, desligados)", base.quadro.length],
+    ["fato_orcamento", "contrato × mês × categoria", base.orcamento.length], ["fato_indicadores", "contrato × mês (chamados, % no prazo, satisfação)", base.indicadores.length],
+    ["fato_ocorrencias", "contrato × mês (faltas, atestados, atrasos)", base.ocorrencias.length], ["dim_contrato", "contrato", base.contratos.length],
+    ["dim_fornecedor", "fornecedor", base.fornecedores.length], ["dim_produto", "produto", base.produtos.length]]
+    .map(r => `<tr><td><code>${r[0]}</code></td><td>${esc(r[1])}</td><td class="r">${r[2].toLocaleString("pt-BR")}</td></tr>`).join("");
+  const mc = base.meta.meses.filter(m => m !== base.meta.incompleto);
+  $("pa-mes").innerHTML = mc.slice().reverse().map(m => `<option>${m}</option>`).join("");
+  $("pa-mes").onchange = painelCarteira;
+  selFerr(2); buscar(); desenhar(); $("ans").innerHTML = '<p class="note">Escolha uma pergunta acima (ou escreva a sua) e clique em um dos botões.</p>'; painelCarteira(); window.scrollTo(0, 0);
+  $("team").innerHTML = Object.entries(AGENTES).map(([k, a]) => `<div class="card"><h4><i style="background:${a.cor}"></i>${esc(a.nome)}</h4><details><summary>Papel</summary><p>${esc(a.papel)}</p></details>
+    <p>${a.ferr.length ? "Ferramentas: " + a.ferr.map(f => `<code>${f}</code>`).join(", ") : "Ferramenta: <code>consultar_especialista</code>"}</p>
+    <button data-k="${k}">Copiar para o OpenBot</button></div>`).join("");
+  $("team").onclick = async e => { const b = e.target.closest("button"); if (!b) return;
+    try { await navigator.clipboard.writeText(papelOpenBot(b.dataset.k)); b.textContent = "Copiado"; } catch (err) { b.textContent = "Não deu para copiar"; }
+    setTimeout(() => { b.textContent = "Copiar para o OpenBot"; }, 1800); };
+  $("askMesa").onclick = () => perguntar("mesa");
+  $("dvctr").onclick = enviarContratos; $("dvdados").onclick = enviarDados; $("dvmk").onclick = criarEstrutura;
+  $("save").onclick = salvarRelatorio; $("pdfb").onclick = baixarPDF;
+  window.claude?.use?.("downloads").then(x => { dl = x; mostrarSalvar(); }).catch(() => {}); $("evb").onclick = avaliar;
+  $("ans").addEventListener("click", e => { const b = e.target.closest("[data-conf]"); if (!b) return;
+    location.hash = "#ferramentas"; selFerr(N.FERRAMENTAS.findIndex(f => f.name === "resultado_contrato")); $("f_contrato_id").value = b.dataset.conf; rodarFerr(); });
+  $("demo").onclick = exemplo; $("stopb").onclick = () => ctl?.abort();
+  $("askMesa").disabled = true;
+  sample = window.claude ? await window.claude.use("sample") : null;
+  const lim = sample ? await sample.limits().catch(() => null) : null;
+  if (sample && lim?.tools) { $("askMesa").disabled = false; }
+  else { sample = null; $("ans").innerHTML = '<p class="note">Para perguntar ao Gestor, abra esta página no Claude. Fora do Claude o chat não responde.</p>'; }
+  mcp = window.claude ? await window.claude.use("mcp") : null;
+  atualizarDrive();
+}
+iniciar().catch(e => { $("ans").innerHTML = `<p class="status">Não foi possível carregar a base: ${esc(e.message)}</p>`; });
+}
+</script>
+</body>
+</html>

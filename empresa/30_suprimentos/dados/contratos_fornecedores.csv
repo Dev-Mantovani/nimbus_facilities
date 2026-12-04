@@ -1,0 +1,16 @@
+fornecedor_id,razao_social,categorias,vigencia_inicio,vigencia_fim,indice_reajuste,prazo_pagamento_dias,homologado,situacao
+F01,Alfa Química Distribuidora,Materiais de limpeza,2025-03-19,2027-03-19,IGP-M,14,Sim,Vigente
+F02,Brilho Sul Descartáveis,Materiais de limpeza,2024-07-22,2026-07-22,IPCA,21,Sim,Vencido
+F03,Uniforte Confecções,Uniformes,2024-10-28,2026-10-28,IPCA,28,Sim,Vencido
+F04,ProteMax EPIs,EPIs,2024-06-03,2026-06-03,IPCA,21,Sim,Vencido
+F05,Ferragens Central Norte,Não homologado,2024-01-22,2026-01-22,IGP-M,28,Não,Vencido
+F06,Verde Vale Insumos Agrícolas,Jardinagem,2024-03-16,2026-03-16,IPCA,21,Sim,Vencido
+F07,CopaBem Distribuidora,Copa,2024-01-29,2026-01-28,IPCA,28,Sim,Vencido
+F08,LimpaTudo Atacado,Materiais de limpeza,2024-04-09,2026-04-09,IPCA,30,Sim,Vencido
+F09,Química Delta,Materiais de limpeza,2024-12-01,2026-12-01,IPCA,28,Sim,Vigente
+F10,Higiene Total Comércio,Materiais de limpeza,2025-01-25,2027-01-25,IGP-M,21,Sim,Vigente
+F11,Equipa Segurança do Trabalho,EPIs,2024-04-09,2026-04-09,IGP-M,30,Sim,Vencido
+F12,Malharia Serrana,Uniformes,2024-06-16,2026-06-16,IGP-M,21,Sim,Vencido
+F13,Manutec Materiais Elétricos,Manutenção,2024-09-01,2026-09-01,IGP-M,30,Sim,Vencido
+F14,Hidro Forte Comercial,Manutenção,2025-04-19,2027-04-19,IPCA,28,Sim,Vigente
+F15,Sanitas Hospitalar,Materiais de limpeza,2024-09-28,2026-09-28,IPCA,21,Sim,Vencido

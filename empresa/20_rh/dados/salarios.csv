@@ -1,0 +1,801 @@
+contrato_id,cargo,salario_base,adicional,motivo_adicional,salario_posto
+C001,Auxiliar de Limpeza,1920.0,0.0,,1920.0
+C001,Controlador de Acesso,2310.0,0.0,,2310.0
+C001,Recepcionista,2200.0,0.0,,2200.0
+C001,Técnico de Manutenção,3510.0,0.0,,3510.0
+C001,Jardineiro,2090.0,0.0,,2090.0
+C001,Copeira,1920.0,0.0,,1920.0
+C001,Encarregado,3180.0,477.0,gratificação de função 15%,3657.0
+C001,Supervisor,4610.0,0.0,,4610.0
+C002,Auxiliar de Limpeza,1580.0,650.0,insalubridade grau máximo,2230.0
+C002,Controlador de Acesso,1900.0,0.0,,1900.0
+C002,Recepcionista,1810.0,0.0,,1810.0
+C002,Técnico de Manutenção,2890.0,0.0,,2890.0
+C002,Jardineiro,1720.0,0.0,,1720.0
+C002,Copeira,1580.0,325.0,insalubridade grau médio,1905.0
+C002,Encarregado,2620.0,0.0,,2620.0
+C002,Supervisor,3790.0,0.0,,3790.0
+C003,Auxiliar de Limpeza,1710.0,0.0,,1710.0
+C003,Controlador de Acesso,2060.0,0.0,,2060.0
+C003,Recepcionista,1960.0,0.0,,1960.0
+C003,Técnico de Manutenção,3130.0,939.0,periculosidade 30%,4069.0
+C003,Jardineiro,1860.0,0.0,,1860.0
+C003,Copeira,1710.0,0.0,,1710.0
+C003,Encarregado,2840.0,426.0,gratificação de função 15%,3266.0
+C003,Supervisor,4110.0,0.0,,4110.0
+C004,Auxiliar de Limpeza,2030.0,0.0,,2030.0
+C004,Controlador de Acesso,2430.0,0.0,,2430.0
+C004,Recepcionista,2310.0,0.0,,2310.0
+C004,Técnico de Manutenção,3700.0,0.0,,3700.0
+C004,Jardineiro,2200.0,0.0,,2200.0
+C004,Copeira,2030.0,0.0,,2030.0
+C004,Encarregado,3360.0,504.0,gratificação de função 15%,3864.0
+C004,Supervisor,4860.0,0.0,,4860.0
+C005,Auxiliar de Limpeza,1930.0,0.0,,1930.0
+C005,Controlador de Acesso,2320.0,0.0,,2320.0
+C005,Recepcionista,2210.0,0.0,,2210.0
+C005,Técnico de Manutenção,3540.0,0.0,,3540.0
+C005,Jardineiro,2100.0,0.0,,2100.0
+C005,Copeira,1930.0,0.0,,1930.0
+C005,Encarregado,3210.0,0.0,,3210.0
+C005,Supervisor,4640.0,0.0,,4640.0
+C006,Auxiliar de Limpeza,2000.0,0.0,,2000.0
+C006,Controlador de Acesso,2400.0,0.0,,2400.0
+C006,Recepcionista,2290.0,0.0,,2290.0
+C006,Técnico de Manutenção,3660.0,0.0,,3660.0
+C006,Jardineiro,2170.0,0.0,,2170.0
+C006,Copeira,2000.0,0.0,,2000.0
+C006,Encarregado,3320.0,0.0,,3320.0
+C006,Supervisor,4800.0,0.0,,4800.0
+C007,Auxiliar de Limpeza,1830.0,0.0,,1830.0
+C007,Controlador de Acesso,2200.0,0.0,,2200.0
+C007,Recepcionista,2090.0,0.0,,2090.0
+C007,Técnico de Manutenção,3350.0,0.0,,3350.0
+C007,Jardineiro,1990.0,0.0,,1990.0
+C007,Copeira,1830.0,0.0,,1830.0
+C007,Encarregado,3030.0,0.0,,3030.0
+C007,Supervisor,4390.0,0.0,,4390.0
+C008,Auxiliar de Limpeza,1980.0,0.0,,1980.0
+C008,Controlador de Acesso,2380.0,0.0,,2380.0
+C008,Recepcionista,2270.0,0.0,,2270.0
+C008,Técnico de Manutenção,3620.0,0.0,,3620.0
+C008,Jardineiro,2150.0,0.0,,2150.0
+C008,Copeira,1980.0,0.0,,1980.0
+C008,Encarregado,3280.0,0.0,,3280.0
+C008,Supervisor,4760.0,0.0,,4760.0
+C009,Auxiliar de Limpeza,1780.0,0.0,,1780.0
+C009,Controlador de Acesso,2140.0,0.0,,2140.0
+C009,Recepcionista,2040.0,0.0,,2040.0
+C009,Técnico de Manutenção,3260.0,0.0,,3260.0
+C009,Jardineiro,1940.0,0.0,,1940.0
+C009,Copeira,1780.0,0.0,,1780.0
+C009,Encarregado,2950.0,0.0,,2950.0
+C009,Supervisor,4280.0,0.0,,4280.0
+C010,Auxiliar de Limpeza,1970.0,0.0,,1970.0
+C010,Controlador de Acesso,2370.0,0.0,,2370.0
+C010,Recepcionista,2250.0,0.0,,2250.0
+C010,Técnico de Manutenção,3610.0,0.0,,3610.0
+C010,Jardineiro,2140.0,0.0,,2140.0
+C010,Copeira,1970.0,0.0,,1970.0
+C010,Encarregado,3270.0,490.5,gratificação de função 15%,3760.5
+C010,Supervisor,4730.0,0.0,,4730.0
+C011,Auxiliar de Limpeza,1860.0,0.0,,1860.0
+C011,Controlador de Acesso,2230.0,0.0,,2230.0
+C011,Recepcionista,2120.0,0.0,,2120.0
+C011,Técnico de Manutenção,3400.0,1020.0,periculosidade 30%,4420.0
+C011,Jardineiro,2020.0,0.0,,2020.0
+C011,Copeira,1860.0,0.0,,1860.0
+C011,Encarregado,3080.0,462.0,gratificação de função 15%,3542.0
+C011,Supervisor,4460.0,0.0,,4460.0
+C012,Auxiliar de Limpeza,1700.0,650.0,insalubridade grau máximo,2350.0
+C012,Controlador de Acesso,2040.0,0.0,,2040.0
+C012,Recepcionista,1950.0,0.0,,1950.0
+C012,Técnico de Manutenção,3110.0,0.0,,3110.0
+C012,Jardineiro,1850.0,0.0,,1850.0
+C012,Copeira,1700.0,325.0,insalubridade grau médio,2025.0
+C012,Encarregado,2820.0,0.0,,2820.0
+C012,Supervisor,4090.0,0.0,,4090.0
+C013,Auxiliar de Limpeza,1870.0,0.0,,1870.0
+C013,Controlador de Acesso,2250.0,0.0,,2250.0
+C013,Recepcionista,2140.0,0.0,,2140.0
+C013,Técnico de Manutenção,3420.0,0.0,,3420.0
+C013,Jardineiro,2030.0,0.0,,2030.0
+C013,Copeira,1870.0,0.0,,1870.0
+C013,Encarregado,3100.0,465.0,gratificação de função 15%,3565.0
+C013,Supervisor,4490.0,0.0,,4490.0
+C014,Auxiliar de Limpeza,1920.0,0.0,,1920.0
+C014,Controlador de Acesso,2310.0,0.0,,2310.0
+C014,Recepcionista,2200.0,0.0,,2200.0
+C014,Técnico de Manutenção,3510.0,1053.0,periculosidade 30%,4563.0
+C014,Jardineiro,2090.0,0.0,,2090.0
+C014,Copeira,1920.0,0.0,,1920.0
+C014,Encarregado,3180.0,0.0,,3180.0
+C014,Supervisor,4610.0,0.0,,4610.0
+C015,Auxiliar de Limpeza,1850.0,0.0,,1850.0
+C015,Controlador de Acesso,2220.0,0.0,,2220.0
+C015,Recepcionista,2120.0,0.0,,2120.0
+C015,Técnico de Manutenção,3390.0,0.0,,3390.0
+C015,Jardineiro,2010.0,0.0,,2010.0
+C015,Copeira,1850.0,0.0,,1850.0
+C015,Encarregado,3070.0,0.0,,3070.0
+C015,Supervisor,4450.0,0.0,,4450.0
+C016,Auxiliar de Limpeza,1600.0,0.0,,1600.0
+C016,Controlador de Acesso,1920.0,0.0,,1920.0
+C016,Recepcionista,1830.0,0.0,,1830.0
+C016,Técnico de Manutenção,2930.0,0.0,,2930.0
+C016,Jardineiro,1740.0,0.0,,1740.0
+C016,Copeira,1600.0,0.0,,1600.0
+C016,Encarregado,2660.0,0.0,,2660.0
+C016,Supervisor,3850.0,0.0,,3850.0
+C017,Auxiliar de Limpeza,1970.0,0.0,,1970.0
+C017,Controlador de Acesso,2360.0,0.0,,2360.0
+C017,Recepcionista,2250.0,0.0,,2250.0
+C017,Técnico de Manutenção,3600.0,0.0,,3600.0
+C017,Jardineiro,2140.0,0.0,,2140.0
+C017,Copeira,1970.0,0.0,,1970.0
+C017,Encarregado,3260.0,0.0,,3260.0
+C017,Supervisor,4720.0,0.0,,4720.0
+C018,Auxiliar de Limpeza,1940.0,0.0,,1940.0
+C018,Controlador de Acesso,2330.0,0.0,,2330.0
+C018,Recepcionista,2220.0,0.0,,2220.0
+C018,Técnico de Manutenção,3550.0,0.0,,3550.0
+C018,Jardineiro,2110.0,0.0,,2110.0
+C018,Copeira,1940.0,0.0,,1940.0
+C018,Encarregado,3220.0,0.0,,3220.0
+C018,Supervisor,4660.0,0.0,,4660.0
+C019,Auxiliar de Limpeza,1890.0,650.0,insalubridade grau máximo,2540.0
+C019,Controlador de Acesso,2270.0,0.0,,2270.0
+C019,Recepcionista,2160.0,0.0,,2160.0
+C019,Técnico de Manutenção,3460.0,0.0,,3460.0
+C019,Jardineiro,2060.0,0.0,,2060.0
+C019,Copeira,1890.0,325.0,insalubridade grau médio,2215.0
+C019,Encarregado,3140.0,471.0,gratificação de função 15%,3611.0
+C019,Supervisor,4540.0,0.0,,4540.0
+C020,Auxiliar de Limpeza,1790.0,650.0,insalubridade grau máximo,2440.0
+C020,Controlador de Acesso,2140.0,0.0,,2140.0
+C020,Recepcionista,2040.0,0.0,,2040.0
+C020,Técnico de Manutenção,3270.0,0.0,,3270.0
+C020,Jardineiro,1940.0,0.0,,1940.0
+C020,Copeira,1790.0,325.0,insalubridade grau médio,2115.0
+C020,Encarregado,2960.0,0.0,,2960.0
+C020,Supervisor,4290.0,0.0,,4290.0
+C021,Auxiliar de Limpeza,1660.0,0.0,,1660.0
+C021,Controlador de Acesso,1990.0,0.0,,1990.0
+C021,Recepcionista,1900.0,0.0,,1900.0
+C021,Técnico de Manutenção,3040.0,912.0,periculosidade 30%,3952.0
+C021,Jardineiro,1800.0,0.0,,1800.0
+C021,Copeira,1660.0,0.0,,1660.0
+C021,Encarregado,2750.0,0.0,,2750.0
+C021,Supervisor,3990.0,0.0,,3990.0
+C022,Auxiliar de Limpeza,1810.0,0.0,,1810.0
+C022,Controlador de Acesso,2170.0,0.0,,2170.0
+C022,Recepcionista,2070.0,0.0,,2070.0
+C022,Técnico de Manutenção,3300.0,0.0,,3300.0
+C022,Jardineiro,1960.0,0.0,,1960.0
+C022,Copeira,1810.0,0.0,,1810.0
+C022,Encarregado,3000.0,0.0,,3000.0
+C022,Supervisor,4340.0,0.0,,4340.0
+C023,Auxiliar de Limpeza,1870.0,0.0,,1870.0
+C023,Controlador de Acesso,2240.0,0.0,,2240.0
+C023,Recepcionista,2140.0,0.0,,2140.0
+C023,Técnico de Manutenção,3420.0,0.0,,3420.0
+C023,Jardineiro,2030.0,0.0,,2030.0
+C023,Copeira,1870.0,0.0,,1870.0
+C023,Encarregado,3100.0,0.0,,3100.0
+C023,Supervisor,4490.0,0.0,,4490.0
+C024,Auxiliar de Limpeza,1860.0,0.0,,1860.0
+C024,Controlador de Acesso,2240.0,0.0,,2240.0
+C024,Recepcionista,2130.0,0.0,,2130.0
+C024,Técnico de Manutenção,3410.0,1023.0,periculosidade 30%,4433.0
+C024,Jardineiro,2020.0,0.0,,2020.0
+C024,Copeira,1860.0,0.0,,1860.0
+C024,Encarregado,3090.0,0.0,,3090.0
+C024,Supervisor,4470.0,0.0,,4470.0
+C025,Auxiliar de Limpeza,1900.0,0.0,,1900.0
+C025,Controlador de Acesso,2280.0,0.0,,2280.0
+C025,Recepcionista,2170.0,0.0,,2170.0
+C025,Técnico de Manutenção,3470.0,1041.0,periculosidade 30%,4511.0
+C025,Jardineiro,2060.0,0.0,,2060.0
+C025,Copeira,1900.0,0.0,,1900.0
+C025,Encarregado,3150.0,0.0,,3150.0
+C025,Supervisor,4560.0,0.0,,4560.0
+C026,Auxiliar de Limpeza,2000.0,0.0,,2000.0
+C026,Controlador de Acesso,2400.0,0.0,,2400.0
+C026,Recepcionista,2290.0,0.0,,2290.0
+C026,Técnico de Manutenção,3660.0,1098.0,periculosidade 30%,4758.0
+C026,Jardineiro,2170.0,0.0,,2170.0
+C026,Copeira,2000.0,0.0,,2000.0
+C026,Encarregado,3320.0,0.0,,3320.0
+C026,Supervisor,4810.0,0.0,,4810.0
+C027,Auxiliar de Limpeza,1580.0,0.0,,1580.0
+C027,Controlador de Acesso,1890.0,0.0,,1890.0
+C027,Recepcionista,1800.0,0.0,,1800.0
+C027,Técnico de Manutenção,2880.0,0.0,,2880.0
+C027,Jardineiro,1710.0,0.0,,1710.0
+C027,Copeira,1580.0,0.0,,1580.0
+C027,Encarregado,2610.0,0.0,,2610.0
+C027,Supervisor,3790.0,0.0,,3790.0
+C028,Auxiliar de Limpeza,1830.0,0.0,,1830.0
+C028,Controlador de Acesso,2200.0,0.0,,2200.0
+C028,Recepcionista,2090.0,0.0,,2090.0
+C028,Técnico de Manutenção,3350.0,0.0,,3350.0
+C028,Jardineiro,1990.0,0.0,,1990.0
+C028,Copeira,1830.0,0.0,,1830.0
+C028,Encarregado,3030.0,454.5,gratificação de função 15%,3484.5
+C028,Supervisor,4390.0,0.0,,4390.0
+C029,Auxiliar de Limpeza,2040.0,0.0,,2040.0
+C029,Controlador de Acesso,2450.0,0.0,,2450.0
+C029,Recepcionista,2330.0,0.0,,2330.0
+C029,Técnico de Manutenção,3730.0,1119.0,periculosidade 30%,4849.0
+C029,Jardineiro,2210.0,0.0,,2210.0
+C029,Copeira,2040.0,0.0,,2040.0
+C029,Encarregado,3380.0,507.0,gratificação de função 15%,3887.0
+C029,Supervisor,4890.0,0.0,,4890.0
+C030,Auxiliar de Limpeza,1920.0,0.0,,1920.0
+C030,Controlador de Acesso,2300.0,0.0,,2300.0
+C030,Recepcionista,2190.0,0.0,,2190.0
+C030,Técnico de Manutenção,3510.0,1053.0,periculosidade 30%,4563.0
+C030,Jardineiro,2080.0,0.0,,2080.0
+C030,Copeira,1920.0,0.0,,1920.0
+C030,Encarregado,3180.0,0.0,,3180.0
+C030,Supervisor,4610.0,0.0,,4610.0
+C031,Auxiliar de Limpeza,1770.0,0.0,,1770.0
+C031,Controlador de Acesso,2130.0,0.0,,2130.0
+C031,Recepcionista,2020.0,0.0,,2020.0
+C031,Técnico de Manutenção,3240.0,0.0,,3240.0
+C031,Jardineiro,1920.0,0.0,,1920.0
+C031,Copeira,1770.0,0.0,,1770.0
+C031,Encarregado,2940.0,0.0,,2940.0
+C031,Supervisor,4250.0,0.0,,4250.0
+C032,Auxiliar de Limpeza,1650.0,0.0,,1650.0
+C032,Controlador de Acesso,1980.0,0.0,,1980.0
+C032,Recepcionista,1890.0,0.0,,1890.0
+C032,Técnico de Manutenção,3020.0,0.0,,3020.0
+C032,Jardineiro,1790.0,0.0,,1790.0
+C032,Copeira,1650.0,0.0,,1650.0
+C032,Encarregado,2740.0,0.0,,2740.0
+C032,Supervisor,3970.0,0.0,,3970.0
+C033,Auxiliar de Limpeza,1840.0,0.0,,1840.0
+C033,Controlador de Acesso,2210.0,0.0,,2210.0
+C033,Recepcionista,2110.0,0.0,,2110.0
+C033,Técnico de Manutenção,3370.0,0.0,,3370.0
+C033,Jardineiro,2000.0,0.0,,2000.0
+C033,Copeira,1840.0,0.0,,1840.0
+C033,Encarregado,3050.0,0.0,,3050.0
+C033,Supervisor,4420.0,0.0,,4420.0
+C034,Auxiliar de Limpeza,1900.0,0.0,,1900.0
+C034,Controlador de Acesso,2280.0,0.0,,2280.0
+C034,Recepcionista,2170.0,0.0,,2170.0
+C034,Técnico de Manutenção,3470.0,0.0,,3470.0
+C034,Jardineiro,2060.0,0.0,,2060.0
+C034,Copeira,1900.0,0.0,,1900.0
+C034,Encarregado,3140.0,0.0,,3140.0
+C034,Supervisor,4550.0,0.0,,4550.0
+C035,Auxiliar de Limpeza,1580.0,0.0,,1580.0
+C035,Controlador de Acesso,1890.0,0.0,,1890.0
+C035,Recepcionista,1800.0,0.0,,1800.0
+C035,Técnico de Manutenção,2880.0,0.0,,2880.0
+C035,Jardineiro,1710.0,0.0,,1710.0
+C035,Copeira,1580.0,0.0,,1580.0
+C035,Encarregado,2610.0,0.0,,2610.0
+C035,Supervisor,3780.0,0.0,,3780.0
+C036,Auxiliar de Limpeza,1840.0,0.0,,1840.0
+C036,Controlador de Acesso,2200.0,0.0,,2200.0
+C036,Recepcionista,2100.0,0.0,,2100.0
+C036,Técnico de Manutenção,3360.0,0.0,,3360.0
+C036,Jardineiro,1990.0,0.0,,1990.0
+C036,Copeira,1840.0,0.0,,1840.0
+C036,Encarregado,3040.0,0.0,,3040.0
+C036,Supervisor,4410.0,0.0,,4410.0
+C037,Auxiliar de Limpeza,1890.0,0.0,,1890.0
+C037,Controlador de Acesso,2270.0,0.0,,2270.0
+C037,Recepcionista,2160.0,0.0,,2160.0
+C037,Técnico de Manutenção,3450.0,0.0,,3450.0
+C037,Jardineiro,2050.0,0.0,,2050.0
+C037,Copeira,1890.0,0.0,,1890.0
+C037,Encarregado,3130.0,469.5,gratificação de função 15%,3599.5
+C037,Supervisor,4530.0,0.0,,4530.0
+C038,Auxiliar de Limpeza,2020.0,0.0,,2020.0
+C038,Controlador de Acesso,2420.0,0.0,,2420.0
+C038,Recepcionista,2310.0,0.0,,2310.0
+C038,Técnico de Manutenção,3690.0,0.0,,3690.0
+C038,Jardineiro,2190.0,0.0,,2190.0
+C038,Copeira,2020.0,0.0,,2020.0
+C038,Encarregado,3350.0,502.5,gratificação de função 15%,3852.5
+C038,Supervisor,4850.0,0.0,,4850.0
+C039,Auxiliar de Limpeza,1910.0,0.0,,1910.0
+C039,Controlador de Acesso,2290.0,0.0,,2290.0
+C039,Recepcionista,2180.0,0.0,,2180.0
+C039,Técnico de Manutenção,3480.0,0.0,,3480.0
+C039,Jardineiro,2070.0,0.0,,2070.0
+C039,Copeira,1910.0,0.0,,1910.0
+C039,Encarregado,3160.0,0.0,,3160.0
+C039,Supervisor,4570.0,0.0,,4570.0
+C040,Auxiliar de Limpeza,1940.0,0.0,,1940.0
+C040,Controlador de Acesso,2330.0,0.0,,2330.0
+C040,Recepcionista,2220.0,0.0,,2220.0
+C040,Técnico de Manutenção,3550.0,1065.0,periculosidade 30%,4615.0
+C040,Jardineiro,2100.0,0.0,,2100.0
+C040,Copeira,1940.0,0.0,,1940.0
+C040,Encarregado,3210.0,481.5,gratificação de função 15%,3691.5
+C040,Supervisor,4650.0,0.0,,4650.0
+C041,Auxiliar de Limpeza,1860.0,0.0,,1860.0
+C041,Controlador de Acesso,2230.0,0.0,,2230.0
+C041,Recepcionista,2130.0,0.0,,2130.0
+C041,Técnico de Manutenção,3400.0,0.0,,3400.0
+C041,Jardineiro,2020.0,0.0,,2020.0
+C041,Copeira,1860.0,0.0,,1860.0
+C041,Encarregado,3080.0,0.0,,3080.0
+C041,Supervisor,4460.0,0.0,,4460.0
+C042,Auxiliar de Limpeza,1780.0,0.0,,1780.0
+C042,Controlador de Acesso,2130.0,0.0,,2130.0
+C042,Recepcionista,2030.0,0.0,,2030.0
+C042,Técnico de Manutenção,3250.0,0.0,,3250.0
+C042,Jardineiro,1930.0,0.0,,1930.0
+C042,Copeira,1780.0,0.0,,1780.0
+C042,Encarregado,2940.0,0.0,,2940.0
+C042,Supervisor,4260.0,0.0,,4260.0
+C043,Auxiliar de Limpeza,1600.0,0.0,,1600.0
+C043,Controlador de Acesso,1920.0,0.0,,1920.0
+C043,Recepcionista,1830.0,0.0,,1830.0
+C043,Técnico de Manutenção,2930.0,0.0,,2930.0
+C043,Jardineiro,1740.0,0.0,,1740.0
+C043,Copeira,1600.0,0.0,,1600.0
+C043,Encarregado,2660.0,0.0,,2660.0
+C043,Supervisor,3850.0,0.0,,3850.0
+C044,Auxiliar de Limpeza,1760.0,0.0,,1760.0
+C044,Controlador de Acesso,2120.0,0.0,,2120.0
+C044,Recepcionista,2010.0,0.0,,2010.0
+C044,Técnico de Manutenção,3220.0,0.0,,3220.0
+C044,Jardineiro,1910.0,0.0,,1910.0
+C044,Copeira,1760.0,0.0,,1760.0
+C044,Encarregado,2920.0,0.0,,2920.0
+C044,Supervisor,4230.0,0.0,,4230.0
+C045,Auxiliar de Limpeza,2040.0,0.0,,2040.0
+C045,Controlador de Acesso,2450.0,0.0,,2450.0
+C045,Recepcionista,2330.0,0.0,,2330.0
+C045,Técnico de Manutenção,3730.0,0.0,,3730.0
+C045,Jardineiro,2220.0,0.0,,2220.0
+C045,Copeira,2040.0,0.0,,2040.0
+C045,Encarregado,3380.0,0.0,,3380.0
+C045,Supervisor,4900.0,0.0,,4900.0
+C046,Auxiliar de Limpeza,1700.0,0.0,,1700.0
+C046,Controlador de Acesso,2040.0,0.0,,2040.0
+C046,Recepcionista,1940.0,0.0,,1940.0
+C046,Técnico de Manutenção,3110.0,0.0,,3110.0
+C046,Jardineiro,1850.0,0.0,,1850.0
+C046,Copeira,1700.0,0.0,,1700.0
+C046,Encarregado,2820.0,0.0,,2820.0
+C046,Supervisor,4080.0,0.0,,4080.0
+C047,Auxiliar de Limpeza,1820.0,0.0,,1820.0
+C047,Controlador de Acesso,2180.0,0.0,,2180.0
+C047,Recepcionista,2080.0,0.0,,2080.0
+C047,Técnico de Manutenção,3330.0,0.0,,3330.0
+C047,Jardineiro,1980.0,0.0,,1980.0
+C047,Copeira,1820.0,0.0,,1820.0
+C047,Encarregado,3020.0,453.0,gratificação de função 15%,3473.0
+C047,Supervisor,4370.0,0.0,,4370.0
+C048,Auxiliar de Limpeza,1860.0,0.0,,1860.0
+C048,Controlador de Acesso,2230.0,0.0,,2230.0
+C048,Recepcionista,2130.0,0.0,,2130.0
+C048,Técnico de Manutenção,3400.0,0.0,,3400.0
+C048,Jardineiro,2020.0,0.0,,2020.0
+C048,Copeira,1860.0,0.0,,1860.0
+C048,Encarregado,3080.0,462.0,gratificação de função 15%,3542.0
+C048,Supervisor,4460.0,0.0,,4460.0
+C049,Auxiliar de Limpeza,1930.0,0.0,,1930.0
+C049,Controlador de Acesso,2320.0,0.0,,2320.0
+C049,Recepcionista,2210.0,0.0,,2210.0
+C049,Técnico de Manutenção,3530.0,1059.0,periculosidade 30%,4589.0
+C049,Jardineiro,2100.0,0.0,,2100.0
+C049,Copeira,1930.0,0.0,,1930.0
+C049,Encarregado,3200.0,0.0,,3200.0
+C049,Supervisor,4630.0,0.0,,4630.0
+C050,Auxiliar de Limpeza,1850.0,0.0,,1850.0
+C050,Controlador de Acesso,2220.0,0.0,,2220.0
+C050,Recepcionista,2120.0,0.0,,2120.0
+C050,Técnico de Manutenção,3380.0,0.0,,3380.0
+C050,Jardineiro,2010.0,0.0,,2010.0
+C050,Copeira,1850.0,0.0,,1850.0
+C050,Encarregado,3070.0,0.0,,3070.0
+C050,Supervisor,4440.0,0.0,,4440.0
+C051,Auxiliar de Limpeza,1830.0,0.0,,1830.0
+C051,Controlador de Acesso,2190.0,0.0,,2190.0
+C051,Recepcionista,2090.0,0.0,,2090.0
+C051,Técnico de Manutenção,3340.0,0.0,,3340.0
+C051,Jardineiro,1980.0,0.0,,1980.0
+C051,Copeira,1830.0,0.0,,1830.0
+C051,Encarregado,3020.0,0.0,,3020.0
+C051,Supervisor,4380.0,0.0,,4380.0
+C052,Auxiliar de Limpeza,1910.0,0.0,,1910.0
+C052,Controlador de Acesso,2290.0,0.0,,2290.0
+C052,Recepcionista,2180.0,0.0,,2180.0
+C052,Técnico de Manutenção,3490.0,0.0,,3490.0
+C052,Jardineiro,2070.0,0.0,,2070.0
+C052,Copeira,1910.0,0.0,,1910.0
+C052,Encarregado,3160.0,474.0,gratificação de função 15%,3634.0
+C052,Supervisor,4580.0,0.0,,4580.0
+C053,Auxiliar de Limpeza,1770.0,0.0,,1770.0
+C053,Controlador de Acesso,2120.0,0.0,,2120.0
+C053,Recepcionista,2020.0,0.0,,2020.0
+C053,Técnico de Manutenção,3230.0,0.0,,3230.0
+C053,Jardineiro,1920.0,0.0,,1920.0
+C053,Copeira,1770.0,0.0,,1770.0
+C053,Encarregado,2930.0,439.5,gratificação de função 15%,3369.5
+C053,Supervisor,4240.0,0.0,,4240.0
+C054,Auxiliar de Limpeza,1790.0,0.0,,1790.0
+C054,Controlador de Acesso,2140.0,0.0,,2140.0
+C054,Recepcionista,2040.0,0.0,,2040.0
+C054,Técnico de Manutenção,3270.0,0.0,,3270.0
+C054,Jardineiro,1940.0,0.0,,1940.0
+C054,Copeira,1790.0,0.0,,1790.0
+C054,Encarregado,2960.0,0.0,,2960.0
+C054,Supervisor,4290.0,0.0,,4290.0
+C055,Auxiliar de Limpeza,1790.0,0.0,,1790.0
+C055,Controlador de Acesso,2150.0,0.0,,2150.0
+C055,Recepcionista,2050.0,0.0,,2050.0
+C055,Técnico de Manutenção,3270.0,981.0,periculosidade 30%,4251.0
+C055,Jardineiro,1940.0,0.0,,1940.0
+C055,Copeira,1790.0,0.0,,1790.0
+C055,Encarregado,2970.0,0.0,,2970.0
+C055,Supervisor,4300.0,0.0,,4300.0
+C056,Auxiliar de Limpeza,1900.0,0.0,,1900.0
+C056,Controlador de Acesso,2280.0,0.0,,2280.0
+C056,Recepcionista,2170.0,0.0,,2170.0
+C056,Técnico de Manutenção,3470.0,1041.0,periculosidade 30%,4511.0
+C056,Jardineiro,2060.0,0.0,,2060.0
+C056,Copeira,1900.0,0.0,,1900.0
+C056,Encarregado,3140.0,471.0,gratificação de função 15%,3611.0
+C056,Supervisor,4550.0,0.0,,4550.0
+C057,Auxiliar de Limpeza,1860.0,0.0,,1860.0
+C057,Controlador de Acesso,2230.0,0.0,,2230.0
+C057,Recepcionista,2120.0,0.0,,2120.0
+C057,Técnico de Manutenção,3400.0,0.0,,3400.0
+C057,Jardineiro,2020.0,0.0,,2020.0
+C057,Copeira,1860.0,0.0,,1860.0
+C057,Encarregado,3080.0,0.0,,3080.0
+C057,Supervisor,4460.0,0.0,,4460.0
+C058,Auxiliar de Limpeza,1780.0,0.0,,1780.0
+C058,Controlador de Acesso,2130.0,0.0,,2130.0
+C058,Recepcionista,2030.0,0.0,,2030.0
+C058,Técnico de Manutenção,3250.0,975.0,periculosidade 30%,4225.0
+C058,Jardineiro,1930.0,0.0,,1930.0
+C058,Copeira,1780.0,0.0,,1780.0
+C058,Encarregado,2950.0,0.0,,2950.0
+C058,Supervisor,4270.0,0.0,,4270.0
+C059,Auxiliar de Limpeza,1970.0,0.0,,1970.0
+C059,Controlador de Acesso,2360.0,0.0,,2360.0
+C059,Recepcionista,2250.0,0.0,,2250.0
+C059,Técnico de Manutenção,3600.0,1080.0,periculosidade 30%,4680.0
+C059,Jardineiro,2140.0,0.0,,2140.0
+C059,Copeira,1970.0,0.0,,1970.0
+C059,Encarregado,3260.0,0.0,,3260.0
+C059,Supervisor,4720.0,0.0,,4720.0
+C060,Auxiliar de Limpeza,1870.0,0.0,,1870.0
+C060,Controlador de Acesso,2240.0,0.0,,2240.0
+C060,Recepcionista,2130.0,0.0,,2130.0
+C060,Técnico de Manutenção,3410.0,0.0,,3410.0
+C060,Jardineiro,2030.0,0.0,,2030.0
+C060,Copeira,1870.0,0.0,,1870.0
+C060,Encarregado,3090.0,0.0,,3090.0
+C060,Supervisor,4480.0,0.0,,4480.0
+C061,Auxiliar de Limpeza,1990.0,0.0,,1990.0
+C061,Controlador de Acesso,2390.0,0.0,,2390.0
+C061,Recepcionista,2280.0,0.0,,2280.0
+C061,Técnico de Manutenção,3640.0,0.0,,3640.0
+C061,Jardineiro,2160.0,0.0,,2160.0
+C061,Copeira,1990.0,0.0,,1990.0
+C061,Encarregado,3300.0,0.0,,3300.0
+C061,Supervisor,4780.0,0.0,,4780.0
+C062,Auxiliar de Limpeza,1940.0,0.0,,1940.0
+C062,Controlador de Acesso,2330.0,0.0,,2330.0
+C062,Recepcionista,2210.0,0.0,,2210.0
+C062,Técnico de Manutenção,3540.0,0.0,,3540.0
+C062,Jardineiro,2100.0,0.0,,2100.0
+C062,Copeira,1940.0,0.0,,1940.0
+C062,Encarregado,3210.0,481.5,gratificação de função 15%,3691.5
+C062,Supervisor,4650.0,0.0,,4650.0
+C063,Auxiliar de Limpeza,1650.0,0.0,,1650.0
+C063,Controlador de Acesso,1980.0,0.0,,1980.0
+C063,Recepcionista,1880.0,0.0,,1880.0
+C063,Técnico de Manutenção,3010.0,0.0,,3010.0
+C063,Jardineiro,1790.0,0.0,,1790.0
+C063,Copeira,1650.0,0.0,,1650.0
+C063,Encarregado,2730.0,0.0,,2730.0
+C063,Supervisor,3960.0,0.0,,3960.0
+C064,Auxiliar de Limpeza,2070.0,0.0,,2070.0
+C064,Controlador de Acesso,2480.0,0.0,,2480.0
+C064,Recepcionista,2360.0,0.0,,2360.0
+C064,Técnico de Manutenção,3780.0,1134.0,periculosidade 30%,4914.0
+C064,Jardineiro,2250.0,0.0,,2250.0
+C064,Copeira,2070.0,0.0,,2070.0
+C064,Encarregado,3430.0,514.5,gratificação de função 15%,3944.5
+C064,Supervisor,4970.0,0.0,,4970.0
+C065,Auxiliar de Limpeza,1990.0,0.0,,1990.0
+C065,Controlador de Acesso,2390.0,0.0,,2390.0
+C065,Recepcionista,2270.0,0.0,,2270.0
+C065,Técnico de Manutenção,3640.0,0.0,,3640.0
+C065,Jardineiro,2160.0,0.0,,2160.0
+C065,Copeira,1990.0,0.0,,1990.0
+C065,Encarregado,3300.0,0.0,,3300.0
+C065,Supervisor,4780.0,0.0,,4780.0
+C066,Auxiliar de Limpeza,1960.0,0.0,,1960.0
+C066,Controlador de Acesso,2360.0,0.0,,2360.0
+C066,Recepcionista,2240.0,0.0,,2240.0
+C066,Técnico de Manutenção,3590.0,0.0,,3590.0
+C066,Jardineiro,2130.0,0.0,,2130.0
+C066,Copeira,1960.0,0.0,,1960.0
+C066,Encarregado,3250.0,0.0,,3250.0
+C066,Supervisor,4710.0,0.0,,4710.0
+C067,Auxiliar de Limpeza,1940.0,0.0,,1940.0
+C067,Controlador de Acesso,2330.0,0.0,,2330.0
+C067,Recepcionista,2220.0,0.0,,2220.0
+C067,Técnico de Manutenção,3550.0,0.0,,3550.0
+C067,Jardineiro,2110.0,0.0,,2110.0
+C067,Copeira,1940.0,0.0,,1940.0
+C067,Encarregado,3220.0,0.0,,3220.0
+C067,Supervisor,4670.0,0.0,,4670.0
+C068,Auxiliar de Limpeza,1840.0,650.0,insalubridade grau máximo,2490.0
+C068,Controlador de Acesso,2210.0,0.0,,2210.0
+C068,Recepcionista,2100.0,0.0,,2100.0
+C068,Técnico de Manutenção,3360.0,0.0,,3360.0
+C068,Jardineiro,2000.0,0.0,,2000.0
+C068,Copeira,1840.0,325.0,insalubridade grau médio,2165.0
+C068,Encarregado,3050.0,0.0,,3050.0
+C068,Supervisor,4410.0,0.0,,4410.0
+C069,Auxiliar de Limpeza,1910.0,650.0,insalubridade grau máximo,2560.0
+C069,Controlador de Acesso,2290.0,0.0,,2290.0
+C069,Recepcionista,2180.0,0.0,,2180.0
+C069,Técnico de Manutenção,3490.0,0.0,,3490.0
+C069,Jardineiro,2070.0,0.0,,2070.0
+C069,Copeira,1910.0,325.0,insalubridade grau médio,2235.0
+C069,Encarregado,3160.0,474.0,gratificação de função 15%,3634.0
+C069,Supervisor,4580.0,0.0,,4580.0
+C070,Auxiliar de Limpeza,1830.0,0.0,,1830.0
+C070,Controlador de Acesso,2200.0,0.0,,2200.0
+C070,Recepcionista,2090.0,0.0,,2090.0
+C070,Técnico de Manutenção,3350.0,0.0,,3350.0
+C070,Jardineiro,1990.0,0.0,,1990.0
+C070,Copeira,1830.0,0.0,,1830.0
+C070,Encarregado,3030.0,0.0,,3030.0
+C070,Supervisor,4390.0,0.0,,4390.0
+C071,Auxiliar de Limpeza,1970.0,0.0,,1970.0
+C071,Controlador de Acesso,2370.0,0.0,,2370.0
+C071,Recepcionista,2250.0,0.0,,2250.0
+C071,Técnico de Manutenção,3600.0,0.0,,3600.0
+C071,Jardineiro,2140.0,0.0,,2140.0
+C071,Copeira,1970.0,0.0,,1970.0
+C071,Encarregado,3270.0,0.0,,3270.0
+C071,Supervisor,4730.0,0.0,,4730.0
+C072,Auxiliar de Limpeza,1830.0,0.0,,1830.0
+C072,Controlador de Acesso,2190.0,0.0,,2190.0
+C072,Recepcionista,2090.0,0.0,,2090.0
+C072,Técnico de Manutenção,3340.0,1002.0,periculosidade 30%,4342.0
+C072,Jardineiro,1990.0,0.0,,1990.0
+C072,Copeira,1830.0,0.0,,1830.0
+C072,Encarregado,3030.0,0.0,,3030.0
+C072,Supervisor,4390.0,0.0,,4390.0
+C073,Auxiliar de Limpeza,1910.0,0.0,,1910.0
+C073,Controlador de Acesso,2290.0,0.0,,2290.0
+C073,Recepcionista,2180.0,0.0,,2180.0
+C073,Técnico de Manutenção,3490.0,0.0,,3490.0
+C073,Jardineiro,2070.0,0.0,,2070.0
+C073,Copeira,1910.0,0.0,,1910.0
+C073,Encarregado,3160.0,0.0,,3160.0
+C073,Supervisor,4580.0,0.0,,4580.0
+C074,Auxiliar de Limpeza,1810.0,0.0,,1810.0
+C074,Controlador de Acesso,2170.0,0.0,,2170.0
+C074,Recepcionista,2060.0,0.0,,2060.0
+C074,Técnico de Manutenção,3300.0,0.0,,3300.0
+C074,Jardineiro,1960.0,0.0,,1960.0
+C074,Copeira,1810.0,0.0,,1810.0
+C074,Encarregado,2990.0,448.5,gratificação de função 15%,3438.5
+C074,Supervisor,4330.0,0.0,,4330.0
+C075,Auxiliar de Limpeza,1910.0,0.0,,1910.0
+C075,Controlador de Acesso,2290.0,0.0,,2290.0
+C075,Recepcionista,2180.0,0.0,,2180.0
+C075,Técnico de Manutenção,3490.0,0.0,,3490.0
+C075,Jardineiro,2070.0,0.0,,2070.0
+C075,Copeira,1910.0,0.0,,1910.0
+C075,Encarregado,3160.0,0.0,,3160.0
+C075,Supervisor,4580.0,0.0,,4580.0
+C076,Auxiliar de Limpeza,1840.0,0.0,,1840.0
+C076,Controlador de Acesso,2210.0,0.0,,2210.0
+C076,Recepcionista,2110.0,0.0,,2110.0
+C076,Técnico de Manutenção,3370.0,0.0,,3370.0
+C076,Jardineiro,2000.0,0.0,,2000.0
+C076,Copeira,1840.0,0.0,,1840.0
+C076,Encarregado,3050.0,0.0,,3050.0
+C076,Supervisor,4420.0,0.0,,4420.0
+C077,Auxiliar de Limpeza,1580.0,0.0,,1580.0
+C077,Controlador de Acesso,1890.0,0.0,,1890.0
+C077,Recepcionista,1800.0,0.0,,1800.0
+C077,Técnico de Manutenção,2880.0,0.0,,2880.0
+C077,Jardineiro,1710.0,0.0,,1710.0
+C077,Copeira,1580.0,0.0,,1580.0
+C077,Encarregado,2610.0,0.0,,2610.0
+C077,Supervisor,3780.0,0.0,,3780.0
+C078,Auxiliar de Limpeza,2020.0,0.0,,2020.0
+C078,Controlador de Acesso,2430.0,0.0,,2430.0
+C078,Recepcionista,2310.0,0.0,,2310.0
+C078,Técnico de Manutenção,3700.0,1110.0,periculosidade 30%,4810.0
+C078,Jardineiro,2200.0,0.0,,2200.0
+C078,Copeira,2020.0,0.0,,2020.0
+C078,Encarregado,3350.0,0.0,,3350.0
+C078,Supervisor,4860.0,0.0,,4860.0
+C079,Auxiliar de Limpeza,1890.0,0.0,,1890.0
+C079,Controlador de Acesso,2270.0,0.0,,2270.0
+C079,Recepcionista,2160.0,0.0,,2160.0
+C079,Técnico de Manutenção,3460.0,0.0,,3460.0
+C079,Jardineiro,2060.0,0.0,,2060.0
+C079,Copeira,1890.0,0.0,,1890.0
+C079,Encarregado,3140.0,471.0,gratificação de função 15%,3611.0
+C079,Supervisor,4550.0,0.0,,4550.0
+C080,Auxiliar de Limpeza,1890.0,0.0,,1890.0
+C080,Controlador de Acesso,2270.0,0.0,,2270.0
+C080,Recepcionista,2160.0,0.0,,2160.0
+C080,Técnico de Manutenção,3460.0,0.0,,3460.0
+C080,Jardineiro,2050.0,0.0,,2050.0
+C080,Copeira,1890.0,0.0,,1890.0
+C080,Encarregado,3130.0,469.5,gratificação de função 15%,3599.5
+C080,Supervisor,4540.0,0.0,,4540.0
+C081,Auxiliar de Limpeza,1990.0,650.0,insalubridade grau máximo,2640.0
+C081,Controlador de Acesso,2390.0,0.0,,2390.0
+C081,Recepcionista,2280.0,0.0,,2280.0
+C081,Técnico de Manutenção,3640.0,0.0,,3640.0
+C081,Jardineiro,2160.0,0.0,,2160.0
+C081,Copeira,1990.0,325.0,insalubridade grau médio,2315.0
+C081,Encarregado,3300.0,0.0,,3300.0
+C081,Supervisor,4780.0,0.0,,4780.0
+C082,Auxiliar de Limpeza,1910.0,0.0,,1910.0
+C082,Controlador de Acesso,2290.0,0.0,,2290.0
+C082,Recepcionista,2180.0,0.0,,2180.0
+C082,Técnico de Manutenção,3490.0,0.0,,3490.0
+C082,Jardineiro,2070.0,0.0,,2070.0
+C082,Copeira,1910.0,0.0,,1910.0
+C082,Encarregado,3170.0,0.0,,3170.0
+C082,Supervisor,4580.0,0.0,,4580.0
+C083,Auxiliar de Limpeza,1960.0,0.0,,1960.0
+C083,Controlador de Acesso,2350.0,0.0,,2350.0
+C083,Recepcionista,2230.0,0.0,,2230.0
+C083,Técnico de Manutenção,3570.0,0.0,,3570.0
+C083,Jardineiro,2120.0,0.0,,2120.0
+C083,Copeira,1960.0,0.0,,1960.0
+C083,Encarregado,3240.0,486.0,gratificação de função 15%,3726.0
+C083,Supervisor,4690.0,0.0,,4690.0
+C084,Auxiliar de Limpeza,1770.0,0.0,,1770.0
+C084,Controlador de Acesso,2120.0,0.0,,2120.0
+C084,Recepcionista,2020.0,0.0,,2020.0
+C084,Técnico de Manutenção,3230.0,0.0,,3230.0
+C084,Jardineiro,1920.0,0.0,,1920.0
+C084,Copeira,1770.0,0.0,,1770.0
+C084,Encarregado,2930.0,0.0,,2930.0
+C084,Supervisor,4240.0,0.0,,4240.0
+C085,Auxiliar de Limpeza,1980.0,650.0,insalubridade grau máximo,2630.0
+C085,Controlador de Acesso,2370.0,0.0,,2370.0
+C085,Recepcionista,2260.0,0.0,,2260.0
+C085,Técnico de Manutenção,3610.0,0.0,,3610.0
+C085,Jardineiro,2150.0,0.0,,2150.0
+C085,Copeira,1980.0,325.0,insalubridade grau médio,2305.0
+C085,Encarregado,3270.0,0.0,,3270.0
+C085,Supervisor,4740.0,0.0,,4740.0
+C086,Auxiliar de Limpeza,1580.0,0.0,,1580.0
+C086,Controlador de Acesso,1900.0,0.0,,1900.0
+C086,Recepcionista,1810.0,0.0,,1810.0
+C086,Técnico de Manutenção,2900.0,0.0,,2900.0
+C086,Jardineiro,1720.0,0.0,,1720.0
+C086,Copeira,1580.0,0.0,,1580.0
+C086,Encarregado,2620.0,0.0,,2620.0
+C086,Supervisor,3800.0,0.0,,3800.0
+C087,Auxiliar de Limpeza,1960.0,0.0,,1960.0
+C087,Controlador de Acesso,2350.0,0.0,,2350.0
+C087,Recepcionista,2240.0,0.0,,2240.0
+C087,Técnico de Manutenção,3580.0,0.0,,3580.0
+C087,Jardineiro,2130.0,0.0,,2130.0
+C087,Copeira,1960.0,0.0,,1960.0
+C087,Encarregado,3250.0,0.0,,3250.0
+C087,Supervisor,4700.0,0.0,,4700.0
+C088,Auxiliar de Limpeza,1730.0,0.0,,1730.0
+C088,Controlador de Acesso,2080.0,0.0,,2080.0
+C088,Recepcionista,1980.0,0.0,,1980.0
+C088,Técnico de Manutenção,3170.0,951.0,periculosidade 30%,4121.0
+C088,Jardineiro,1880.0,0.0,,1880.0
+C088,Copeira,1730.0,0.0,,1730.0
+C088,Encarregado,2870.0,430.5,gratificação de função 15%,3300.5
+C088,Supervisor,4160.0,0.0,,4160.0
+C089,Auxiliar de Limpeza,1970.0,0.0,,1970.0
+C089,Controlador de Acesso,2360.0,0.0,,2360.0
+C089,Recepcionista,2250.0,0.0,,2250.0
+C089,Técnico de Manutenção,3600.0,1080.0,periculosidade 30%,4680.0
+C089,Jardineiro,2140.0,0.0,,2140.0
+C089,Copeira,1970.0,0.0,,1970.0
+C089,Encarregado,3260.0,0.0,,3260.0
+C089,Supervisor,4730.0,0.0,,4730.0
+C090,Auxiliar de Limpeza,2000.0,0.0,,2000.0
+C090,Controlador de Acesso,2410.0,0.0,,2410.0
+C090,Recepcionista,2290.0,0.0,,2290.0
+C090,Técnico de Manutenção,3670.0,0.0,,3670.0
+C090,Jardineiro,2180.0,0.0,,2180.0
+C090,Copeira,2000.0,0.0,,2000.0
+C090,Encarregado,3320.0,0.0,,3320.0
+C090,Supervisor,4810.0,0.0,,4810.0
+C091,Auxiliar de Limpeza,1760.0,0.0,,1760.0
+C091,Controlador de Acesso,2110.0,0.0,,2110.0
+C091,Recepcionista,2010.0,0.0,,2010.0
+C091,Técnico de Manutenção,3210.0,963.0,periculosidade 30%,4173.0
+C091,Jardineiro,1910.0,0.0,,1910.0
+C091,Copeira,1760.0,0.0,,1760.0
+C091,Encarregado,2910.0,0.0,,2910.0
+C091,Supervisor,4210.0,0.0,,4210.0
+C092,Auxiliar de Limpeza,1830.0,0.0,,1830.0
+C092,Controlador de Acesso,2200.0,0.0,,2200.0
+C092,Recepcionista,2090.0,0.0,,2090.0
+C092,Técnico de Manutenção,3350.0,0.0,,3350.0
+C092,Jardineiro,1990.0,0.0,,1990.0
+C092,Copeira,1830.0,0.0,,1830.0
+C092,Encarregado,3030.0,0.0,,3030.0
+C092,Supervisor,4390.0,0.0,,4390.0
+C093,Auxiliar de Limpeza,1700.0,0.0,,1700.0
+C093,Controlador de Acesso,2040.0,0.0,,2040.0
+C093,Recepcionista,1940.0,0.0,,1940.0
+C093,Técnico de Manutenção,3110.0,933.0,periculosidade 30%,4043.0
+C093,Jardineiro,1850.0,0.0,,1850.0
+C093,Copeira,1700.0,0.0,,1700.0
+C093,Encarregado,2820.0,423.0,gratificação de função 15%,3243.0
+C093,Supervisor,4080.0,0.0,,4080.0
+C094,Auxiliar de Limpeza,1840.0,0.0,,1840.0
+C094,Controlador de Acesso,2200.0,0.0,,2200.0
+C094,Recepcionista,2100.0,0.0,,2100.0
+C094,Técnico de Manutenção,3360.0,0.0,,3360.0
+C094,Jardineiro,1990.0,0.0,,1990.0
+C094,Copeira,1840.0,0.0,,1840.0
+C094,Encarregado,3040.0,456.0,gratificação de função 15%,3496.0
+C094,Supervisor,4410.0,0.0,,4410.0
+C095,Auxiliar de Limpeza,1970.0,0.0,,1970.0
+C095,Controlador de Acesso,2370.0,0.0,,2370.0
+C095,Recepcionista,2250.0,0.0,,2250.0
+C095,Técnico de Manutenção,3600.0,0.0,,3600.0
+C095,Jardineiro,2140.0,0.0,,2140.0
+C095,Copeira,1970.0,0.0,,1970.0
+C095,Encarregado,3270.0,490.5,gratificação de função 15%,3760.5
+C095,Supervisor,4730.0,0.0,,4730.0
+C096,Auxiliar de Limpeza,1950.0,0.0,,1950.0
+C096,Controlador de Acesso,2340.0,0.0,,2340.0
+C096,Recepcionista,2230.0,0.0,,2230.0
+C096,Técnico de Manutenção,3560.0,0.0,,3560.0
+C096,Jardineiro,2120.0,0.0,,2120.0
+C096,Copeira,1950.0,0.0,,1950.0
+C096,Encarregado,3230.0,0.0,,3230.0
+C096,Supervisor,4680.0,0.0,,4680.0
+C097,Auxiliar de Limpeza,1800.0,0.0,,1800.0
+C097,Controlador de Acesso,2160.0,0.0,,2160.0
+C097,Recepcionista,2060.0,0.0,,2060.0
+C097,Técnico de Manutenção,3290.0,0.0,,3290.0
+C097,Jardineiro,1950.0,0.0,,1950.0
+C097,Copeira,1800.0,0.0,,1800.0
+C097,Encarregado,2980.0,447.0,gratificação de função 15%,3427.0
+C097,Supervisor,4320.0,0.0,,4320.0
+C098,Auxiliar de Limpeza,1730.0,0.0,,1730.0
+C098,Controlador de Acesso,2070.0,0.0,,2070.0
+C098,Recepcionista,1980.0,0.0,,1980.0
+C098,Técnico de Manutenção,3160.0,948.0,periculosidade 30%,4108.0
+C098,Jardineiro,1880.0,0.0,,1880.0
+C098,Copeira,1730.0,0.0,,1730.0
+C098,Encarregado,2860.0,429.0,gratificação de função 15%,3289.0
+C098,Supervisor,4150.0,0.0,,4150.0
+C099,Auxiliar de Limpeza,2050.0,0.0,,2050.0
+C099,Controlador de Acesso,2450.0,0.0,,2450.0
+C099,Recepcionista,2340.0,0.0,,2340.0
+C099,Técnico de Manutenção,3740.0,0.0,,3740.0
+C099,Jardineiro,2220.0,0.0,,2220.0
+C099,Copeira,2050.0,0.0,,2050.0
+C099,Encarregado,3390.0,0.0,,3390.0
+C099,Supervisor,4910.0,0.0,,4910.0
+C100,Auxiliar de Limpeza,1950.0,0.0,,1950.0
+C100,Controlador de Acesso,2350.0,0.0,,2350.0
+C100,Recepcionista,2230.0,0.0,,2230.0
+C100,Técnico de Manutenção,3570.0,1071.0,periculosidade 30%,4641.0
+C100,Jardineiro,2120.0,0.0,,2120.0
+C100,Copeira,1950.0,0.0,,1950.0
+C100,Encarregado,3240.0,0.0,,3240.0
+C100,Supervisor,4690.0,0.0,,4690.0
