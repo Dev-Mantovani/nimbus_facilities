@@ -149,7 +149,7 @@ Além disso, novembro de 2026 vai só até o dia 20, de propósito. Uma análise
 Requisitos: Python 3.10 ou mais novo.
 
 ```bash
-git clone <seu-repositorio> && cd analista-operacional-ia
+git clone https://github.com/Dev-Mantovani/nimbus_facilities.git && cd nimbus_facilities
 python -m venv .venv
 # Windows: .venv\Scripts\activate     Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -255,6 +255,7 @@ analista-operacional-ia/
 ├── api/rh.py                  sistema de RH fictício (RH e Depto. Pessoal) em FastAPI
 ├── api/comum.py               peças compartilhadas pelas duas APIs
 ├── servidor/arquivos.py       servidor de arquivos fictício (Corporativo, Contratos, Operação, Controladoria)
+├── openbot/                   primeira fase: agentes no OpenBot (guia e modelo de relatório)
 ├── etl/montar_base.py         ERP + sistema de RH + servidor de arquivos → base.db
 ├── rag/rag.py                 índice e busca nos documentos
 ├── agente/servidor_mcp.py     servidor MCP
