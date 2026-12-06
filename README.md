@@ -23,7 +23,7 @@ flowchart LR
     end
     DB[("base.db<br/>contrato × mês")]
     IDX[("indice/")]
-    MCP["agente/servidor_mcp.py<br/>6 ferramentas + 1 prompt"]
+    MCP["agente/servidor_mcp.py<br/>21 ferramentas + 1 prompt"]
     CL["Claude Desktop"]
     API --> ETL --> DB
     RHS --> ETL
@@ -68,6 +68,8 @@ Ligar o agente direto na API funciona numa demonstração, mas falha no dia a di
 | `ponto_contrato` | RH | Ficha de presença mês a mês: faltas, atestados, atrasos, horas extras e ausências por posto, contra a referência de 0,40 do manual |
 | `movimentacao_contrato` | RH | Admissões, desligamentos, turnover, rescisões e custo de rescisão, e se a provisão cobre o realizado |
 | `pendencias_rh` | RH | Férias vencidas, ASO periódico vencido, reciclagem vencida e vagas em aberto, por contrato ou na carteira |
+| `vencimentos_carteira` | Contratos | Contratos que vencem nos próximos N dias, situação do aceite da prorrogação, SLA e lucro, e a receita mensal em risco |
+| `renovacao_contrato` | Contratos | Prazo e ciclo de vencimento do contrato, resposta do cliente, histórico de prorrogações e o que o Comercial precisa resolver antes de pedir o aceite |
 | `aditivos_contrato` | Contratos | Quadro previsto na cláusula 3 contra o ativo e os termos aditivos; avisa quando o quadro mudou SEM aditivo |
 | `chamados_contrato` | Operações | Chamados do mês por tipo, quantos ficaram fora do prazo e a série do percentual no prazo: o detalhe que explica o SLA |
 | `inventario_contrato` | Suprimentos | Contagem do almoxarifado contra o sistema, com a tolerância de 2% |
@@ -267,6 +269,10 @@ A base tem **43 tabelas e 125 documentos**, divididos em seis áreas. O `README.
 dicionário de dados: o que cada arquivo é e o que cada coluna significa. As áreas fecham entre si:
 a folha do RH é a mesma linha de mão de obra da Controladoria, os chamados somam exatamente o SLA
 de Operações, e as notas de serviço somam o faturamento real de cada contrato.
+
+### Vencimento e prorrogação dos contratos
+
+Cada contrato tem prazo de 5 anos (70%), 10 anos (20%) ou 1 ano (10%, contratos emergenciais). Todo aniversário do início é um vencimento: o Comercial pede o aceite da prorrogação ao cliente 90 dias antes, o cliente responde em 30 dias e o silêncio até o vencimento encerra o contrato. A tabela `ciclos_renovacao` guarda um registro por contrato e por ano de vigência, com o pedido, a resposta, o reajuste proposto e o motivo quando o cliente está em risco. As ferramentas `vencimentos_carteira` e `renovacao_contrato` cruzam o vencimento com a saúde do contrato (SLA, glosa, lucro e aditivo pendente). Histórias plantadas: C001 vence em 7 dias sem o aditivo de +14 postos regularizado e C003 está em risco por causa do SLA.
 
 ## Próximos passos
 

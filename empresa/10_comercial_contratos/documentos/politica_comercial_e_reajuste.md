@@ -43,6 +43,9 @@ um aditivo em `10_comercial_contratos/dados/aditivos.csv`.
 | Prorrogação de vigência | 6 |
 
 ## 6. Renovação
-A renovação começa a ser tratada 120 dias antes do fim da vigência. O gestor leva ao Comercial
+Todo contrato tem vencimento anual, no aniversário do início da vigência (contratos regulares de 5 ou 10 anos e
+emergenciais de 1 ano). O Comercial pede o aceite da prorrogação ao cliente 90 dias antes do vencimento e o
+cliente responde em até 30 dias. Cliente que não responde até o vencimento encerra o contrato: o silêncio
+não prorroga. A tabela `ciclos_renovacao` registra cada ciclo. O gestor leva ao Comercial
 o resultado dos últimos 12 meses, o SLA e as pendências de aditivo. Contrato com lucro real
 abaixo da meta por três meses seguidos entra em revisão de preço antes da proposta de renovação.

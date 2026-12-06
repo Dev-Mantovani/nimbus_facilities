@@ -113,6 +113,15 @@ checar("ferramentas", f"Benefícios: {fret} usa fretado e não paga vale-transpo
 
 checar("ferramentas", "H2 Hospital Vida: P040 fora do Anexo I", any("P040" in l and "FORA DO ANEXO" in l for l in s.consumo_vs_anexo("C002").splitlines()))
 
+vc = s.vencimentos_carteira(120)
+checar("ferramentas", "Vencimentos: mix de prazos 70% de 5 anos, 20% de 10 e 10% emergenciais",
+       "1 ano (emergencial): 10 | 5 anos: 70 | 10 anos: 20" in vc)
+checar("ferramentas", "Vencimentos: C001 com aceite atrasado e C003 com cliente em risco",
+       "C001 Shopping Aurora" in vc.split("Aceite atrasado (")[1].split("\n")[0] and "C003 Indústria Pioneiro" in vc.split("Cliente em risco:")[1].split("\n")[0])
+rc1, rc3 = s.renovacao_contrato("C001"), s.renovacao_contrato("C003")
+checar("ferramentas", "Renovação C001: exige regularizar o aditivo antes de pedir o aceite", "sem termo aditivo" in rc1 and "regularizar" in rc1)
+checar("ferramentas", "Renovação C003: SLA abaixo da meta pesa na prorrogação", "SLA 82,4%" in rc3 and "Em risco" in rc3)
+
 print("\nResumo")
 for camada, oks in resultado.items():
     print(f"  {camada:12s} {sum(oks)}/{len(oks)}")

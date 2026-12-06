@@ -1,6 +1,6 @@
 # Comercial e Contratos — Nimbus Facilities (dados fictícios)
 
-Os 100 contratos em texto, o cadastro comercial, aditivos, reajustes e renovações.
+Os 100 contratos em texto, o cadastro comercial, aditivos, reajustes e ciclos de renovação (vencimento anual e aceite do cliente).
 
 Todos os dados desta pasta são fictícios, criados para estudo de RAG e agentes.
 
@@ -38,11 +38,39 @@ Termos aditivos assinados, com tipo e impacto no faturamento. Mudança de quadro
 | impacto_faturamento_pct | Efeito do aditivo no faturamento mensal, em porcentagem. |
 | impacto_faturamento | Efeito do aditivo no faturamento mensal, em reais. |
 
+### ciclos_renovacao.csv
+
+Um registro por contrato e por ano de vigência: vencimento, pedido de aceite ao cliente, resposta e situação.
+
+323 linhas · 19 colunas
+
+| Coluna | O que é |
+| --- | --- |
+| contrato_id | Código do contrato (C001 a C100). |
+| cliente | Nome do cliente. |
+| ciclo | Número do ano de vigência (1 é o primeiro ano). |
+| tipo_contrato | Regular ou Emergencial (1 ano). |
+| prazo_total_anos | Prazo total do contrato em anos. |
+| inicio_ciclo | Início do ano de vigência. |
+| vencimento | Data de vencimento do título. |
+| fim_contrato | Fim do prazo total do contrato. |
+| dias_para_vencer | Dias até o fim da vigência. |
+| gestor | Gestor do contrato. |
+| faturamento_contratado | Faturamento mensal previsto na cláusula 4. |
+| status | Situação da solicitação. |
+| data_solicitacao_aceite | Data em que o Comercial pediu o aceite da prorrogação ao cliente. |
+| prazo_resposta | Limite de 30 dias para o cliente responder. |
+| resposta_cliente | Resposta do cliente ao pedido de aceite. |
+| data_resposta | Data da resposta do cliente. |
+| reajuste_proposto_pct | Reajuste proposto na prorrogação, em porcentagem. |
+| motivo_risco | Motivo apontado pelo cliente quando a prorrogação está em risco. |
+| observacao | Observação do Comercial. |
+
 ### contratos.csv
 
 Cadastro dos 100 contratos: cliente, segmento, cidade, vigência, faturamento contratado, meta de lucro, regra de glosa, benefícios e almoxarifado.
 
-100 linhas · 28 colunas
+100 linhas · 30 colunas
 
 | Coluna | O que é |
 | --- | --- |
@@ -74,6 +102,8 @@ Cadastro dos 100 contratos: cliente, segmento, cidade, vigência, faturamento co
 | iss_pct | Alíquota de ISS da cidade do contrato. |
 | taxa_provisao_rescisao_pct |  |
 | almoxarifado_local | Se o contrato tem almoxarifado cedido no local (Sim ou Não). |
+| prazo_anos | Prazo total do contrato em anos (5, 10 ou 1 para emergencial). |
+| tipo_contrato | Regular ou Emergencial (1 ano). |
 
 ### reajustes.csv
 
@@ -92,20 +122,3 @@ Reajuste anual de cada contrato: índice, mês e valor antes e depois.
 | valor_antes | Valor antes do reajuste. |
 | valor_depois | Valor depois do reajuste. |
 | situacao | Situação do registro. |
-
-### renovacoes.csv
-
-Fim de vigência de cada contrato e situação da renovação.
-
-100 linhas · 8 colunas
-
-| Coluna | O que é |
-| --- | --- |
-| contrato_id | Código do contrato (C001 a C100). |
-| cliente | Nome do cliente. |
-| inicio_vigencia | Início da vigência. |
-| fim_vigencia | Fim da vigência. |
-| dias_para_vencer | Dias até o fim da vigência. |
-| situacao | Situação do registro. |
-| faturamento_contratado | Faturamento mensal previsto na cláusula 4. |
-| gestor | Gestor do contrato. |

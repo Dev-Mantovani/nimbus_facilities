@@ -131,6 +131,7 @@ def main():
     inv = buscar("/tabelas/inventario_mensal", por_pagina=5000)
     rec = arquivo("50_controladoria", "contas_receber")
     adt = arquivo("10_comercial_contratos", "aditivos")
+    ciclos = arquivo("10_comercial_contratos", "ciclos_renovacao")
     cola = buscar("/tabelas/colaboradores", rh=True, por_pagina=5000)
 
     corte = pd.Timestamp(nf["data_emissao"].max())
@@ -197,6 +198,7 @@ def main():
         fato_inventario.to_sql("fato_inventario", con, index=False)
         fato_receber.to_sql("fato_receber", con, index=False)
         adt.to_sql("dim_aditivo", con, index=False)
+        ciclos.to_sql("fato_ciclo_renovacao", con, index=False)
         pd.DataFrame([{"data_corte": corte.date().isoformat(),
                        "mes_incompleto": corte.strftime("%Y-%m") if corte != corte + pd.offsets.MonthEnd(0) else ""}]
                      ).to_sql("meta", con, index=False)

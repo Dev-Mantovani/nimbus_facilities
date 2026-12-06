@@ -14,7 +14,7 @@ AREAS = {
     "00_corporativo": ("Corporativo",
                        "Estrutura da empresa: organograma, regionais e as políticas que valem para todos."),
     "10_comercial_contratos": ("Comercial e Contratos",
-                               "Os 100 contratos em texto, o cadastro comercial, aditivos, reajustes e renovações."),
+                               "Os 100 contratos em texto, o cadastro comercial, aditivos, reajustes e ciclos de renovação (vencimento anual e aceite do cliente)."),
     "20_rh": ("Recursos Humanos e Departamento Pessoal",
               "Quadro, ficha de presença, movimentação, folha, benefícios, férias, saúde e treinamento."),
     "30_suprimentos": ("Suprimentos e PCM",
@@ -35,7 +35,7 @@ DADOS = {
     "aditivos": ("10_comercial_contratos", "Termos aditivos assinados, com tipo e impacto no faturamento. "
                                            "Mudança de quadro sem aditivo correspondente é uma não conformidade."),
     "reajustes": ("10_comercial_contratos", "Reajuste anual de cada contrato: índice, mês e valor antes e depois."),
-    "renovacoes": ("10_comercial_contratos", "Fim de vigência de cada contrato e situação da renovação."),
+    "ciclos_renovacao": ("10_comercial_contratos", "Um registro por contrato e por ano de vigência: vencimento, pedido de aceite ao cliente, resposta e situação."),
 
     "colaboradores": ("20_rh", "Cadastro de todos os colaboradores, ativos e desligados, com cargo, escala, "
                                "centro de custo, admissão, desligamento e salário do posto."),
@@ -112,6 +112,18 @@ COLUNAS = {
     # contrato
     "cidade": "Cidade do contrato.", "uf": "Unidade da federação.",
     "regional": "Regional responsável (Sudeste, Sul, Centro-Oeste ou Nordeste).",
+    "prazo_anos": "Prazo total do contrato em anos (5, 10 ou 1 para emergencial).",
+    "tipo_contrato": "Regular ou Emergencial (1 ano).",
+    "ciclo": "Número do ano de vigência (1 é o primeiro ano).",
+    "prazo_total_anos": "Prazo total do contrato em anos.",
+    "inicio_ciclo": "Início do ano de vigência.", "vencimento": "Vencimento do ciclo (aniversário do contrato).",
+    "fim_contrato": "Fim do prazo total do contrato.",
+    "data_solicitacao_aceite": "Data em que o Comercial pediu o aceite da prorrogação ao cliente.",
+    "prazo_resposta": "Limite de 30 dias para o cliente responder.",
+    "resposta_cliente": "Resposta do cliente ao pedido de aceite.", "data_resposta": "Data da resposta do cliente.",
+    "reajuste_proposto_pct": "Reajuste proposto na prorrogação, em porcentagem.",
+    "motivo_risco": "Motivo apontado pelo cliente quando a prorrogação está em risco.",
+    "observacao": "Observação do Comercial.",
     "gestor": "Gestor do contrato.", "inicio_vigencia": "Início da vigência.",
     "fim_vigencia": "Fim da vigência.", "vigencia_inicio": "Início da vigência.",
     "vigencia_fim": "Fim da vigência.", "dias_para_vencer": "Dias até o fim da vigência.",

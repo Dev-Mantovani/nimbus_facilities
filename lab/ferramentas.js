@@ -342,6 +342,60 @@
           .map(r => [D.contratos[r[0]][0], D.contratos[r[0]][1], r[1], r[2], r[3], r[4], r[1] + r[2] + r[3]]), [0, 0, 1, 1, 1, 1, 1]);
   }
 
+
+  /* ---------------------------------------------------------- Contratos: vencimentos e prorrogações */
+  const dBR = s => s ? s.split("-").reverse().join("/") : "—";
+  const dias = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+  const saude = ic => {   // SLA, glosa e lucro do último mês completo
+    const im = idxMes(periodos(1, "").rec[0]);
+    const f = D.financeiro.find(r => r[0] === ic && r[1] === im), i = D.indicadores.find(r => r[0] === ic && r[1] === im);
+    return { mes: D.meta.meses[im], sla: i ? i[3] : null, meta: D.contratos[ic][7], glosa: f ? f[4] : 0,
+      lucro: f && f[5] ? f[10] / f[5] * 100 : null, metaLucro: D.contratos[ic][13] };
+  };
+  const cicloAtual = ic => (D.ciclos || []).filter(r => r[0] === ic).sort((a, b) => a[1] - b[1]).at(-1);
+
+  function vencimentos_carteira({ dias_limite = 120 } = {}) {
+    const lim = Math.max(1, Math.min(400, Number(dias_limite) || 120)), corte = D.meta.corte;
+    const L = (D.ciclos || []).filter(r => r[1] === cicloAtual(r[0])[1]).map(r => ({ r, ic: r[0], d: dias(corte, r[3]) }))
+      .filter(x => x.d >= 0 && x.d <= lim).sort((a, b) => a.d - b.d);
+    const rec = x => D.financeiro.filter(f => f[0] === x.ic && f[1] === idxMes(periodos(1, "").rec[0]))[0];
+    const fat = x => { const f = rec(x); return f ? f[5] : D.contratos[x.ic][9] || 0; };
+    const linhas = L.map(x => { const c = D.contratos[x.ic], h = saude(x.ic);
+      return [c[0], c[1], dBR(x.r[3]), x.d, x.r[6], x.r[7] ? dBR(x.r[7]) : "—", pp(h.sla), pp(h.lucro), brl(fat(x))]; });
+    const total = L.reduce((t, x) => t + fat(x), 0);
+    const atras = L.filter(x => x.r[6] === "Aceite atrasado"), risco = L.filter(x => x.r[6] === "Em risco");
+    const aberto = L.filter(x => ["Aceite atrasado", "Aguardando resposta", "Em risco", "Aceite a solicitar"].includes(x.r[6]));
+    const fmt = a => a.map(x => `${D.contratos[x.ic][0]} ${D.contratos[x.ic][1]} (${x.d} dias)`).join("; ") || "nenhum";
+    const tp = [1, 5, 10].map(a => `${a} ${a === 1 ? "ano (emergencial)" : "anos"}: ${D.ciclos ? new Set(D.ciclos.filter(r => r[4] === a).map(r => r[0])).size : 0}`).join(" | ");
+    return `Vencimentos nos próximos ${lim} dias (posição em ${dBR(corte)}). ${F("ctr", "cont")}\n` +
+      `Prazos da carteira: ${tp}. Todo contrato vence a cada aniversário; o Comercial pede o aceite 90 dias antes, o cliente responde em 30 dias e o silêncio até o vencimento encerra o contrato.\n` +
+      `Contratos que vencem: ${L.length}. Faturamento mensal sob renovação (último mês completo): ${brl(total)}.\n\n` +
+      (L.length ? tabela(["contrato", "cliente", "vencimento", "dias", "situação do aceite", "aceite pedido em", "SLA", "lucro", "faturamento mês"], linhas, [0, 0, 0, 1, 0, 0, 1, 1, 1]) : "nenhum vencimento na janela.") +
+      `\n\nALERTAS\nAceite atrasado (janela de 90 dias já aberta e o Comercial não pediu): ${fmt(atras)}\nCliente em risco: ${fmt(risco)}\n` +
+      `Receita em risco (aceite em aberto, atrasado ou cliente em risco): ${brl(aberto.reduce((t, x) => t + fat(x), 0))} por mês.`;
+  }
+
+  function renovacao_contrato({ contrato_id } = {}) {
+    const ic = contrato(contrato_id), c = D.contratos[ic], cl = (D.ciclos || []).filter(r => r[0] === ic).sort((a, b) => a[1] - b[1]);
+    const a = cl.at(-1), corte = D.meta.corte, h = saude(ic), d = dias(corte, a[3]);
+    const ad = (D.aditivos || []).filter(r => r[0] === ic);
+    const hc = (D.headcount || []).filter(r => r[0] === ic), im = Math.max(...hc.map(r => r[2]));
+    const dif = hc.filter(r => r[2] === im).reduce((t, r) => t + r[4] - r[3], 0);
+    const pend = [];
+    if (h.sla != null && h.sla < h.meta) pend.push(`SLA ${pp(h.sla)} abaixo da meta de ${h.meta}% (glosa de ${brl(h.glosa)} no mês)`);
+    if (h.lucro != null && h.lucro < h.metaLucro) pend.push(`lucro real de ${pp(h.lucro)} abaixo da meta de ${pp(h.metaLucro)}: revisar preço antes da proposta`);
+    if (Math.abs(dif) >= 3 && !ad.length) pend.push(`quadro ${dif > 0 ? "acima" : "abaixo"} do previsto em ${Math.abs(dif)} postos sem termo aditivo: regularizar antes de pedir o aceite`);
+    return `${c[0]} ${c[1]} · vencimentos e prorrogações. ${F("ctr", "cont")}\n` +
+      `Prazo total: ${a[4]} ${a[4] === 1 ? "ano (contrato emergencial)" : "anos"}, de ${dBR(cl[0][2])} a ${dBR(a[5])}. Ciclo atual: ${a[1]}º ano, vence em ${dBR(a[3])} (${d} dias).\n` +
+      `Situação do aceite: ${a[6]}.` + (a[7] ? ` Pedido em ${dBR(a[7])}, resposta até ${dBR(a[8])}.` : "") +
+      (a[9] ? ` Resposta do cliente: ${a[9]}${a[10] ? " em " + dBR(a[10]) : ""}.` : "") + (a[11] !== "" ? ` Reajuste proposto: ${pp(a[11])}.` : "") +
+      (a[12] ? ` Motivo de risco: ${a[12]}.` : "") + (a[13] ? `\nObservação: ${a[13]}` : "") + "\n" +
+      `\nSaúde do contrato em ${h.mes}: SLA ${pp(h.sla)} (meta ${h.meta}%), glosa ${brl(h.glosa)}, lucro real ${pp(h.lucro)} (meta ${pp(h.metaLucro)}).\n` +
+      (d <= 120 ? (pend.length ? `O que o Comercial precisa resolver antes de pedir a prorrogação:\n- ${pend.join("\n- ")}\n` : "Sem pendência que bloqueie o pedido de aceite.\n") : "Fora da janela de 120 dias: nada a decidir agora.\n") +
+      `\nHistórico de ciclos:\n` + tabela(["ciclo", "início", "vencimento", "situação", "pedido em", "resposta", "reajuste"],
+        cl.map(r => [r[1], dBR(r[2]), dBR(r[3]), r[6], r[7] ? dBR(r[7]) : "—", r[10] ? dBR(r[10]) : "—", r[11] !== "" ? pp(r[11]) : "—"]), [1, 0, 0, 0, 0, 0, 1]);
+  }
+
   /* ---------------------------------------------------------- Contratos: quadro × previsto e aditivos */
   function aditivos_contrato({ contrato_id } = {}) {
     const ic = contrato(contrato_id), c = D.contratos[ic];
@@ -607,6 +661,12 @@
     { name: "pendencias_rh", fn: pendencias_rh,
       description: "RH: pendências de hoje por contrato ou na carteira: férias vencidas (pagas em dobro), ASO periódico vencido, reciclagem de treinamento vencida e vagas em aberto. Sem contrato_id, traz a carteira e os piores contratos.",
       inputSchema: { type: "object", properties: { contrato_id: { type: "string", description: "Vazio = carteira inteira." } } } },
+    { name: "vencimentos_carteira", fn: vencimentos_carteira,
+      description: "Contratos: contratos que vencem nos próximos N dias (padrão 120) com situação do aceite da prorrogação, SLA e lucro do contrato e a receita mensal em risco. Todo contrato vence a cada aniversário: o Comercial pede o aceite 90 dias antes, o cliente responde em 30 dias e o silêncio encerra o contrato. Aponta aceite atrasado e cliente em risco.",
+      inputSchema: { type: "object", properties: { dias_limite: { type: "number", description: "Janela em dias. Padrão 120." } } } },
+    { name: "renovacao_contrato", fn: renovacao_contrato,
+      description: "Contratos: ciclo de vencimento de um contrato (prazo de 1, 5 ou 10 anos), situação do aceite do cliente, histórico de prorrogações e o que o Comercial precisa resolver antes de pedir a prorrogação (SLA, glosa, lucro abaixo da meta, aditivo pendente).",
+      inputSchema: { type: "object", properties: { contrato_id: { type: "string" } }, required: ["contrato_id"] } },
     { name: "aditivos_contrato", fn: aditivos_contrato,
       description: "Contratos: quadro previsto na cláusula 3 contra o quadro ativo, mês a mês e por cargo, e os termos aditivos assinados. Avisa quando o quadro mudou SEM aditivo, que é não conformidade comercial. Use sempre que o quadro de um contrato subir ou cair.",
       inputSchema: { type: "object", properties: { contrato_id: { type: "string" } }, required: ["contrato_id"] } },

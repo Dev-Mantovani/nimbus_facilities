@@ -725,6 +725,117 @@ def aditivos_contrato(contrato_id: str) -> str:
         return txt
 
 
+def _saude(con, contrato_id):
+    """SLA, glosa e lucro do contrato no último mês completo."""
+    _, rec, _ = periodos(con, 1, "")
+    mes = rec[-1]
+    f = pd.read_sql("SELECT glosa, faturamento_real, lucro_real FROM fato_financeiro WHERE contrato_id = ? AND mes = ?",
+                    con, params=[contrato_id, mes])
+    i = pd.read_sql("SELECT pct_no_prazo FROM fato_indicadores WHERE contrato_id = ? AND mes = ?", con, params=[contrato_id, mes])
+    c = _cad(con, contrato_id)
+    return dict(mes=mes, sla=float(i.pct_no_prazo.iloc[0]) if len(i) else None, meta=float(c.meta_sla_pct),
+                glosa=float(f.glosa.iloc[0]) if len(f) else 0.0,
+                lucro=float(f.lucro_real.iloc[0] / f.faturamento_real.iloc[0] * 100) if len(f) else None,
+                meta_lucro=float(c.meta_lucro_pct), fat=float(f.faturamento_real.iloc[0]) if len(f) else 0.0)
+
+
+def _pp(v):
+    return "—" if v is None else f"{v:.1f}".replace(".", ",") + "%"
+
+
+def _dbr(s):
+    return "—" if not s or pd.isna(s) else "/".join(str(s).split("-")[::-1])
+
+
+def _ciclo_atual(con):
+    ci = pd.read_sql("SELECT * FROM fato_ciclo_renovacao", con)
+    return ci, ci.sort_values("ciclo").groupby("contrato_id").tail(1)
+
+
+@servidor.tool()
+def vencimentos_carteira(dias_limite: int = 120) -> str:
+    """Contratos: contratos que vencem nos próximos N dias (padrão 120) com a situação do aceite da
+    prorrogação, SLA e lucro do contrato e a receita mensal em risco. Todo contrato vence a cada
+    aniversário: o Comercial pede o aceite 90 dias antes, o cliente responde em 30 dias e o silêncio
+    até o vencimento encerra o contrato. Aponta aceite atrasado e cliente em risco."""
+    lim = max(1, min(400, int(dias_limite)))
+    with conectar() as con:
+        corte = pd.Timestamp(con.execute("SELECT data_corte FROM meta").fetchone()[0])
+        ci, atual = _ciclo_atual(con)
+        atual = atual.assign(d=(pd.to_datetime(atual["vencimento"]) - corte).dt.days)
+        a = atual[(atual.d >= 0) & (atual.d <= lim)].sort_values("d")
+        linhas, fat = [], {}
+        for r in a.itertuples():
+            h = _saude(con, r.contrato_id)
+            fat[r.contrato_id] = h["fat"] or float(r.faturamento_contratado)
+            linhas.append([r.contrato_id, r.cliente, _dbr(r.vencimento), int(r.d), r.status,
+                           _dbr(r.data_solicitacao_aceite), _pp(h["sla"]), _pp(h["lucro"]), brl(fat[r.contrato_id])])
+        prazos = ci.drop_duplicates("contrato_id").prazo_total_anos.value_counts().sort_index()
+    t = pd.DataFrame(linhas, columns=["contrato", "cliente", "vencimento", "dias", "situação do aceite",
+                                      "aceite pedido em", "SLA", "lucro", "faturamento mês"])
+    def lista(st):
+        s = a[a.status.isin(st)]
+        return "; ".join(f"{r.contrato_id} {r.cliente} ({int(r.d)} dias)" for r in s.itertuples()) or "nenhum"
+    aberto = a[a.status.isin(["Aceite atrasado", "Aguardando resposta", "Em risco", "Aceite a solicitar"])]
+    return (f"Vencimentos nos próximos {lim} dias (posição em {_dbr(str(corte.date()))}). Fonte: {fonte('ctr', 'cont')}.\n"
+            f"Prazos da carteira: " + " | ".join(f"{k} {'ano (emergencial)' if k == 1 else 'anos'}: {v}" for k, v in prazos.items())
+            + ". Todo contrato vence a cada aniversário; o Comercial pede o aceite 90 dias antes, o cliente responde em 30 dias "
+            "e o silêncio até o vencimento encerra o contrato.\n"
+            f"Contratos que vencem: {len(a)}. Faturamento mensal sob renovação (último mês completo): {brl(sum(fat.values()))}.\n\n"
+            + (t.to_string(index=False) if len(t) else "nenhum vencimento na janela.")
+            + f"\n\nALERTAS\nAceite atrasado (janela de 90 dias já aberta e o Comercial não pediu): {lista(['Aceite atrasado'])}\n"
+            f"Cliente em risco: {lista(['Em risco'])}\n"
+            f"Receita em risco (aceite em aberto, atrasado ou cliente em risco): {brl(sum(fat[c] for c in aberto.contrato_id))} por mês.")
+
+
+@servidor.tool()
+def renovacao_contrato(contrato_id: str) -> str:
+    """Contratos: ciclo de vencimento de um contrato (prazo de 1, 5 ou 10 anos), situação do aceite do cliente,
+    histórico de prorrogações e o que o Comercial precisa resolver antes de pedir a prorrogação (SLA,
+    glosa, lucro abaixo da meta, aditivo pendente)."""
+    with conectar() as con:
+        c = _cad(con, contrato_id)
+        if c is None:
+            return f"Contrato {contrato_id} não encontrado."
+        corte = pd.Timestamp(con.execute("SELECT data_corte FROM meta").fetchone()[0])
+        cl = pd.read_sql("SELECT * FROM fato_ciclo_renovacao WHERE contrato_id = ? ORDER BY ciclo", con, params=[contrato_id])
+        h = _saude(con, contrato_id)
+        ad = pd.read_sql("SELECT 1 FROM dim_aditivo WHERE contrato_id = ?", con, params=[contrato_id])
+        hc = pd.read_sql("SELECT SUM(ativos) a, SUM(previsto) p FROM fato_headcount WHERE contrato_id = ? GROUP BY mes ORDER BY mes",
+                         con, params=[contrato_id])
+    a = cl.iloc[-1]
+    d = (pd.Timestamp(a.vencimento) - corte).days
+    dif = int(hc.iloc[-1].a - hc.iloc[-1].p)
+    pend = []
+    if h["sla"] is not None and h["sla"] < h["meta"]:
+        pend.append(f"SLA {_pp(h['sla'])} abaixo da meta de {h['meta']:.0f}% (glosa de {brl(h['glosa'])} no mês)")
+    if h["lucro"] is not None and h["lucro"] < h["meta_lucro"]:
+        pend.append(f"lucro real de {_pp(h['lucro'])} abaixo da meta de {_pp(h['meta_lucro'])}: revisar preço antes da proposta")
+    if abs(dif) >= 3 and ad.empty:
+        pend.append(f"quadro {'acima' if dif > 0 else 'abaixo'} do previsto em {abs(dif)} postos sem termo aditivo: regularizar antes de pedir o aceite")
+    tipo = "ano (contrato emergencial)" if a.prazo_total_anos == 1 else "anos"
+    txt = (f"{contrato_id} {c.cliente} · vencimentos e prorrogações. Fonte: {fonte('ctr', 'cont')}.\n"
+           f"Prazo total: {int(a.prazo_total_anos)} {tipo}, de {_dbr(cl.iloc[0].inicio_ciclo)} a {_dbr(a.fim_contrato)}. "
+           f"Ciclo atual: {int(a.ciclo)}º ano, vence em {_dbr(a.vencimento)} ({d} dias).\n"
+           f"Situação do aceite: {a.status}."
+           + (f" Pedido em {_dbr(a.data_solicitacao_aceite)}, resposta até {_dbr(a.prazo_resposta)}." if a.data_solicitacao_aceite else "")
+           + (f" Resposta do cliente: {a.resposta_cliente}" + (f" em {_dbr(a.data_resposta)}" if a.data_resposta else "") + "." if a.resposta_cliente else "")
+           + (f" Reajuste proposto: {_pp(a.reajuste_proposto_pct)}." if pd.notna(a.reajuste_proposto_pct) else "")
+           + (f" Motivo de risco: {a.motivo_risco}." if a.motivo_risco else "")
+           + (f"\nObservação: {a.observacao}" if a.observacao else "") + "\n"
+           f"\nSaúde do contrato em {h['mes']}: SLA {_pp(h['sla'])} (meta {h['meta']:.0f}%), glosa {brl(h['glosa'])}, "
+           f"lucro real {_pp(h['lucro'])} (meta {_pp(h['meta_lucro'])}).\n")
+    if d <= 120:
+        txt += ("O que o Comercial precisa resolver antes de pedir a prorrogação:\n- " + "\n- ".join(pend) + "\n") if pend \
+            else "Sem pendência que bloqueie o pedido de aceite.\n"
+    else:
+        txt += "Fora da janela de 120 dias: nada a decidir agora.\n"
+    t = pd.DataFrame({"ciclo": cl.ciclo, "início": cl.inicio_ciclo.map(_dbr), "vencimento": cl.vencimento.map(_dbr),
+                      "situação": cl.status, "pedido em": cl.data_solicitacao_aceite.map(_dbr),
+                      "resposta": cl.data_resposta.map(_dbr), "reajuste": cl.reajuste_proposto_pct.map(lambda v: _pp(v) if pd.notna(v) else "—")})
+    return txt + "\nHistórico de ciclos:\n" + t.to_string(index=False)
+
+
 @servidor.tool()
 def chamados_contrato(contrato_id: str, mes: str = "") -> str:
     """Operação: chamados de um contrato no mês por tipo, quantos ficaram fora do prazo e a série do

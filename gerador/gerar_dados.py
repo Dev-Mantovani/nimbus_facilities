@@ -717,7 +717,8 @@ CONTRATADA: {EMPRESA}. CONTRATANTE: {c.cliente}, unidade de {c.cidade}/{c.uf}.
 Objeto: prestação de serviços de {c.servicos.lower()}, com fornecimento de mão de obra, materiais e equipamentos.
 
 ## Cláusula 2 — Vigência
-Vigência de 36 meses a partir de {pd.Timestamp(c.inicio_vigencia).strftime('%d/%m/%Y')}, prorrogável por igual período.
+Prazo de {c.prazo_anos} {'ano' if c.prazo_anos == 1 else 'anos'}{' (contrato emergencial)' if c.prazo_anos == 1 else ''}, com início em {pd.Timestamp(c.inicio_vigencia).strftime('%d/%m/%Y')}.
+Cada aniversário do início é um vencimento anual. A CONTRATADA pede à CONTRATANTE o aceite da prorrogação até 90 dias antes do vencimento; a CONTRATANTE responde em até 30 dias. Sem resposta até o vencimento, o contrato se encerra.
 
 ## Cláusula 3 — Postos de trabalho
 O quadro previsto é de {c.headcount_previsto} profissionais, distribuídos assim:
@@ -1010,7 +1011,8 @@ def main():
     ctf = emp.contratos_fornecedores(fornecedores, produtos, CORTE)
     adit = emp.aditivos(contratos, fin, CORTE)
     reaj = emp.reajustes(contratos, fin)
-    renov = emp.renovacoes(contratos, CORTE)
+    contratos = emp.definir_prazos(contratos)
+    renov = emp.ciclos_renovacao(contratos, CORTE)
     organo = emp.organograma(contratos)
     regio = emp.regionais(contratos, colab)
 
@@ -1028,7 +1030,7 @@ def main():
                      ("postos_contrato", postos_ct), ("notas_servico", nfs), ("contas_receber", receber),
                      ("despesas_sede", sede), ("dre_mensal", dre), ("impostos_mensais", imp),
                      ("inventario_mensal", invent), ("cotacoes", cot), ("contratos_fornecedores", ctf),
-                     ("aditivos", adit), ("reajustes", reaj), ("renovacoes", renov),
+                     ("aditivos", adit), ("reajustes", reaj), ("ciclos_renovacao", renov),
                      ("organograma", organo), ("regionais", regio),
                      ("solicitacoes", sols), ("tabela_precos", tabela), ("orcamento", orc),
                      ("ocorrencias", ocorr), ("indicadores", indic), ("financeiro", fin), ("salarios", salarios), ("beneficios", beneficios), ("estoque", estoque), ("produtos", produtos),

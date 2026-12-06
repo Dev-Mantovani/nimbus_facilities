@@ -302,22 +302,100 @@ def reajustes(contratos, fin):
               "percentual", "valor_antes", "valor_depois", "situacao"]]
 
 
-def renovacoes(contratos, corte):
-    r = _rng()
+def definir_prazos(contratos):
+    """Prazo de cada contrato: 70% 5 anos, 20% 10 anos, 10% 1 ano (emergenciais).
+    Semente própria; os cinco contratos-âncora (C001 a C005) são de 5 anos."""
+    r = np.random.default_rng(4242)
+    n = len(contratos)
+    resto = r.permutation(np.arange(5, n))
+    n10, n1 = round(n * .20), round(n * .10)
+    prazo = np.full(n, 5)
+    prazo[resto[:n10]] = 10
+    prazo[resto[n10:n10 + n1]] = 1
+    out = contratos.copy()
+    out["prazo_anos"] = prazo
+    out["tipo_contrato"] = np.where(prazo == 1, "Emergencial", "Regular")
+    return out
+
+
+def _mais_anos(d, k):
+    return date(d.year + k, d.month, min(d.day, 28))
+
+
+def ciclos_renovacao(contratos, corte):
+    """Um registro por contrato e por ano de vigência. Cada aniversário é um vencimento:
+    o Comercial pede o aceite 90 dias antes, o cliente responde em até 30 dias e o silêncio
+    até o vencimento encerra o contrato. O ciclo corrente é o que termina no próximo aniversário."""
+    r = np.random.default_rng(7070)
     linhas = []
     for c in contratos.itertuples():
         ini = date.fromisoformat(c.inicio_vigencia)
-        fim = date(ini.year + 3, ini.month, min(ini.day, 28))
-        dias = (fim - corte).days
-        if dias < 0:
-            st = str(r.choice(["Renovado", "Não renovado"], p=[.9, .1]))
-        elif dias <= 120:
-            st = str(r.choice(["Em negociação", "Renovado", "Em risco"], p=[.5, .35, .15]))
-        else:
-            st = "Vigente"
-        linhas.append(dict(contrato_id=c.contrato_id, cliente=c.cliente, inicio_vigencia=c.inicio_vigencia,
-                           fim_vigencia=fim.isoformat(), dias_para_vencer=dias, situacao=st,
-                           faturamento_contratado=c.faturamento_contratado, gestor=c.gestor))
+        fim_contrato = _mais_anos(ini, int(c.prazo_anos))
+        n = corte.year - ini.year + (0 if _mais_anos(ini, corte.year - ini.year) > corte else 1)
+        n = max(n, 1)
+        for k in range(1, n + 1):
+            ci, venc = _mais_anos(ini, k - 1), _mais_anos(ini, k)
+            base = dict(contrato_id=c.contrato_id, cliente=c.cliente, ciclo=k, tipo_contrato=c.tipo_contrato,
+                        prazo_total_anos=int(c.prazo_anos), inicio_ciclo=ci.isoformat(),
+                        vencimento=venc.isoformat(), fim_contrato=fim_contrato.isoformat(),
+                        dias_para_vencer=(venc - corte).days, gestor=c.gestor,
+                        faturamento_contratado=c.faturamento_contratado)
+            sol = resp = None
+            reaj = round(float(r.uniform(3.6, 5.8)), 2)
+            motivo = obs = ""
+            rc = ""
+            if k < n:                                   # ciclos passados: todos prorrogados
+                sol = venc - timedelta(days=int(r.integers(60, 91)))
+                resp = sol + timedelta(days=int(r.integers(4, 26)))
+                st, rc = "Prorrogado", "Aceitou a prorrogação"
+            else:
+                d = (venc - corte).days
+                if d > 120:
+                    st, reaj = "Em vigor", None
+                elif d > 90:
+                    st, reaj = "Aceite a solicitar", None
+                    obs = f"A janela de pedido de aceite abre em {d - 90} dias."
+                else:
+                    sorteio = str(r.choice(["Aceite recebido", "Aguardando resposta", "Aceite atrasado", "Em risco"],
+                                           p=[.45, .30, .15, .10]))
+                    if c.contrato_id == "C001":
+                        sorteio = "Aceite atrasado"
+                    elif c.contrato_id == "C003":
+                        sorteio = "Em risco"
+                    st = sorteio
+                    if st == "Aceite atrasado":
+                        reaj = None
+                        obs = "O Comercial ainda não pediu o aceite ao cliente (a janela de 90 dias já abriu)."
+                    else:
+                        atras = int(r.integers(0, min(30, 90 - d) + 1))
+                        sol = corte - timedelta(days=atras)
+                        if c.contrato_id == "C003":
+                            sol = date(2026, 10, 20)
+                        if st == "Aceite recebido":
+                            resp = sol + timedelta(days=int(r.integers(2, max(3, atras + 1))))
+                            resp = min(resp, corte)
+                            rc = "Aceitou a prorrogação"
+                        elif st == "Em risco":
+                            resp = sol + timedelta(days=int(r.integers(5, 15)))
+                            resp = min(resp, corte)
+                            rc = "Condicionou a prorrogação"
+                            motivo = str(r.choice(["Preço acima do mercado", "Insatisfação com o SLA",
+                                                   "Proposta concorrente", "Glosa recorrente"]))
+                            if c.contrato_id == "C003":
+                                motivo = "Insatisfação com o SLA e glosa recorrente"
+                                rc = "Condicionou a prorrogação à melhora do SLA e à revisão da glosa"
+            if c.contrato_id == "C001" and k == n:
+                obs = ("O Comercial segura o pedido de aceite: o quadro subiu 14 postos sem termo aditivo. "
+                       "Regularize o aditivo antes de pedir a prorrogação.")
+            if c.tipo_contrato == "Emergencial" and not obs:
+                obs = "Contrato emergencial de 1 ano, prorrogado por aditivo a cada vencimento."
+            base.update(status=st,
+                        data_solicitacao_aceite=sol.isoformat() if sol else "",
+                        prazo_resposta=(sol + timedelta(days=30)).isoformat() if sol else "",
+                        resposta_cliente=rc, data_resposta=resp.isoformat() if resp else "",
+                        reajuste_proposto_pct=reaj if reaj is not None else "",
+                        motivo_risco=motivo, observacao=obs)
+            linhas.append(base)
     return pd.DataFrame(linhas)
 
 

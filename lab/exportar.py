@@ -93,6 +93,11 @@ def main():
     aditivos = [[ic[r.contrato_id], r.numero, r.data, r.tipo, round(r.impacto_faturamento_pct, 2),
                  round(r.impacto_faturamento, 2)] for r in ad.itertuples() if r.contrato_id in ic]
 
+    cr = q("SELECT * FROM fato_ciclo_renovacao").fillna("")
+    ciclos = [[ic[r.contrato_id], int(r.ciclo), r.inicio_ciclo, r.vencimento, int(r.prazo_total_anos), r.fim_contrato,
+               r.status, r.data_solicitacao_aceite, r.prazo_resposta, r.resposta_cliente, r.data_resposta,
+               r.reajuste_proposto_pct, r.motivo_risco, r.observacao] for r in cr.itertuples() if r.contrato_id in ic]
+
     bn = q("SELECT * FROM dim_beneficio")
     beneficios = [[ic[r.contrato_id], r.cargo, r.vr_dia, int(r.dias_mes), r.vr_empresa_mes, r.vt_dia, r.desconto_6pct_mes,
                    r.transporte_empresa_mes, r.beneficios_empresa_mes, r.va_empresa_mes] for r in bn.itertuples()]
@@ -123,7 +128,7 @@ def main():
         # áreas (v2): RH, operação, inventário, recebimento e aditivos
         "tipos_chamado": tipos_ch, "situacoes_receber": sits,
         "ponto": ponto, "movimentacao": movim, "headcount": headc, "pendencias_rh": pend,
-        "chamados": chamados, "inventario": invent, "receber": receber, "aditivos": aditivos,
+        "chamados": chamados, "inventario": invent, "receber": receber, "aditivos": aditivos, "ciclos": ciclos,
     }
     (LAB / "base.json").write_text(json.dumps(base, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 

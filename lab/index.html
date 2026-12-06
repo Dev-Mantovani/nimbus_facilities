@@ -269,6 +269,7 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
     <div><h3 class="pa-h">Mais longe da meta de lucro</h3><div class="scroll" id="pa-piores"></div></div>
     <div><h3 class="pa-h">Capital preso em estoque</h3><div class="scroll" id="pa-estoque"></div></div>
   </div>
+  <div><h3 class="pa-h" id="pa-venc-h">Vencimentos nos próximos 120 dias</h3><div class="scroll" id="pa-venc"></div></div>
   <p class="note">Lucro real = faturamento real − impostos (ISS + PIS/COFINS) − mão de obra − materiais − despesas da sede. Dados 100% fictícios.</p>
 </section>
 
@@ -399,7 +400,7 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
 </div></main>
 <footer class="band"><div class="wrap">Dados 100% fictícios, gerados com semente fixa. Nimbus Facilities, clientes, fornecedores e pessoas foram inventados.</div></footer>
 
-<script src="ferramentas.js?v=20261201f"></script>
+<script src="ferramentas.js?v=20261204a"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -575,6 +576,23 @@ const tabelaConta = (linhas, fmt = mil) => `<table class="conta">${linhas.map(([
 const mi = v => "R$ " + (v / 1e6).toFixed(2).replace(".", ",") + " mi";
 const brl = v => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
+function painelVencimentos() {
+  const D = N.base; if (!D || !D.ciclos) return;
+  const corte = D.meta.corte, dd = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), dbr = x => x ? x.split("-").reverse().join("/") : "—";
+  const atual = {}; for (const r of D.ciclos) if (!atual[r[0]] || r[1] > atual[r[0]][1]) atual[r[0]] = r;
+  const L = Object.values(atual).map(r => ({ r, d: dd(corte, r[3]) })).filter(x => x.d >= 0 && x.d <= 120);
+  const peso = st => ({ "Aceite atrasado": 0, "Em risco": 1, "Aguardando resposta": 2, "Aceite a solicitar": 3, "Aceite recebido": 4 }[st] ?? 5);
+  L.sort((a, b) => peso(a.r[6]) - peso(b.r[6]) || a.d - b.d);
+  const atras = L.filter(x => x.r[6] === "Aceite atrasado").length, risco = L.filter(x => x.r[6] === "Em risco").length;
+  $("pa-venc-h").textContent = `Vencimentos nos próximos 120 dias: ${L.length} contratos · ${atras} com aceite atrasado · ${risco} com cliente em risco`;
+  const cls = st => st === "Aceite atrasado" || st === "Em risco" ? "bad" : st === "Aceite recebido" ? "good" : "";
+  $("pa-venc").innerHTML = `<table class="pa-t"><thead><tr><th>Contrato</th><th>Vencimento</th><th class="r">Dias</th><th>Aceite do cliente</th></tr></thead><tbody>` +
+    L.slice(0, 10).map(({ r, d }) => { const c = D.contratos[r[0]];
+      return `<tr><td><button data-q="O contrato ${esc(c[0])} ${esc(c[1])} vence em ${d} dias. O que o Comercial precisa resolver antes de pedir a prorrogação?">${esc(c[0])}</button> ${esc(c[1])}</td><td>${dbr(r[3])}</td><td class="r">${d}</td><td class="${cls(r[6])}">${esc(r[6])}</td></tr>`; }).join("") +
+    `</tbody></table>` + (L.length > 10 ? `<p class="note">Mais ${L.length - 10} contratos na janela. Pergunte ao Gestor pela carteira inteira.</p>` : "");
+  document.querySelectorAll("#pa-venc [data-q]").forEach(b => b.onclick = () => { $("q").value = b.dataset.q; location.hash = "#agente"; window.scrollTo(0, 0); $("q").focus(); });
+}
+
 function painelCarteira() {
   const D = N.base; if (!D) return;
   const M = D.meta.meses, mes = $("pa-mes").value || M.filter(m => m !== D.meta.incompleto).at(-1), im = M.indexOf(mes);
@@ -640,6 +658,7 @@ function painelCarteira() {
   $("pa-estoque").innerHTML = linhasEst.length ? `<table class="pa-t"><thead><tr><th>Contrato</th><th>O que está preso</th><th class="r">Valor</th></tr></thead><tbody>` +
     linhasEst.slice(0, 8).map(([id, o, v]) => { const c = D.contratos.find(x => x[0] === id); return `<tr><td><button data-q="O que fazer com o estoque parado do contrato ${esc(id)} ${esc(c[1])}?">${esc(id)}</button> ${esc(c[1])}</td><td>${esc(o)}</td><td class="r">${esc(v.replace(/,\d\d$/, ""))}</td></tr>`; }).join("") + `</tbody></table>` + (mais > 0 ? `<p class="note">Mais ${mais} na ferramenta estoque_contrato.</p>` : "")
     : '<p class="note">Detalhe de estoque por item só nos últimos 4 meses.</p>';
+  painelVencimentos();
   document.querySelectorAll("#v-painel [data-q]").forEach(b => b.onclick = () => { $("q").value = b.dataset.q; location.hash = "#agente"; window.scrollTo(0, 0); $("q").focus(); });
 }
 
@@ -792,8 +811,8 @@ const AGENTES = {
     papel: "Recebe a pergunta da diretoria, divide em tarefas, delega para os especialistas certos e escreve o relatório final separando fatos de hipóteses. Não consulta dados diretamente." },
   suprimentos: { nome: "Especialista de Suprimentos (PCM)", curto: "Suprimentos", cor: "#e4002b", ferr: ["ranking_variacao", "explicar_variacao", "consumo_vs_anexo", "estoque_contrato", "inventario_contrato", "visao_geral", "encontrar_contrato"],
     papel: "Analisa custos de materiais, preços, fornecedores, compras fora da política, o estoque dos almoxarifados e o inventário mensal: quem subiu, quanto, se foi efeito preço, efeito quantidade ou item novo, onde há capital parado e onde a contagem diverge do sistema." },
-  contratos: { nome: "Especialista de Contratos", curto: "Contratos", cor: "#5f5f5f", ferr: ["buscar_documentos", "consumo_vs_anexo", "aditivos_contrato", "encontrar_contrato", "buscar_no_drive", "ler_documento_drive"],
-    papel: "Lê contratos, política de compras e manual operacional e diz o que cada cláusula permite: postos, anexo de materiais, repasse, reajuste, SLA e alçadas. Confere o quadro previsto na cláusula 3 contra o ativo e diz se existe termo aditivo para a diferença." },
+  contratos: { nome: "Especialista de Contratos", curto: "Contratos", cor: "#5f5f5f", ferr: ["buscar_documentos", "consumo_vs_anexo", "aditivos_contrato", "renovacao_contrato", "vencimentos_carteira", "encontrar_contrato", "buscar_no_drive", "ler_documento_drive"],
+    papel: "Lê contratos, política de compras e manual operacional e diz o que cada cláusula permite: postos, anexo de materiais, repasse, reajuste, SLA e alçadas. Confere o quadro previsto na cláusula 3 contra o ativo e diz se existe termo aditivo para a diferença. Acompanha o vencimento anual de cada contrato: quem já pediu o aceite da prorrogação, quem respondeu e quem está em risco." },
   controladoria: { nome: "Controladoria", curto: "Controladoria", cor: "#0b6e4f", ferr: ["ranking_lucro", "decomposicao_carteira", "resultado_contrato", "contas_a_receber", "encontrar_contrato"],
     papel: "Acompanha a conta de cada contrato: faturamento real (contratado + reajuste − glosa), impostos, custos de mão de obra e materiais, despesas da sede, lucro real e meta de lucro. Diz quem bateu a meta, quem dá prejuízo e o que derrubou o lucro, e acompanha os títulos a receber. Quando o SLA de um contrato está abaixo da meta, quantifica o efeito em reais no mês: glosa, cobertura de faltas, horas extras e impacto no lucro contra a meta." },
   pessoas: { nome: "Analista de Pessoas", curto: "Pessoas", cor: "#2b59c3", ferr: ["resumo_contrato", "beneficios_contrato", "ponto_contrato", "movimentacao_contrato", "pendencias_rh", "chamados_contrato", "encontrar_contrato"],
@@ -843,6 +862,7 @@ Regras:
 6. Cada fato sobre um contrato começa pelo código dele (ex.: C001: ...), um contrato por fato, e termina com o especialista entre asteriscos (ex.: *Suprimentos*); a página usa o código para montar a ficha do contrato e o retira da frase. Fato que vale para vários contratos começa com "Carteira:" e lista os códigos no texto.
 7d. Ao citar a fonte de um fato, diga também de onde o dado vem, conforme a linha Fonte da ferramenta: ERP (API) para Suprimentos e PCM; Sistema de RH (API) para RH e Departamento Pessoal; servidor de arquivos para Comercial e Contratos, Operação e Controladoria.
 7c. Sempre que o % de chamados no prazo (SLA) de um contrato ficar abaixo da meta dele, peça à controladoria o efeito em reais daquele contrato no mês: glosa da cláusula 6 (valor e % do faturamento), cobertura de faltas, horas extras e o impacto no lucro real contra a meta. Cite o efeito em R$ ao lado do SLA; não conclua sobre SLA sem esse valor.
+7e. Contrato que vence em até 90 dias (ou que a pergunta aponte como perto do vencimento): peça ao especialista de contratos o renovacao_contrato dele, cruze com a saúde do contrato (SLA, glosa e lucro real contra a meta, trazidos pela controladoria) e diga o que o Comercial precisa resolver ANTES de pedir o aceite da prorrogação ao cliente (aditivo pendente, SLA, revisão de preço). Regra do processo: o Comercial pede o aceite 90 dias antes do vencimento, o cliente responde em 30 dias e o silêncio até o vencimento encerra o contrato. Para a carteira, use vencimentos_carteira e cite a receita mensal em risco.
 7b. Sempre que o quadro de um contrato subir ou cair, peça ao especialista de contratos o aditivos_contrato daquele contrato: mudança de quadro sem termo aditivo é não conformidade comercial e muda a conclusão.
 7. Para cada contrato em foco, peça ao especialista de contratos as cláusulas DAQUELE contrato que tratam do assunto, pelo código: materiais = Anexo I e cláusula 5; SLA e glosa = cláusula 6; estoque e almoxarifado = cláusula 8 e manual operacional (seção Estoque no contrato); salários e benefícios = Anexo II; postos = cláusula 3. Não aceite só a política geral. Ele tem buscar_documentos com os 100 contratos e consumo_vs_anexo para a tolerância de 10%.
 8. Ao delegar, passe ao especialista os números que outro especialista já trouxe e que ajudam a tarefa (ex.: diga ao de pessoas que os ativos do C001 subiram em setembro). Antes de escrever uma hipótese como "fraca por falta de dado", confira se algum especialista já trouxe esse dado.
@@ -1025,6 +1045,8 @@ function planilhas() {
       "politica_vr", "vr_dia_base_rs", "coparticipacao_vr_pct", "transporte", "conducoes_por_trajeto", "portaria_12x36", "almoxarifado_local", "va_mensal_rs", "iss_pct"], D.contratos), "01 - Comercial e Contratos"],
     ["Termos aditivos", csv(["contrato_id", "cliente", "numero", "data", "tipo", "impacto_pct", "impacto_rs"],
       zAd.map(r => [...linhaCt(r[0]), r[1], r[2], r[3], r[4], r[5]])), "01 - Comercial e Contratos"],
+    ["Vencimentos e prorrogações", csv(["contrato_id", "cliente", "ciclo", "prazo_total_anos", "inicio_ciclo", "vencimento", "fim_contrato", "situacao", "aceite_pedido_em", "prazo_resposta", "resposta_cliente", "data_resposta", "reajuste_proposto_pct", "motivo_risco", "observacao"],
+      (D.ciclos || []).map(r => [...linhaCt(r[0]), r[1], r[4], r[2], r[3], r[5], r[6], r[7], r[8], r[9], r[10], r[11], r[12], r[13]])), "01 - Comercial e Contratos"],
     ["Benefícios por cargo", csv(["contrato_id", "cliente", "cargo", "vr_dia_rs", "dias_mes", "vr_empresa_mes_rs", "vt_dia_rs", "desconto_6pct_rs", "transporte_empresa_mes_rs", "beneficios_empresa_mes_rs", "va_mensal_rs"],
       D.beneficios.map(r => [...linhaCt(r[0]), ...r.slice(1, 9), r[9]])), "02 - RH e Departamento Pessoal"],
     ["Quadro e ocorrências por mês", csv(["contrato_id", "cliente", "mes", "ativos", "admitidos", "desligados", "faltas", "atestados", "atrasos", "pct_no_prazo", "satisfacao_1a5"], quadro), "02 - RH e Departamento Pessoal"],
@@ -1316,8 +1338,8 @@ async function iniciar() {
   $("hist").innerHTML = HIST.map(h => `<tr><td style="white-space:nowrap">${esc(h[0])}</td><td>${esc(h[1])}</td></tr>`).join("");
   try { const q = localStorage.getItem("nimbus-q"); if (q) $("q").value = q; } catch (e) {}
   $("ans").innerHTML = '<p class="note">Carregando a base…</p>';
-  try { origens(await fetch("origens.json?v=20261201e").then(r => r.json())); } catch (e) { $("orig").innerHTML = '<p class="note">Não foi possível carregar a lista de origens.</p>'; }
-  const [base, docs] = await Promise.all([fetch("base.json?v=20261201e").then(r => r.json()), fetch("docs.json?v=20261201e").then(r => r.json())]);
+  try { origens(await fetch("origens.json?v=20261204a").then(r => r.json())); } catch (e) { $("orig").innerHTML = '<p class="note">Não foi possível carregar a lista de origens.</p>'; }
+  const [base, docs] = await Promise.all([fetch("base.json?v=20261204a").then(r => r.json()), fetch("docs.json?v=20261204a").then(r => r.json())]);
   N.carregar(base, docs);
   const at = base.quadro.filter(r => base.meta.meses[r[1]] === "2026-10").reduce((s, r) => s + r[2], 0);
   const tot = base.custos.reduce((s, r) => s + r[5], 0);
