@@ -1,5 +1,5 @@
 """
-comum.py — peças que os dois sistemas fictícios (ERP e RH) compartilham: carga dos CSVs, chave de API,
+comum.py — peças que os dois sistemas fictícios (Operacional e RH) compartilham: carga dos CSVs, chave de API,
 paginação, filtros e as rotas genéricas (áreas, tabelas e documentos).
 """
 import os
@@ -99,5 +99,5 @@ class Servico:
 
     def base(self, area):
         if area != self.area:
-            raise HTTPException(404, "Esta área não fica neste sistema (veja o ERP, o sistema de RH ou o servidor de arquivos).")
+            raise HTTPException(404, "Esta área não fica neste sistema (veja o Operacional, o sistema de RH ou o servidor de arquivos).")
         return (DADOS / area).resolve()

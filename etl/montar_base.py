@@ -6,7 +6,7 @@ poucas tabelas com as MESMAS chaves (contrato_id e mes) e com as regras de
 negócio aplicadas uma vez só. O agente nunca consulta a API crua.
 
 Três origens, como numa empresa de verdade:
-  - ERP (API na porta 8000, X-API-Key): Suprimentos e PCM
+  - Operacional (API na porta 8000, X-API-Key): Suprimentos e PCM
   - Sistema de RH (API na porta 8200, X-API-Key): RH e Departamento Pessoal
   - servidor de arquivos (porta 8100, login e senha): Corporativo, Comercial e Contratos, Operação e Controladoria
 Uso (com os três no ar):  python etl/montar_base.py
@@ -103,7 +103,7 @@ def corte_txt(nf):
 
 
 def main():
-    print(f"Lendo o ERP em {API}, o sistema de RH em {RH} e o servidor de arquivos em {ARQUIVOS} ...")
+    print(f"Lendo o Operacional em {API}, o sistema de RH em {RH} e o servidor de arquivos em {ARQUIVOS} ...")
     contratos = arquivo("10_comercial_contratos", "contratos")
     fornecedores = buscar("/fornecedores")
     produtos = buscar("/produtos")

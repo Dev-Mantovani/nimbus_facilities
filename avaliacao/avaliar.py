@@ -120,7 +120,7 @@ checar("ferramentas", "Vencimentos: C001 com aceite atrasado e C003 com cliente 
        "C001 Shopping Aurora" in vc.split("Aceite atrasado (")[1].split("\n")[0] and "C003 Indústria Pioneiro" in vc.split("Cliente em risco:")[1].split("\n")[0])
 rc1, rc3 = s.renovacao_contrato("C001"), s.renovacao_contrato("C003")
 checar("ferramentas", "Renovação C001: exige regularizar o aditivo antes de pedir o aceite", "sem termo aditivo" in rc1 and "regularizar" in rc1)
-checar("ferramentas", "Renovação C003: SLA abaixo da meta pesa na prorrogação", "SLA 82,4%" in rc3 and "Em risco" in rc3)
+checar("ferramentas", "Renovação C003: SLA abaixo da meta pesa na prorrogação", "abaixo da meta de 95%" in rc3 and "Em risco" in rc3 and "R$ 22.081,06" in rc3)
 
 print("\nResumo")
 for camada, oks in resultado.items():

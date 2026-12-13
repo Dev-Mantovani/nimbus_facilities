@@ -29,29 +29,29 @@ K = 4
 
 
 # ------------------------------------------------------------ passo 1: ler e quebrar
-ERP = os.environ.get("NIMBUS_API_URL", "http://127.0.0.1:8000")
+OPERACIONAL = os.environ.get("NIMBUS_API_URL", "http://127.0.0.1:8000")
 ARQUIVOS = os.environ.get("NIMBUS_ARQ_URL", "http://127.0.0.1:8100")
 CHAVE = {"X-API-Key": os.environ.get("NIMBUS_API_KEY", "demo-nimbus")}
 RH = os.environ.get("NIMBUS_RH_URL", "http://127.0.0.1:8200")
 CHAVE_RH = {"X-API-Key": os.environ.get("NIMBUS_RH_KEY", "demo-rh")}
 LOGIN = (os.environ.get("NIMBUS_ARQ_USUARIO", "diretoria"), os.environ.get("NIMBUS_ARQ_SENHA", "nimbus-arquivos"))
-AREAS_ERP = ("30_suprimentos",)
+AREAS_OP = ("30_suprimentos",)
 AREAS_RH = ("20_rh",)
 AREAS_SERVIDOR = ("00_corporativo", "10_comercial_contratos", "40_operacoes", "50_controladoria")
 
 
 def _documentos_das_origens():
-    """Baixa os documentos de onde eles ficam: Suprimentos no ERP, RH no sistema de RH, as demais áreas no servidor de arquivos.
+    """Baixa os documentos de onde eles ficam: Suprimentos no Operacional, RH no sistema de RH, as demais áreas no servidor de arquivos.
     Devolve None se algum serviço não estiver no ar (aí lemos da pasta local)."""
     import httpx
     docs = []
     try:
-        with httpx.Client(base_url=ERP, headers=CHAVE, timeout=30) as erp, \
+        with httpx.Client(base_url=OPERACIONAL, headers=CHAVE, timeout=30) as op, \
                 httpx.Client(base_url=RH, headers=CHAVE_RH, timeout=30) as rh, \
                 httpx.Client(base_url=ARQUIVOS, auth=LOGIN, timeout=30) as srv:
-            for area in AREAS_ERP:
-                for cam in erp.get(f"/arvore/{area}").raise_for_status().json():
-                    docs.append((RAIZ / "empresa" / area / cam, erp.get(f"/documento/{area}/{cam}").raise_for_status().text))
+            for area in AREAS_OP:
+                for cam in op.get(f"/arvore/{area}").raise_for_status().json():
+                    docs.append((RAIZ / "empresa" / area / cam, op.get(f"/documento/{area}/{cam}").raise_for_status().text))
             for area in AREAS_RH:
                 for cam in rh.get(f"/arvore/{area}").raise_for_status().json():
                     docs.append((RAIZ / "empresa" / area / cam, rh.get(f"/documento/{area}/{cam}").raise_for_status().text))
@@ -64,13 +64,13 @@ def _documentos_das_origens():
 
 
 def ler_documentos():
-    """Lê os documentos das origens (ERP, sistema de RH e servidor de arquivos); sem os serviços, cai para a pasta empresa/."""
+    """Lê os documentos das origens (Operacional, sistema de RH e servidor de arquivos); sem os serviços, cai para a pasta empresa/."""
     docs = _documentos_das_origens()
     if docs is not None:
-        print(f"  {len(docs)} documentos baixados das origens (ERP, sistema de RH e servidor de arquivos)")
+        print(f"  {len(docs)} documentos baixados das origens (Operacional, sistema de RH e servidor de arquivos)")
         yield from sorted(docs, key=lambda d: str(d[0]))
         return
-    print("  ERP, sistema de RH ou servidor de arquivos fora do ar: lendo a pasta empresa/ local")
+    print("  Operacional, sistema de RH ou servidor de arquivos fora do ar: lendo a pasta empresa/ local")
     for arq in sorted(DOCS.rglob("*")):
         if arq.suffix == ".md":
             yield arq, arq.read_text(encoding="utf-8")

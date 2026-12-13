@@ -1,73 +1,73 @@
 mes,centro_custo,rateio_pct,valor
-2025-12,Diretoria de Operações,22.0,316080.68
-2025-12,Recursos Humanos e DP,24.0,344815.29
-2025-12,Financeiro e Controladoria,18.0,258611.46
-2025-12,Suprimentos corporativo,14.0,201142.25
-2025-12,Tecnologia da Informação,12.0,172407.64
-2025-12,Comercial,10.0,143673.04
-2026-01,Diretoria de Operações,22.0,315781.93
-2026-01,Recursos Humanos e DP,24.0,344489.38
-2026-01,Financeiro e Controladoria,18.0,258367.04
-2026-01,Suprimentos corporativo,14.0,200952.14
-2026-01,Tecnologia da Informação,12.0,172244.69
-2026-01,Comercial,10.0,143537.24
-2026-02,Diretoria de Operações,22.0,317834.24
-2026-02,Recursos Humanos e DP,24.0,346728.26
-2026-02,Financeiro e Controladoria,18.0,260046.2
-2026-02,Suprimentos corporativo,14.0,202258.15
-2026-02,Tecnologia da Informação,12.0,173364.13
-2026-02,Comercial,10.0,144470.11
-2026-03,Diretoria de Operações,22.0,318921.82
-2026-03,Recursos Humanos e DP,24.0,347914.71
-2026-03,Financeiro e Controladoria,18.0,260936.03
-2026-03,Suprimentos corporativo,14.0,202950.25
-2026-03,Tecnologia da Informação,12.0,173957.35
-2026-03,Comercial,10.0,144964.46
-2026-04,Diretoria de Operações,22.0,319604.38
-2026-04,Recursos Humanos e DP,24.0,348659.33
-2026-04,Financeiro e Controladoria,18.0,261494.49
-2026-04,Suprimentos corporativo,14.0,203384.61
-2026-04,Tecnologia da Informação,12.0,174329.66
-2026-04,Comercial,10.0,145274.72
-2026-05,Diretoria de Operações,22.0,321530.29
-2026-05,Recursos Humanos e DP,24.0,350760.32
-2026-05,Financeiro e Controladoria,18.0,263070.24
-2026-05,Suprimentos corporativo,14.0,204610.18
-2026-05,Tecnologia da Informação,12.0,175380.16
-2026-05,Comercial,10.0,146150.13
-2026-06,Diretoria de Operações,22.0,322385.04
-2026-06,Recursos Humanos e DP,24.0,351692.77
-2026-06,Financeiro e Controladoria,18.0,263769.58
-2026-06,Suprimentos corporativo,14.0,205154.11
-2026-06,Tecnologia da Informação,12.0,175846.38
-2026-06,Comercial,10.0,146538.65
-2026-07,Diretoria de Operações,22.0,323056.93
-2026-07,Recursos Humanos e DP,24.0,352425.74
-2026-07,Financeiro e Controladoria,18.0,264319.3
-2026-07,Suprimentos corporativo,14.0,205581.68
-2026-07,Tecnologia da Informação,12.0,176212.87
-2026-07,Comercial,10.0,146844.06
-2026-08,Diretoria de Operações,22.0,324112.67
-2026-08,Recursos Humanos e DP,24.0,353577.46
-2026-08,Financeiro e Controladoria,18.0,265183.1
-2026-08,Suprimentos corporativo,14.0,206253.52
-2026-08,Tecnologia da Informação,12.0,176788.73
-2026-08,Comercial,10.0,147323.94
-2026-09,Diretoria de Operações,22.0,325448.64
-2026-09,Recursos Humanos e DP,24.0,355034.88
-2026-09,Financeiro e Controladoria,18.0,266276.16
-2026-09,Suprimentos corporativo,14.0,207103.68
-2026-09,Tecnologia da Informação,12.0,177517.44
-2026-09,Comercial,10.0,147931.2
-2026-10,Diretoria de Operações,22.0,326545.3
-2026-10,Recursos Humanos e DP,24.0,356231.24
-2026-10,Financeiro e Controladoria,18.0,267173.43
-2026-10,Suprimentos corporativo,14.0,207801.56
-2026-10,Tecnologia da Informação,12.0,178115.62
-2026-10,Comercial,10.0,148429.68
-2026-11,Diretoria de Operações,22.0,218304.06
-2026-11,Recursos Humanos e DP,24.0,238149.89
-2026-11,Financeiro e Controladoria,18.0,178612.42
-2026-11,Suprimentos corporativo,14.0,138920.77
-2026-11,Tecnologia da Informação,12.0,119074.94
-2026-11,Comercial,10.0,99229.12
+2025-12,Diretoria de Operações,22.0,569454.86
+2025-12,Recursos Humanos e DP,24.0,621223.48
+2025-12,Financeiro e Controladoria,18.0,465917.61
+2025-12,Suprimentos corporativo,14.0,362380.36
+2025-12,Tecnologia da Informação,12.0,310611.74
+2025-12,Comercial,10.0,258843.12
+2026-01,Diretoria de Operações,22.0,564343.59
+2026-01,Recursos Humanos e DP,24.0,615647.55
+2026-01,Financeiro e Controladoria,18.0,461735.66
+2026-01,Suprimentos corporativo,14.0,359127.74
+2026-01,Tecnologia da Informação,12.0,307823.78
+2026-01,Comercial,10.0,256519.81
+2026-02,Diretoria de Operações,22.0,565819.44
+2026-02,Recursos Humanos e DP,24.0,617257.57
+2026-02,Financeiro e Controladoria,18.0,462943.18
+2026-02,Suprimentos corporativo,14.0,360066.92
+2026-02,Tecnologia da Informação,12.0,308628.79
+2026-02,Comercial,10.0,257190.66
+2026-03,Diretoria de Operações,22.0,567212.18
+2026-03,Recursos Humanos e DP,24.0,618776.93
+2026-03,Financeiro e Controladoria,18.0,464082.7
+2026-03,Suprimentos corporativo,14.0,360953.21
+2026-03,Tecnologia da Informação,12.0,309388.46
+2026-03,Comercial,10.0,257823.72
+2026-04,Diretoria de Operações,22.0,568108.04
+2026-04,Recursos Humanos e DP,24.0,619754.22
+2026-04,Financeiro e Controladoria,18.0,464815.66
+2026-04,Suprimentos corporativo,14.0,361523.3
+2026-04,Tecnologia da Informação,12.0,309877.11
+2026-04,Comercial,10.0,258230.93
+2026-05,Diretoria de Operações,22.0,569348.8
+2026-05,Recursos Humanos e DP,24.0,621107.78
+2026-05,Financeiro e Controladoria,18.0,465830.84
+2026-05,Suprimentos corporativo,14.0,362312.87
+2026-05,Tecnologia da Informação,12.0,310553.89
+2026-05,Comercial,10.0,258794.91
+2026-06,Diretoria de Operações,22.0,569930.23
+2026-06,Recursos Humanos e DP,24.0,621742.07
+2026-06,Financeiro e Controladoria,18.0,466306.55
+2026-06,Suprimentos corporativo,14.0,362682.88
+2026-06,Tecnologia da Informação,12.0,310871.04
+2026-06,Comercial,10.0,259059.2
+2026-07,Diretoria de Operações,22.0,570727.81
+2026-07,Recursos Humanos e DP,24.0,622612.16
+2026-07,Financeiro e Controladoria,18.0,466959.12
+2026-07,Suprimentos corporativo,14.0,363190.43
+2026-07,Tecnologia da Informação,12.0,311306.08
+2026-07,Comercial,10.0,259421.73
+2026-08,Diretoria de Operações,22.0,570922.53
+2026-08,Recursos Humanos e DP,24.0,622824.58
+2026-08,Financeiro e Controladoria,18.0,467118.44
+2026-08,Suprimentos corporativo,14.0,363314.34
+2026-08,Tecnologia da Informação,12.0,311412.29
+2026-08,Comercial,10.0,259510.24
+2026-09,Diretoria de Operações,22.0,573817.35
+2026-09,Recursos Humanos e DP,24.0,625982.56
+2026-09,Financeiro e Controladoria,18.0,469486.92
+2026-09,Suprimentos corporativo,14.0,365156.49
+2026-09,Tecnologia da Informação,12.0,312991.28
+2026-09,Comercial,10.0,260826.07
+2026-10,Diretoria de Operações,22.0,574017.09
+2026-10,Recursos Humanos e DP,24.0,626200.46
+2026-10,Financeiro e Controladoria,18.0,469650.34
+2026-10,Suprimentos corporativo,14.0,365283.6
+2026-10,Tecnologia da Informação,12.0,313100.23
+2026-10,Comercial,10.0,260916.86
+2026-11,Diretoria de Operações,22.0,385303.42
+2026-11,Recursos Humanos e DP,24.0,420331.0
+2026-11,Financeiro e Controladoria,18.0,315248.25
+2026-11,Suprimentos corporativo,14.0,245193.08
+2026-11,Tecnologia da Informação,12.0,210165.5
+2026-11,Comercial,10.0,175137.92

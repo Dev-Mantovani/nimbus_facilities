@@ -91,8 +91,8 @@ button:disabled{opacity:.45;cursor:default}
 .kpis b{display:block;font-size:22px;font-weight:800;font-stretch:112%;line-height:1.15;white-space:nowrap}
 .kpis em{display:block;font-style:normal;font-size:12px;color:var(--mut)}
 .kpis b.bad{color:var(--red)}.kpis b.warn{color:#8a5a00}.kpis b.good{color:#0b6e4f}
-.conta{width:100%;border-collapse:collapse;font-size:12.5px;margin:0 0 14px}
-.conta td{padding:3px 0;border-bottom:1px solid #eee}.conta td+td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.conta{width:100%;border-collapse:collapse;font-size:12px;margin:0 0 14px}
+.conta td{padding:3px 0;border-bottom:1px solid #eee}.conta td:first-child{padding-right:10px}.conta td+td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .conta tr.tot td{font-weight:800;border-top:1.5px solid var(--ink);border-bottom:0}.conta tr.tot+tr td{border-top:0}
 .conta .neg{color:var(--red)}.conta .pos{color:#0b6e4f}
 .dos-bd{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:16px;padding:12px 16px}
@@ -374,7 +374,7 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
   <h2>Como as peças se ligam</h2>
   <p class="sub">Números e regras chegam ao agente por caminhos diferentes. O Claude só conversa com as ferramentas, nunca com a planilha crua.</p>
   <div class="flow">
-    <div class="mcp"><b>API do ERP</b><span>Suprimentos e PCM. Acesso por chave.</span></div>
+    <div class="mcp"><b>API do Operacional</b><span>Suprimentos e PCM. Acesso por chave.</span></div>
     <div class="mcp"><b>API do Sistema de RH</b><span>RH e Departamento Pessoal. Acesso por chave.</span></div>
     <div class="mcp"><b>Servidor de arquivos</b><span>Corporativo, Comercial e Contratos, Operação e Controladoria. Acesso por login.</span></div>
     <div class="mcp"><b>Base gerencial (ETL)</b><span>Junta as três origens por contrato e mês, com as regras aplicadas uma vez</span></div>
@@ -383,7 +383,7 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
     <div class="rag"><b>Pedaços + índice</b><span>Um pedaço por cláusula, com o título na frente</span></div>
     <div class="rag"><b>buscar_documentos</b><span>Os trechos mais parecidos com a pergunta</span></div>
     <div style="grid-column:span 2"><b>Gestor e equipe (Claude)</b><span>Delega aos especialistas, cruza e escreve o relatório</span></div>
-    <div style="grid-column:span 2"><b>Relatório</b><span>Fatos com fonte (ERP, Sistema de RH ou servidor de arquivos), hipóteses com evidência</span></div>
+    <div style="grid-column:span 2"><b>Relatório</b><span>Fatos com fonte (Operacional, Sistema de RH ou servidor de arquivos), hipóteses com evidência</span></div>
   </div>
   <h3>As histórias escondidas nos dados</h3>
   <p class="sub">O gerador plantou seis acontecimentos. Pergunte ao agente antes de abrir o gabarito.</p>
@@ -394,13 +394,13 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
   <div class="scroll"><table id="evt" hidden><thead><tr><th>Teste</th><th>Camada</th><th class="r">Resultado</th></tr></thead><tbody></tbody></table></div>
   <p class="note" id="evr"></p>
   <h3>Rodar localmente</h3>
-  <p class="sub">O kit completo em Python (gerador, ERP, sistema de RH e servidor de arquivos em FastAPI, ETL, RAG com embeddings e servidor MCP para o Claude Desktop) está no repositório do projeto. Este laboratório usa a mesma base, exportada para o navegador.</p>
+  <p class="sub">O kit completo em Python (gerador, Operacional, sistema de RH e servidor de arquivos em FastAPI, ETL, RAG com embeddings e servidor MCP para o Claude Desktop) está no repositório do projeto. Este laboratório usa a mesma base, exportada para o navegador.</p>
 </section>
 
 </div></main>
 <footer class="band"><div class="wrap">Dados 100% fictícios, gerados com semente fixa. Nimbus Facilities, clientes, fornecedores e pessoas foram inventados.</div></footer>
 
-<script src="ferramentas.js?v=20261204a"></script>
+<script src="ferramentas.js?v=20261211d"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -440,28 +440,28 @@ const HIST = [["C001 Shopping Aurora", "Ala nova em set/2026: +14 auxiliares de 
   ["C005 Ed. Corporativo Atlântico (estoque)", "Os equipamentos dos andares devolvidos voltaram ao almoxarifado em 01/08/2026 e estão parados há mais de 60 dias: cerca de R$ 55,7 mil, que a política manda remanejar."],
   ["Todos", "Novembro de 2026 vai só até o dia 20. Quem não corta o mês vê uma queda falsa."]];
 const EXEMPLO = {
-  chamadas: [["ranking_variacao", { categoria: "Materiais de limpeza", meses: 3 }], ["explicar_variacao", { contrato_id: "C001" }],
-    ["explicar_variacao", { contrato_id: "C002" }], ["explicar_variacao", { contrato_id: "C019" }],
+  chamadas: [["ranking_variacao", { categoria: "Materiais de limpeza", meses: 3 }], ["explicar_variacao", { contrato_id: "C006" }],
+    ["explicar_variacao", { contrato_id: "C001" }], ["explicar_variacao", { contrato_id: "C002" }],
     ["buscar_documentos", { pergunta: "ampliação de postos termo aditivo", contrato_id: "C001" }],
     ["buscar_documentos", { pergunta: "materiais não listados no Anexo I repasse aprovação", contrato_id: "C002" }],
     ["buscar_documentos", { pergunta: "reajuste de tabela de fornecedor acima de 8%" }]],
   texto: `## Resumo
-Três contratos concentram a alta, com causas diferentes: o Shopping Aurora cresceu (mais pessoas), o Hospital Vida passou a comprar um item fora do contrato e o Hospital Portal tem alta difusa. Os três carregam o reajuste do papel toalha, acima do limite da política.
+O maior aumento em reais é do Planalto Central, mas ele é o maior contrato da carteira e está dentro do orçamento: a alta ali é preço de papel toalha. Os dois casos que pedem ação são o Shopping Aurora, que cresceu de quadro sem termo aditivo, e o Hospital Vida, que passou a comprar um item fora do Anexo I. O reajuste do papel toalha, acima do limite da política, atravessa os três.
 ## Fatos
-- **Shopping Aurora (C001):** R$ 22.031 → R$ 27.595 por mês (+25,3%). Ativos médios 130 → 138, com 18 admitidos em set/26. Custo por ativo +18%. 31,6% acima do orçamento. *ranking_variacao, explicar_variacao*
-- **Hospital Vida (C002):** R$ 33.209 → R$ 37.970 por mês (+14,3%) com quadro estável. O item P040, desinfetante hospitalar de alto nível, é novo: R$ 4.262 por mês, todo da Sanitas Hospitalar. *explicar_variacao*
-- **Hospital Portal (C019):** R$ 21.873 → R$ 24.381 por mês (+11,5%), quadro estável, 5 compras fora do homologado e R$ 942 pagos acima da tabela. *explicar_variacao*
-- **Papel toalha (P008):** preço médio de R$ 65,91 para R$ 75,44 no Aurora (+14,5%), com efeito preço nos três contratos. *explicar_variacao*
+- **Centro Administrativo Planalto Central (C006):** R$ 388.777 → R$ 410.580 por mês (+5,6%), com quadro estável (2.830 → 2.829 ativos) e 0,1% abaixo do orçamento. O papel toalha responde por R$ 23.816 do aumento, dos quais R$ 13.310 são efeito preço. *ranking_variacao, explicar_variacao*
+- **Shopping Aurora (C001):** R$ 19.355 → R$ 24.784 por mês (+28,0%). Ativos médios 129 → 139, com 16 admitidos em set/26. Custo por ativo +18,5%. 18,2% acima do orçamento. *explicar_variacao*
+- **Hospital Vida (C002):** R$ 35.163 → R$ 39.994 por mês (+13,7%) com quadro estável. O item P040, desinfetante hospitalar de alto nível, é novo: R$ 4.271 por mês, todo da Sanitas Hospitalar. 11,5% acima do orçamento. *explicar_variacao*
+- **Papel toalha (P008):** o preço médio sobe em toda a carteira, de R$ 61,56 para R$ 72,58 no Planalto Central e de R$ 65,07 para R$ 71,88 no Aurora. *explicar_variacao*
 - **Regras:** ampliar postos exige termo aditivo (C001, cláusula 3); item fora do Anexo I só é repassado com aprovação prévia do cliente (C002, cláusula 5); reajuste de fornecedor acima de 8% exige renegociação (política de compras, item 5). *buscar_documentos*
 ## Hipóteses
 - **Aurora: ampliação sem aditivo (forte).** O salto do quadro em setembro explica a maior parte pelo efeito quantidade. Sem termo aditivo, a Nimbus absorve postos que o contrato não prevê.
 - **Vida: compra fora do anexo (forte), sem aprovação (média).** Quase 90% da alta vem do P040; não há registro de aprovação na base.
-- **Papel toalha: reajuste aceito fora da política (forte).** Cerca de 15%, acima do limite de 8%.
-- **Portal: consumo maior sem causa estrutural (fraca).** Soma de pequenos efeitos; acompanhar mais um mês.
+- **Papel toalha: reajuste aceito fora da política (forte).** Cerca de 15%, acima do limite de 8%. No Planalto Central, pelo volume, isso sozinho vale mais de R$ 13 mil por mês.
+- **Planalto Central: consumo sob controle (forte).** Quadro estável e realizado dentro do orçamento; não há caso a abrir além do preço.
 ## Próximos passos
 - Conferir se há termo aditivo para os novos postos do Aurora.
 - Pedir ao gestor do Hospital Vida a aprovação do P040 para viabilizar o repasse.
-- Renegociar ou recotar o papel toalha da Brilho Sul.
+- Renegociar ou recotar o papel toalha da Brilho Sul, começando pelo Planalto Central, onde o volume é maior.
 ## O que falta para confirmar
 Termos aditivos, aprovações de clientes e a justificativa do reajuste do fornecedor não estão na base.` };
 
@@ -536,7 +536,8 @@ function kpisContrato(ci) {
   return k;
 }
 const pct1 = v => (v > 0 ? "+" : "") + v.toFixed(1).replace(".", ",") + "%";
-const mil = v => "R$ " + (v / 1000).toFixed(1).replace(".", ",") + " mil";
+const mil = v => Math.abs(v) >= 1e6 ? "R$ " + (v / 1e6).toFixed(2).replace(".", ",") + " mi"
+  : "R$ " + (v / 1000).toFixed(1).replace(".", ",") + " mil";
 function sparkContrato(k) {
   const M = N.base.meta.meses, mx = Math.max(...k.real, ...k.prev) * 1.1 || 1, w = 100 / M.length;
   return `<svg viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Compras mensais de materiais">` +
@@ -572,7 +573,7 @@ function linhasConta(f, issTxt, transpTxt, bateu) {
     ["Meta de lucro", f[11], "meta"], ["Lucro real", f[10], "tot " + (bateu ? "pos" : "neg")],
     [bateu ? "Sobrou sobre a meta" : "Faltou para a meta", Math.abs(f[10] - f[11]), "dif"]];
 }
-const tabelaConta = (linhas, fmt = mil) => `<table class="conta">${linhas.map(([l, v, cl]) => `<tr class="${cl.includes("tot") ? "tot" : cl}"><td>${esc(l)}</td><td class="${cl.replace(/tot|meta|dif|sub|mo/, "").trim()}">${esc(fmt(v))}</td></tr>`).join("")}</table>`;
+const tabelaConta = (linhas, fmt = brl) => `<table class="conta">${linhas.map(([l, v, cl]) => `<tr class="${cl.includes("tot") ? "tot" : cl}"><td>${esc(l)}</td><td class="${cl.replace(/tot|meta|dif|sub|mo/, "").trim()}">${esc(fmt(v))}</td></tr>`).join("")}</table>`;
 const mi = v => "R$ " + (v / 1e6).toFixed(2).replace(".", ",") + " mi";
 const brl = v => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
@@ -612,7 +613,7 @@ function painelCarteira() {
     ["Capital preso em estoque", cap ? mil(+cap.replace(/[R$\s.]/g, "").replace(",", ".")) : "—", tot ? `de ${mi(+tot.replace(/[R$\s.]/g, "").replace(",", "."))} em estoque · parado há mais de 60 dias ou acima de 1,5 mês` : "detalhe só nos últimos 4 meses", cap ? "bad" : ""]]
     .map(([l, v, sub, cl]) => `<div><span>${esc(l)}</span><b class="${cl}">${esc(v)}</b><em>${esc(sub)}</em></div>`).join("");
   $("pa-conta-h").textContent = `Conta da carteira em ${mes}`;
-  $("pa-conta").innerHTML = tabelaConta(linhasConta(f, "ISS", "Transporte (VT e fretado)", bateuCart), mi);
+  $("pa-conta").innerHTML = tabelaConta(linhasConta(f, "ISS", "Transporte (VT e fretado)", bateuCart), brl);
 
   // gráfico: lucro real (barras) e meta (linha tracejada), mesmo eixo em R$
   const serie = M.map((m, i) => { const l = D.financeiro.filter(r => r[1] === i); return { m, i, lucro: soma(l, 10), meta: soma(l, 11), inc: m === D.meta.incompleto }; });
@@ -760,12 +761,18 @@ function painel(t) {
 }
 
 /* ---------- linha do tempo ---------- */
-let t0 = 0, passo = 0;
-function limparTL() { $("tl").innerHTML = '<li class="empty">Nenhuma chamada ainda.</li>'; passo = 0; t0 = performance.now(); abrirTL(true); $("tlinfo").textContent = ""; }
+let t0 = 0, passo = 0, nEsp = 0;
+function limparTL() { $("tl").innerHTML = '<li class="empty">Nenhuma chamada ainda.</li>'; passo = 0; t0 = performance.now(); abrirTL(true); nEsp = 0; $("tlinfo").textContent = ""; }
 /* durante a pergunta a linha do tempo fica aberta; no fim ela recolhe e a resposta ganha a largura */
 function abrirTL(sim) { const b = $("tlbox"); if (b) b.open = sim; }
 document.addEventListener("toggle", e => { if (e.target.id === "tlbox") e.target.closest(".grid").classList.toggle("tl-min", !e.target.open); }, true);
-function fecharTL() { if (!passo) return; const sg = (performance.now() - t0) / 1000; $("tlinfo").textContent = `${passo} ${passo > 1 ? "chamadas" : "chamada"}` + (sg >= 1 ? ` em ${sg.toFixed(0)} s` : ""); abrirTL(false); }
+function fecharTL() {
+  if (!passo) return;
+  const sg = (performance.now() - t0) / 1000, ferr = passo - nEsp;
+  $("tlinfo").textContent = [nEsp ? `${nEsp} ${nEsp > 1 ? "especialistas" : "especialista"}` : "", `${ferr} ${ferr === 1 ? "ferramenta" : "ferramentas"}`,
+    `${nEsp + 1} ${nEsp ? "consultas" : "consulta"} ao Claude`, sg >= 1 ? `${sg.toFixed(0)} s` : ""].filter(Boolean).join(" · ");
+  abrirTL(false);
+}
 function addStop(nome, args, res, erro, o = {}) {
   if (!passo) $("tl").innerHTML = "";
   passo++;
@@ -826,7 +833,7 @@ function mudarModo(m) { modo = m; }
 
 function origens(O) {
   const box = $("orig"), vis = $("origv");
-  const ger = [["erp", O.erp], ["rh", O.rh], ["servidor", O.servidor]];
+  const ger = [["operacional", O.operacional], ["rh", O.rh], ["servidor", O.servidor]];
   box.innerHTML = ger.map(([k, o]) => `<div><b>${esc(o.nome)}</b>
     <div class="meta">${esc(o.areas.join(" · "))}<br>Acesso: ${esc(o.acesso)}<br>Documentação interativa (local): <a href="${esc(o.docs)}" target="_blank" rel="noopener">${esc(o.docs)}</a>
     <br>${Object.values(o.documentos).reduce((a, b) => a + b, 0)} documentos e ${o.tabelas.length} tabelas</div>
@@ -860,7 +867,7 @@ Regras:
 4. Delegue em paralelo, na mesma rodada, as tarefas que não dependem uma da outra (ex.: suprimentos e contratos ao mesmo tempo).
 5. "Materiais" sem categoria = todas as categorias; peça isso ao especialista de suprimentos.
 6. Cada fato sobre um contrato começa pelo código dele (ex.: C001: ...), um contrato por fato, e termina com o especialista entre asteriscos (ex.: *Suprimentos*); a página usa o código para montar a ficha do contrato e o retira da frase. Fato que vale para vários contratos começa com "Carteira:" e lista os códigos no texto.
-7d. Ao citar a fonte de um fato, diga também de onde o dado vem, conforme a linha Fonte da ferramenta: ERP (API) para Suprimentos e PCM; Sistema de RH (API) para RH e Departamento Pessoal; servidor de arquivos para Comercial e Contratos, Operação e Controladoria.
+7d. Ao citar a fonte de um fato, diga também de onde o dado vem, conforme a linha Fonte da ferramenta: Operacional (API) para Suprimentos e PCM; Sistema de RH (API) para RH e Departamento Pessoal; servidor de arquivos para Comercial e Contratos, Operação e Controladoria.
 7c. Sempre que o % de chamados no prazo (SLA) de um contrato ficar abaixo da meta dele, peça à controladoria o efeito em reais daquele contrato no mês: glosa da cláusula 6 (valor e % do faturamento), cobertura de faltas, horas extras e o impacto no lucro real contra a meta. Cite o efeito em R$ ao lado do SLA; não conclua sobre SLA sem esse valor.
 7e. Contrato que vence em até 90 dias (ou que a pergunta aponte como perto do vencimento): peça ao especialista de contratos o renovacao_contrato dele, cruze com a saúde do contrato (SLA, glosa e lucro real contra a meta, trazidos pela controladoria) e diga o que o Comercial precisa resolver ANTES de pedir o aceite da prorrogação ao cliente (aditivo pendente, SLA, revisão de preço). Regra do processo: o Comercial pede o aceite 90 dias antes do vencimento, o cliente responde em 30 dias e o silêncio até o vencimento encerra o contrato. Para a carteira, use vencimentos_carteira e cite a receita mensal em risco.
 7b. Sempre que o quadro de um contrato subir ou cair, peça ao especialista de contratos o aditivos_contrato daquele contrato: mudança de quadro sem termo aditivo é não conformidade comercial e muda a conclusão.
@@ -882,6 +889,7 @@ async function perguntarMesa(q) {
     execute: async (input, ctx) => {
       const k = String(input.agente || ""), a = AGENTES[k];
       if (!a || k === "gerente") throw new Error("Especialista inexistente. Use suprimentos, contratos, controladoria, pessoas ou assistente.");
+      nEsp++;
       const li = addStop("delega para " + a.nome, { tarefa: input.tarefa }, "Aguardando a resposta…", null, { ag: "gerente", del: true });
       const tools = todasFerr().filter(f => a.ferr.includes(f.name)).map(f => embrulhar(f, k));
       const prompt = `Você é o ${a.nome} da Nimbus Facilities, empresa FICTÍCIA de facilities (dados de estudo). ${a.papel}
@@ -922,7 +930,7 @@ function exemplo() {
   limparTL(); $("q").value = PERGUNTAS[0];
   EXEMPLO.chamadas.forEach(([n, a]) => addStop(n, a, rodar(n, a)));
   $("tl").scrollTop = 0;
-  $("ans").innerHTML = '<p class="note">Exemplo gravado: resposta do Claude em 26/11/2026 com estas mesmas chamadas.</p>' + painel(EXEMPLO.texto);
+  $("ans").innerHTML = '<p class="note">Exemplo gravado: resposta do Claude em 11/12/2026 com estas mesmas chamadas.</p>' + painel(EXEMPLO.texto);
   ultima = { q: PERGUNTAS[0], text: EXEMPLO.texto }; mostrarSalvar(); fecharTL();
 }
 
@@ -1338,8 +1346,8 @@ async function iniciar() {
   $("hist").innerHTML = HIST.map(h => `<tr><td style="white-space:nowrap">${esc(h[0])}</td><td>${esc(h[1])}</td></tr>`).join("");
   try { const q = localStorage.getItem("nimbus-q"); if (q) $("q").value = q; } catch (e) {}
   $("ans").innerHTML = '<p class="note">Carregando a base…</p>';
-  try { origens(await fetch("origens.json?v=20261204a").then(r => r.json())); } catch (e) { $("orig").innerHTML = '<p class="note">Não foi possível carregar a lista de origens.</p>'; }
-  const [base, docs] = await Promise.all([fetch("base.json?v=20261204a").then(r => r.json()), fetch("docs.json?v=20261204a").then(r => r.json())]);
+  try { origens(await fetch("origens.json?v=20261211d").then(r => r.json())); } catch (e) { $("orig").innerHTML = '<p class="note">Não foi possível carregar a lista de origens.</p>'; }
+  const [base, docs] = await Promise.all([fetch("base.json?v=20261211d").then(r => r.json()), fetch("docs.json?v=20261211d").then(r => r.json())]);
   N.carregar(base, docs);
   const at = base.quadro.filter(r => base.meta.meses[r[1]] === "2026-10").reduce((s, r) => s + r[2], 0);
   const tot = base.custos.reduce((s, r) => s + r[5], 0);

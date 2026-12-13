@@ -42,7 +42,7 @@ Termos aditivos assinados, com tipo e impacto no faturamento. Mudança de quadro
 
 Um registro por contrato e por ano de vigência: vencimento, pedido de aceite ao cliente, resposta e situação.
 
-323 linhas · 19 colunas
+306 linhas · 19 colunas
 
 | Coluna | O que é |
 | --- | --- |

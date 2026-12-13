@@ -36,7 +36,7 @@
     return { ant: todos.slice(-2 * n, -n), rec: todos.slice(-n), aviso };
   }
   const idxMes = m => D.meta.meses.indexOf(m);
-  const ORIGEM = { sup: "ERP (API) · Suprimentos e PCM", rh: "Sistema de RH (API) · RH e Departamento Pessoal", ctr: "Servidor de arquivos · Comercial e Contratos",
+  const ORIGEM = { sup: "Operacional (API) · Suprimentos e PCM", rh: "Sistema de RH (API) · RH e Departamento Pessoal", ctr: "Servidor de arquivos · Comercial e Contratos",
     ope: "Servidor de arquivos · Operação", cont: "Servidor de arquivos · Controladoria" };
   const F = (...k) => "Fonte: " + k.map(x => ORIGEM[x]).join("; ") + ".";
   const fonte = F("sup", "ctr");

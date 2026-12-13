@@ -36,7 +36,7 @@ Cada chamado: tipo, prioridade, prazo, tempo de atendimento e se foi no prazo. A
 
 Escala de cada posto: turno, horário e quantidade.
 
-1.198 linhas · 7 colunas
+1.068 linhas · 7 colunas
 
 | Coluna | O que é |
 | --- | --- |
@@ -83,7 +83,7 @@ Inspeção mensal por área, com nota e itens não conformes.
 
 Postos previstos por contrato e cargo (cláusula 3).
 
-715 linhas · 3 colunas
+648 linhas · 3 colunas
 
 | Coluna | O que é |
 | --- | --- |

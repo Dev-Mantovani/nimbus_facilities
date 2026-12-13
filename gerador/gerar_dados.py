@@ -154,15 +154,20 @@ def dia_aleatorio(p: pd.Period, ate=None):
 def gerar_contratos():
     nomes_seg = list(SEGMENTOS)
     linhas, usados = [], set()
+    # a carteira imita a de uma empresa real: muitos contratos pequenos, poucos grandes e um contrato âncora
     fixos = [("Shopping", "Aurora", 130), ("Hospital", "Vida", 160), ("Indústria", "Pioneiro", 70),
-             ("Escola", "Horizonte", 45), ("Corporativo", "Atlântico", 80)]
+             ("Escola", "Horizonte", 45), ("Corporativo", "Atlântico", 80),
+             ("Órgão Público", "Planalto Central", 2850),   # âncora da carteira, perto de R$ 20 mi por mês
+             ("Logística", "Porto Seco", 760), ("Hospital", "São Lucas", 690),        # perto de R$ 5 mi
+             ("Corporativo", "Torre Norte", 390), ("Shopping", "Praça Maior", 305),
+             ("Hospital", "Santa Clara", 310)]                                        # perto de R$ 2 mi
     for i in range(N_CONTRATOS):
         if i < len(fixos):
             seg, nome, hc = fixos[i]
         else:
             seg = rng.choice(nomes_seg, p=[.12, .10, .16, .14, .16, .12, .10, .10])
             nome = rng.choice(NOMES_CLIENTE)
-            hc = int(np.clip(rng.lognormal(np.log(42), .55), 8, 220))
+            hc = int(np.clip(rng.lognormal(np.log(22), .80), 5, 115))
         cliente = f"{SEGMENTOS[seg][0]} {nome}"
         while cliente in usados:
             cliente = f"{SEGMENTOS[seg][0]} {nome} {rng.choice(['II', 'Norte', 'Sul', 'Leste', 'Oeste', 'Centro'])}"

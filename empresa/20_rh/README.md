@@ -20,7 +20,7 @@ Todos os dados desta pasta são fictícios, criados para estudo de RAG e agentes
 
 Admissões do período, com tipo (reposição ou ampliação de posto).
 
-1.478 linhas · 7 colunas
+2.558 linhas · 7 colunas
 
 | Coluna | O que é |
 | --- | --- |
@@ -99,7 +99,7 @@ Cadastro de todos os colaboradores, ativos e desligados, com cargo, escala, cent
 
 Desligamentos com tipo, motivo, tempo de casa e aviso prévio.
 
-1.488 linhas · 10 colunas
+2.568 linhas · 10 colunas
 
 | Coluna | O que é |
 | --- | --- |
@@ -228,7 +228,7 @@ Ficha de presença de cada colaborador por mês: dias previstos e trabalhados, f
 
 Verbas de cada rescisão: saldo, aviso, férias, 13º, multa de FGTS e total.
 
-1.488 linhas · 14 colunas
+2.568 linhas · 14 colunas
 
 | Coluna | O que é |
 | --- | --- |

@@ -1,19 +1,19 @@
 # Analista Operacional IA: RAG + MCP numa empresa de facilities fictícia
 
-Um agente que responde perguntas de gestão como *"Quais contratos tiveram maior aumento de custo com materiais nos últimos 3 meses e o que explica esse aumento?"*. Ele cruza **números** (ERP, sistema de RH e servidor de arquivos da empresa) com **regras** (contratos, política de compras, manual) e separa o que é fato do que é hipótese.
+Um agente que responde perguntas de gestão como *"Quais contratos tiveram maior aumento de custo com materiais nos últimos 3 meses e o que explica esse aumento?"*. Ele cruza **números** (sistema operacional, sistema de RH e servidor de arquivos da empresa) com **regras** (contratos, política de compras, manual) e separa o que é fato do que é hipótese.
 
-> **Todos os dados são fictícios.** A Nimbus Facilities, seus 100 clientes, 15 fornecedores e cerca de 6.400 funcionários foram inventados por um gerador com semente fixa. Qualquer semelhança com empresas ou pessoas reais é coincidência.
+> **Todos os dados são fictícios.** A Nimbus Facilities, seus 100 clientes, 15 fornecedores e cerca de 11 mil funcionários (8,5 mil ativos) foram inventados por um gerador com semente fixa. Qualquer semelhança com empresas ou pessoas reais é coincidência.
 
 ## O problema
 
-Numa empresa de terceirização de serviços, a informação fica espalhada: compras e estoque no ERP, quadro de pessoas no sistema de RH, planilhas de controladoria, operação e contratos no servidor de arquivos, regras em contratos e manuais. Para responder uma pergunta simples, alguém cruza tudo isso à mão.
+Numa empresa de terceirização de serviços, a informação fica espalhada: compras e estoque no sistema operacional, quadro de pessoas no sistema de RH, planilhas de controladoria, operação e contratos no servidor de arquivos, regras em contratos e manuais. Para responder uma pergunta simples, alguém cruza tudo isso à mão.
 
 ## A arquitetura
 
 ```mermaid
 flowchart LR
     subgraph Fontes["Origens (fictícias)"]
-        API["API do ERP<br/>Suprimentos e PCM"]
+        API["API do Operacional<br/>Suprimentos e PCM"]
         RHS["API do Sistema de RH<br/>RH e Depto. Pessoal"]
         ARQ["Servidor de arquivos<br/>Corporativo · Contratos<br/>Operação · Controladoria"]
     end
@@ -39,17 +39,17 @@ flowchart LR
 | Camada | Arquivo | O que faz |
 | --- | --- | --- |
 | Dados | `gerador/gerar_dados.py` | Cria a empresa: contratos, pessoas, notas, orçamento, indicadores, documentos e o gabarito |
-| ERP (API) | `api/app.py` | FastAPI que simula o ERP da empresa e entrega só **Suprimentos e PCM**, com chave de API e paginação |
+| Operacional (API) | `api/app.py` | FastAPI que simula o sistema operacional da empresa e entrega só **Suprimentos e PCM**, com chave de API e paginação |
 | Sistema de RH (API) | `api/rh.py` | Segundo sistema, também em FastAPI e com chave própria, só de **RH e Departamento Pessoal**: colaboradores, ponto, folha, férias, ASO, movimentação e rescisões |
 | Servidor de arquivos | `servidor/arquivos.py` | Segundo serviço, com login e senha, que simula o servidor de rede com as planilhas e documentos de **Corporativo, Comercial e Contratos, Operação e Controladoria** |
-| Base gerencial | `etl/montar_base.py` | Puxa do ERP (API) e do servidor de arquivos e grava um SQLite com as mesmas chaves (`contrato_id`, `mes`) e regras aplicadas uma vez |
+| Base gerencial | `etl/montar_base.py` | Puxa do Operacional (API) e do servidor de arquivos e grava um SQLite com as mesmas chaves (`contrato_id`, `mes`) e regras aplicadas uma vez |
 | RAG | `rag/rag.py` | Indexa contratos e políticas, em modo semântico (embeddings) ou léxico (TF-IDF), com filtro por contrato |
 | Agente | `agente/servidor_mcp.py` | Servidor MCP com as ferramentas que o Claude usa |
 | Avaliação | `avaliacao/avaliar.py` | Confere base, busca e ferramentas contra o gabarito, sem gastar chamada de LLM |
 
 ### Por que uma base gerencial no meio?
 
-Ligar o agente direto na API funciona numa demonstração, mas falha no dia a dia. São 38 mil itens de nota por ano, regras como "ativo é quem está no quadro no último dia do mês" e "o mês corrente está incompleto", e chaves diferentes em cada sistema. A base aplica tudo isso uma vez. As ferramentas ficam simples, e a mesma pergunta dá sempre o mesmo número.
+Ligar o agente direto na API funciona numa demonstração, mas falha no dia a dia. São 37 mil itens de nota por ano, regras como "ativo é quem está no quadro no último dia do mês" e "o mês corrente está incompleto", e chaves diferentes em cada sistema. A base aplica tudo isso uma vez. As ferramentas ficam simples, e a mesma pergunta dá sempre o mesmo número.
 
 ### As ferramentas do agente
 
@@ -118,8 +118,8 @@ A planilha de formação de preço (Anexo II) prevê o quadro cheio e os materia
 prevê quatro custos que a operação tem todo mês: cobertura de faltas, horas extras, provisão de
 rescisão e material acima do previsto. Com rotatividade e absenteísmo reais, isso tira alguns pontos
 do resultado, e por isso o lucro real de um contrato saudável costuma ficar abaixo da meta da
-proposta. Em out/2026, o lucro real mediano da carteira é de cerca de 6%, com 68 dos 100 contratos
-na faixa de 3% a 8% e 32 batendo a meta.
+proposta. Em out/2026, o lucro real mediano da carteira é de cerca de 5,2%, com 75 dos 100 contratos
+abaixo da meta e 25 batendo a meta.
 
 Isso é de propósito: é a resposta que a Controladoria precisa dar quando o diretor pergunta por que
 um contrato "bom" não bate a meta. O manual de formação de preço
@@ -161,7 +161,7 @@ python gerador/gerar_dados.py
 
 # 2. subir as três origens, cada uma num terminal
 uvicorn api.app:app --port 8000
-#    ERP (Suprimentos e PCM): http://127.0.0.1:8000/docs  (chave: demo-nimbus)
+#    Operacional (Suprimentos e PCM): http://127.0.0.1:8000/docs  (chave: demo-nimbus)
 uvicorn api.rh:app --port 8200
 #    Sistema de RH:           http://127.0.0.1:8200/docs  (chave: demo-rh)
 uvicorn servidor.arquivos:app --port 8100
@@ -227,12 +227,16 @@ Com o servidor ligado, use o prompt `relatorio_gerencial` com estas perguntas e 
 3. Por que o SLA da Indústria Pioneiro caiu?
 4. Temos compras fora da política? Onde e quanto?
 5. Uniformes e EPIs estão acima do orçamento. Por quê?
+6. Quais contratos vencem nos próximos 90 dias e o que o Comercial precisa resolver antes de pedir a prorrogação?
+7. O Shopping Aurora vence em poucos dias. Dá para pedir o aceite agora?
+8. Quanto da receita mensal está em risco por aceite atrasado ou cliente em risco?
 
 - [ ] Os números batem com `avaliar.py` ou com uma consulta direta na base?
 - [ ] Cada número tem período e fonte?
 - [ ] Fatos e hipóteses estão separados, com evidência para cada hipótese?
 - [ ] O agente leu o contrato antes de chamar algo de "fora do previsto"?
 - [ ] O mês incompleto ficou de fora?
+- [ ] Nas perguntas de vencimento, aplicou a regra de 90 dias para pedir o aceite e 30 dias para o cliente responder, e cruzou com SLA, glosa, lucro e aditivo?
 - [ ] Quando falta dado, ele diz o que falta em vez de inventar?
 
 ## Estrutura
@@ -247,18 +251,18 @@ analista-operacional-ia/
 │   └── organizar.py           arruma em empresa/<área> e escreve o dicionário de dados
 ├── empresa/                   a empresa fictícia, uma pasta por área
 │   ├── 00_corporativo/        organograma, regionais, código de conduta
-│   ├── 10_comercial_contratos/ 100 contratos, cadastro, aditivos, reajustes, renovações
+│   ├── 10_comercial_contratos/ 100 contratos, cadastro, aditivos, reajustes, ciclos de vencimento e prorrogação
 │   ├── 20_rh/                 colaboradores, ponto, folha, rescisões, férias, ASO, EPI
 │   ├── 30_suprimentos/        produtos, preços, notas, solicitações, estoque, inventário
 │   ├── 40_operacoes/          chamados, SLA, escalas, postos, inspeções
 │   └── 50_controladoria/      conta do contrato, orçamento, impostos, DRE
 │       └── cada área tem dados/, documentos/ e README.md (dicionário de dados)
-├── api/app.py                 ERP fictício (Suprimentos e PCM) em FastAPI
+├── api/app.py                 sistema Operacional fictício (Suprimentos e PCM) em FastAPI
 ├── api/rh.py                  sistema de RH fictício (RH e Depto. Pessoal) em FastAPI
 ├── api/comum.py               peças compartilhadas pelas duas APIs
 ├── servidor/arquivos.py       servidor de arquivos fictício (Corporativo, Contratos, Operação, Controladoria)
 ├── openbot/                   primeira fase: agentes no OpenBot (guia e modelo de relatório)
-├── etl/montar_base.py         ERP + sistema de RH + servidor de arquivos → base.db
+├── etl/montar_base.py         Operacional + sistema de RH + servidor de arquivos → base.db
 ├── rag/rag.py                 índice e busca nos documentos
 ├── agente/servidor_mcp.py     servidor MCP
 ├── avaliacao/                 gabarito.json + avaliar.py

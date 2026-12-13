@@ -14,7 +14,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino fundamental completo. Treinamento de boas práticas de limpeza e NR-06.
 
-**No período:** 3199 colaboradores cadastrados neste cargo.
+**No período:** 5677 colaboradores cadastrados neste cargo.
 
 ## Controlador de Acesso
 
@@ -22,7 +22,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino médio completo. Brigada de incêndio e NR-06. Escala 12x36.
 
-**No período:** 1101 colaboradores cadastrados neste cargo.
+**No período:** 1833 colaboradores cadastrados neste cargo.
 
 ## Copeira
 
@@ -30,7 +30,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino fundamental. Boas práticas de manipulação de alimentos.
 
-**No período:** 189 colaboradores cadastrados neste cargo.
+**No período:** 340 colaboradores cadastrados neste cargo.
 
 ## Encarregado
 
@@ -38,7 +38,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino médio completo e experiência na função. Brigada de incêndio.
 
-**No período:** 397 colaboradores cadastrados neste cargo.
+**No período:** 636 colaboradores cadastrados neste cargo.
 
 ## Jardineiro
 
@@ -46,7 +46,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino fundamental. NR-35 quando houver poda em altura.
 
-**No período:** 259 colaboradores cadastrados neste cargo.
+**No período:** 409 colaboradores cadastrados neste cargo.
 
 ## Recepcionista
 
@@ -54,7 +54,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino médio completo e curso de atendimento.
 
-**No período:** 605 colaboradores cadastrados neste cargo.
+**No período:** 1153 colaboradores cadastrados neste cargo.
 
 ## Supervisor
 
@@ -62,7 +62,7 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino médio completo, desejável superior. Experiência em facilities.
 
-**No período:** 71 colaboradores cadastrados neste cargo.
+**No período:** 123 colaboradores cadastrados neste cargo.
 
 ## Técnico de Manutenção
 
@@ -70,4 +70,4 @@ contrato está no Anexo II e em `20_rh/dados/salarios.csv`; os benefícios, em
 
 **Requisitos.** Ensino médio técnico. NR-10 e NR-35 obrigatórias e com reciclagem em dia.
 
-**No período:** 546 colaboradores cadastrados neste cargo.
+**No período:** 885 colaboradores cadastrados neste cargo.

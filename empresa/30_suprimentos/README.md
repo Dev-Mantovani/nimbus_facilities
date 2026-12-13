@@ -15,7 +15,7 @@ Todos os dados desta pasta são fictícios, criados para estudo de RAG e agentes
 
 Anexo I de cada contrato: quantidade mensal prevista por produto.
 
-3.057 linhas · 3 colunas
+2.743 linhas · 3 colunas
 
 | Coluna | O que é |
 | --- | --- |
@@ -90,7 +90,7 @@ Fornecedores cadastrados.
 
 Contagem mensal: saldo do sistema × contado e a divergência.
 
-2.904 linhas · 10 colunas
+2.136 linhas · 10 colunas
 
 | Coluna | O que é |
 | --- | --- |

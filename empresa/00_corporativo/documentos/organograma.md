@@ -24,10 +24,10 @@ jardinagem e copa em 100 contratos, distribuídos em quatro regionais.
 
 | Regional | Sede | Gerente | Contratos | Colaboradores |
 | --- | --- | --- | --- | --- |
-| Centro-Oeste | Goiânia | Márcio Toledo Pires | 15 | 706 |
-| Nordeste | Recife | Juliana Siqueira Maia | 21 | 1116 |
-| Sudeste | São Paulo | Ricardo Amorim Leal | 43 | 2092 |
-| Sul | Curitiba | Cláudia Bitencourt Faro | 21 | 965 |
+| Centro-Oeste | Goiânia | Márcio Toledo Pires | 16 | 601 |
+| Nordeste | Recife | Juliana Siqueira Maia | 23 | 1443 |
+| Sudeste | São Paulo | Ricardo Amorim Leal | 40 | 2186 |
+| Sul | Curitiba | Cláudia Bitencourt Faro | 21 | 4258 |
 
 ## Gestão de contratos
 

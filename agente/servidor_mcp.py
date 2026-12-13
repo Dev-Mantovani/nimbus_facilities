@@ -19,7 +19,7 @@ sys.path.insert(0, str(RAIZ / "rag"))
 import rag  # noqa: E402
 
 BANCO = RAIZ / "base.db"
-ORIGEM = {"sup": "ERP (API) · Suprimentos e PCM", "rh": "Sistema de RH (API) · RH e Departamento Pessoal",
+ORIGEM = {"sup": "Operacional (API) · Suprimentos e PCM", "rh": "Sistema de RH (API) · RH e Departamento Pessoal",
           "ctr": "Servidor de arquivos · Comercial e Contratos", "ope": "Servidor de arquivos · Operação",
           "cont": "Servidor de arquivos · Controladoria"}
 

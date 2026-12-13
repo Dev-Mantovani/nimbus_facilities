@@ -1,7 +1,7 @@
 """
 rh.py — sistema de RH e Departamento Pessoal fictício da Nimbus Facilities, exposto como API REST.
 
-É um sistema separado do ERP: guarda colaboradores, ponto, folha, férias, ASO, treinamentos,
+É um sistema separado do Operacional: guarda colaboradores, ponto, folha, férias, ASO, treinamentos,
 admissões, desligamentos e rescisões.
 
 Rodar:   uvicorn api.rh:app --port 8200

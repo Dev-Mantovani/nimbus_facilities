@@ -7,7 +7,7 @@ Corporativo, Comercial e Contratos, Operação e Controladoria (algo como
 Rodar:   uvicorn servidor.arquivos:app --port 8100
 Acesso:  usuário  diretoria   senha  nimbus-arquivos  (ou NIMBUS_ARQ_USUARIO / NIMBUS_ARQ_SENHA)
 
-RH, Departamento Pessoal, Suprimentos e PCM ficam no ERP (api/app.py), não aqui.
+RH, Departamento Pessoal, Suprimentos e PCM ficam no Operacional (api/app.py), não aqui.
 """
 import os
 import secrets
@@ -38,7 +38,7 @@ def autenticar(c: HTTPBasicCredentials = Depends(basico)):
 def resolver(area: str, caminho: str = "") -> Path:
     """Caminho dentro de um compartilhamento. Só entram dados/, documentos/ e o README da área."""
     if area not in COMPARTILHAMENTOS:
-        raise HTTPException(404, "Compartilhamento não encontrado neste servidor (RH e Suprimentos ficam no ERP).")
+        raise HTTPException(404, "Compartilhamento não encontrado neste servidor (RH e Suprimentos ficam no Operacional).")
     base = (RAIZ / area).resolve()
     alvo = (base / caminho).resolve()
     topo = alvo.relative_to(base).parts[:1] if alvo != base else ()
